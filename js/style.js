@@ -8,7 +8,7 @@
 document.addEventListener("DOMContentLoaded", () => {
   const languageCopy = {
     "Agung Rizki Saputra | Creative Developer & UI/UX Designer": "Agung Rizki Saputra | Developer Kreatif & Desainer UI/UX",
-    "Portfolio of Agung Rizki Saputra — Creative Developer and UI/UX Designer. Fresh graduate in Informatics Engineering crafting clean, secure, and user-centric web applications.": "Portofolio Agung Rizki Saputra — Developer Kreatif dan Desainer UI/UX. Lulusan Teknik Informatika yang membangun aplikasi web yang rapi, aman, dan berpusat pada pengguna.",
+    "Portfolio of Agung Rizki Saputra — Creative Developer and UI/UX Designer. Informatics Engineering graduate crafting clean, secure, and user-centric web applications.": "Portofolio Agung Rizki Saputra — Developer Kreatif dan Desainer UI/UX. Lulusan Teknik Informatika yang membangun aplikasi web yang rapi, aman, dan berpusat pada pengguna.",
     "All Projects | Agung Rizki Saputra": "Semua Proyek | Agung Rizki Saputra",
     "Explore web and mobile projects by Agung Rizki Saputra, including learning platforms, mobile apps, and responsive websites.": "Jelajahi proyek web dan aplikasi mobile Agung Rizki Saputra, termasuk platform pembelajaran, aplikasi mobile, dan situs web responsif.",
     "Main Navigation": "Navigasi Utama",
@@ -25,10 +25,11 @@ document.addEventListener("DOMContentLoaded", () => {
     "Toggle Navigation Menu": "Buka/Tutup Menu Navigasi",
     "Mobile Navigation": "Navigasi Mobile",
     "Close Mobile Menu": "Tutup Menu Mobile",
-    "All Projects Archive (9)": "Arsip Semua Proyek (9)",
+    "All Projects Archive (12)": "Arsip Semua Proyek (12)",
+    "All Projects Archive (9)": "Arsip Semua Proyek (12)",
     "Available for Full-Time & Freelance • 2026": "Terbuka untuk Kerja Penuh Waktu & Freelance • 2026",
     "Specializing in": "Berfokus pada",
-    "Fresh graduate in Informatics Engineering with strong focus on": "Lulusan baru Teknik Informatika dengan fokus kuat pada",
+    "Informatics Engineering graduate with a strong focus on": "Lulusan Teknik Informatika dengan fokus kuat pada",
     "Web Development": "Pengembangan Web",
     "UI/UX Design": "Desain UI/UX",
     "Secure Coding principles": "Prinsip Secure Coding",
@@ -46,7 +47,8 @@ document.addEventListener("DOMContentLoaded", () => {
     "Crafting digital products where aesthetic poise meets secure, functional engineering.": "Menciptakan produk digital yang memadukan estetika, keamanan, dan rekayasa yang fungsional.",
     "Agung Rizki Saputra Profile": "Profil Agung Rizki Saputra",
     "Informatics Eng. '26": "Teknik Informatika '26",
-    "I am a recent Bachelor’s degree graduate in": "Saya baru saja lulus sebagai Sarjana",
+    "I am a Bachelor’s degree holder in": "Saya merupakan pemegang gelar Sarjana",
+    "I am a graduate of a bachelor’s degree program in the field of": "Saya adalah lulusan program sarjana di bidang",
     "Informatics Engineering": "Teknik Informatika",
     "with a deep passion for Web Development, UI/UX Design, and Cybersecurity. My work centers on creating web applications that are not merely interactive and aesthetically refined, but also performant, responsive, and grounded in secure coding principles.": "dengan minat besar pada Pengembangan Web, Desain UI/UX, dan Keamanan Siber. Saya berfokus menciptakan aplikasi web yang interaktif dan menarik, sekaligus berkinerja baik, responsif, serta menerapkan prinsip secure coding.",
     "Having conducted vulnerability testing and web penetration testing during my security internship, I approach every frontend architecture with heightened awareness of user data integrity, robust validation, and clean information hierarchy.": "Pengalaman menguji kerentanan dan melakukan penetration testing web selama magang keamanan membuat saya lebih memperhatikan integritas data pengguna, validasi yang kuat, dan hierarki informasi yang jelas dalam setiap arsitektur frontend.",
@@ -111,7 +113,9 @@ document.addEventListener("DOMContentLoaded", () => {
     "A Flutter news app concept with clear typography, category browsing, and a smooth reading experience.": "Konsep aplikasi berita Flutter dengan tipografi yang jelas, penelusuran kategori, dan pengalaman membaca yang nyaman.",
     "View Headline Hub project details": "Lihat detail proyek Headline Hub",
     "Explore more selected projects.": "Jelajahi karya pilihan lainnya.",
+    "Browse all 12 web, mobile, and UI/UX projects, with filters to explore each category.": "Jelajahi 12 proyek web, mobile, dan UI/UX, gunakan filter untuk melihat setiap kategori.",
     "Browse all 9 web and mobile projects, with filters to explore each category.": "Jelajahi 9 proyek web dan mobile, gunakan filter untuk melihat setiap kategori.",
+    "Explore All 12 Projects": "Jelajahi Semua 12 Proyek",
     "Explore All 9 Projects": "Jelajahi Semua 9 Proyek",
     "// 04 • Milestones & Background": "// 04 • Perjalanan & Latar Belakang",
     "Career path &": "Perjalanan karier &",
@@ -251,11 +255,15 @@ document.addEventListener("DOMContentLoaded", () => {
     "// Curated Works Catalogue": "// Katalog Karya Pilihan",
     "All": "Semua",
     "All.": "Semua.",
+    "[ Total: 12 Web, Mobile & UI/UX Projects ]": "[ Total: 12 Proyek Web, Mobile & UI/UX ]",
     "[ Total: 09 Web, Mobile & UI/UX Projects ]": "[ Total: 09 Proyek Web, Mobile & UI/UX ]",
     "Explore web development, cross-platform mobile apps, and UI/UX design work with the technology foundation behind each project.": "Jelajahi karya pengembangan web, aplikasi mobile lintas platform, dan desain UI/UX beserta teknologi yang digunakan.",
     "Filter By:": "Filter:",
+    "All Projects (12)": "Semua Proyek (12)",
     "All Projects (9)": "Semua Proyek (9)",
+    "Web Development (6)": "Pengembangan Web (6)",
     "Web Development (4)": "Pengembangan Web (4)",
+    "Mobile Apps (4)": "Aplikasi Mobile (4)",
     "Mobile Apps (3)": "Aplikasi Mobile (3)",
     "UI/UX Design (2)": "Desain UI/UX (2)",
     "React Server/Client": "React Server/Client",
@@ -317,13 +325,58 @@ document.addEventListener("DOMContentLoaded", () => {
     "Fragrance Storefront": "Etalase Parfum",
     "Digital Invitation": "Undangan Digital",
     "01 / Featured Web": "01 / Web Pilihan",
-    "04 / UI/UX Design": "04 / Desain UI/UX",
-    "05 / Featured Mobile": "05 / Mobile Pilihan",
+    "02 / Mobile": "02 / Aplikasi Mobile",
+    "03 / Mobile": "03 / Aplikasi Mobile",
+    "04 / Featured Web": "04 / Web Pilihan",
+    "05 / UI/UX Design": "05 / Desain UI/UX",
     "06 / Featured Web": "06 / Web Pilihan",
-    "07 / Featured Web": "07 / Web Pilihan",
-    "08 / UI/UX Design": "08 / Desain UI/UX",
+    "07 / Mobile & AI": "07 / Mobile & AI",
+    "08 / Featured Mobile": "08 / Mobile Pilihan",
     "09 / Featured Web": "09 / Web Pilihan",
-    "Total: 09 Web, Mobile & UI/UX Projects": "Total: 09 Proyek Web, Mobile & UI/UX",
+    "10 / UI/UX Design": "10 / Desain UI/UX",
+    "11 / Featured Web": "11 / Web Pilihan",
+    "12 / Featured Web": "12 / Web Pilihan",
+    "Total: 12 Web, Mobile & UI/UX Projects": "Total: 12 Proyek Web, Mobile & UI/UX",
+    "Total: 09 Web, Mobile & UI/UX Projects": "Total: 12 Proyek Web, Mobile & UI/UX",
+    "EventKu": "EventKu",
+    "Event Platform": "Platform Event",
+    "A modern event discovery and instant ticketing platform featuring curated category filters, interactive schedules, and official QR-code e-ticketing.": "Platform penelusuran event modern dan pemesanan tiket instan dengan filter kategori terkurasi, jadwal interaktif, dan e-ticket resmi berbasis kode QR.",
+    "EventKu — Event Discovery & Ticketing Platform": "EventKu — Platform Penelusuran & Tiket Event",
+    "Web Development • Event Discovery & Ticketing": "Pengembangan Web • Penelusuran & Tiket Event",
+    "An event discovery and ticketing web platform where users can browse music festivals, concerts, creative workshops, and seminars. Features instant category filtering, venue information, ticket selection, and digital e-ticket generation.": "Platform web penelusuran dan tiket event untuk menjelajahi festival musik, konser, workshop kreatif, dan seminar. Dilengkapi filter kategori instan, informasi lokasi, pemilihan tiket, dan pembuatan e-ticket digital.",
+    "EventKu ticketing and event discovery website screens": "Layar situs web penelusuran event dan tiket EventKu",
+    "EventKu event category search screen": "Layar pencarian kategori event EventKu",
+    "EventKu ticket booking and schedule screen": "Layar pemesanan tiket dan jadwal EventKu",
+    "EventKu discovery home page": "Halaman utama penelusuran EventKu",
+    "View EventKu project details": "Lihat detail proyek EventKu",
+    "Velmora Niaga": "Velmora Niaga",
+    "B2B Procurement": "Pengadaan B2B",
+    "A corporate B2B procurement portal connecting industrial clients with verified suppliers through structured catalog browsing and digital Request for Quotation (RFQ) workflows.": "Portal pengadaan barang B2B korporat yang menghubungkan klien industri dengan pemasok terverifikasi melalui katalog terstruktur dan alur Request for Quotation (RFQ) digital.",
+    "Velmora Niaga — B2B Procurement Portal": "Velmora Niaga — Portal Pengadaan B2B",
+    "Web Development • B2B Procurement & Corporate Portal": "Pengembangan Web • Pengadaan B2B & Portal Korporat",
+    "A multi-category B2B procurement and corporate profile platform built for PT Velmora Niaga Nusantara. Enables corporate clients to explore verified industrial catalogs across mechanical, electrical, and facility supplies, with automated Request for Quotation (RFQ) drafting and corporate transparency.": "Platform profil korporat dan pengadaan B2B multi-kategori yang dibangun untuk PT Velmora Niaga Nusantara. Memungkinkan klien korporat menjelajahi katalog industri terverifikasi di bidang mekanikal, elektrikal, dan pasokan fasilitas dengan pembuatan draft Request for Quotation (RFQ) otomatis dan transparansi perusahaan.",
+    "Velmora Niaga B2B procurement website screens": "Layar situs web pengadaan B2B Velmora Niaga",
+    "Velmora Niaga corporate governance and profile screen": "Layar tata kelola dan profil korporat Velmora Niaga",
+    "Velmora Niaga Request for Quotation RFQ screen": "Layar Request for Quotation RFQ Velmora Niaga",
+    "Velmora Niaga B2B overview home page": "Halaman utama ikhtisar B2B Velmora Niaga",
+    "View Velmora Niaga project details": "Lihat detail proyek Velmora Niaga",
+    "Personal Product Assistant": "Personal Product Assistant",
+    "AI Telegram Bot": "Bot Telegram AI",
+    "An AI conversational assistant bot on Telegram that guides product discovery from spontaneous ideas to complete, industry-standard Product Requirement Documents (PRD .md).": "Bot asisten percakapan AI di Telegram yang memandu discovery produk dari ide spontan hingga menjadi dokumen Product Requirement Document (PRD .md) lengkap berstandar industri.",
+    "Personal Product Assistant — AI Product Discovery Bot": "Personal Product Assistant — Bot AI Discovery Produk",
+    "Mobile Development • AI Conversational Assistant": "Pengembangan Mobile • Asisten Percakapan AI",
+    "An AI conversational assistant for Telegram that helps developers and product managers capture spontaneous concepts, refine them through guided product discovery Q&A, and generate comprehensive, industry-standard Product Requirement Documents (PRD .md) with smart pocket allocations and technical specifications.": "Asisten percakapan AI di Telegram yang membantu pengembang dan product manager menangkap konsep spontan, mematangkannya lewat tanya-jawab discovery terarah, dan menghasilkan dokumen PRD (.md) komprehensif berstandar industri lengkap dengan spesifikasi teknis.",
+    "Personal Product Assistant Telegram bot screens": "Layar bot Telegram Personal Product Assistant",
+    "Personal Product Assistant PRD generation message": "Pesan pembuatan PRD Personal Product Assistant",
+    "Personal Product Assistant generated PRD preview": "Pratinjau PRD yang dihasilkan Personal Product Assistant",
+    "Personal Product Assistant main conversational menu": "Menu percakapan utama Personal Product Assistant",
+    "View Personal Product Assistant project details": "Lihat detail proyek Personal Product Assistant",
+    "View The Global Vote project details": "Lihat detail proyek The Global Vote",
+    "View RPS Academic Management project details": "Lihat detail proyek RPS Academic Management",
+    "View Rekos project details": "Lihat detail proyek Rekos",
+    "View RzResto project details": "Lihat detail proyek RzResto",
+    "View Fragrance Point project details": "Lihat detail proyek Fragrance Point",
+    "View Wedding Invitation Website project details": "Lihat detail proyek Wedding Invitation Website",
     "All rights reserved.": "Hak cipta dilindungi.",
     "Repositories & code projects": "Repositori & proyek kode",
     "Professional network & profile": "Jaringan & profil profesional",
@@ -914,8 +967,7 @@ document.addEventListener("DOMContentLoaded", () => {
   // --------------------------------------------------------------------------
   const filterButtons = document.querySelectorAll(".filter-btn");
   const projectItems = document.querySelectorAll(".masonry-item, .archive-card");
-  const archiveFeaturedLayout = document.querySelector(".archive-featured-layout");
-  const archiveProjectGrid = document.querySelector(".archive-project-grid");
+  const archiveProjectsContainer = document.getElementById("archiveProjectsContainer");
   const filterHideTimers = new WeakMap();
   if (filterButtons.length > 0 && projectItems.length > 0) {
     filterButtons.forEach((btn) => {
@@ -924,14 +976,20 @@ document.addEventListener("DOMContentLoaded", () => {
         btn.classList.add("active");
 
         const targetCategory = btn.getAttribute("data-filter");
-        if (archiveFeaturedLayout) {
-          archiveFeaturedLayout.classList.toggle("is-filtered-web", targetCategory === "web");
-          archiveFeaturedLayout.classList.toggle("is-filtered-mobile", targetCategory === "mobile");
-          archiveFeaturedLayout.classList.toggle("is-filtered-design", targetCategory === "design");
+        if (archiveProjectsContainer) {
+          archiveProjectsContainer.setAttribute("data-active-filter", targetCategory);
         }
-        if (archiveProjectGrid) {
-          archiveProjectGrid.classList.toggle("is-filtered", targetCategory !== "all");
-        }
+
+        document.querySelectorAll(".archive-featured-layout, .selected-work-layout").forEach((layout) => {
+          layout.classList.toggle("is-filtered-web", targetCategory === "web");
+          layout.classList.toggle("is-filtered-mobile", targetCategory === "mobile");
+          layout.classList.toggle("is-filtered-design", targetCategory === "design");
+        });
+
+        document.querySelectorAll(".archive-project-grid").forEach((grid) => {
+          grid.classList.toggle("is-filtered", targetCategory !== "all");
+        });
+
         projectItems.forEach((item) => {
           const pendingHide = filterHideTimers.get(item);
           if (pendingHide) {
