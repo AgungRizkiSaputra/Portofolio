@@ -6,7 +6,160 @@
  */
 
 document.addEventListener("DOMContentLoaded", () => {
+  
+  // Expanded Complete Bilingual Dictionary (Item 1)
+  const masterIdDictionary = {
+    "Works": "Karya",
+    "Profile": "Profil",
+    "Capabilities": "Kemampuan",
+    "Experience": "Pengalaman",
+    "Archive (16)": "Arsip (16)",
+    "Initiate Contact": "Hubungi Saya",
+    "Home": "Beranda",
+    "Contact": "Kontak",
+    "Curated Works": "Karya Terpilih",
+    "Curated Works Catalogue": "Katalog Karya Terkurasi",
+    "Curated Works Archive • 2026": "Arsip Karya Terkurasi • 2026",
+    "Back to Main Portfolio": "Kembali ke Portofolio Utama",
+    "All Projects (16)": "Semua Proyek (16)",
+    "Web Development (9)": "Pengembangan Web (9)",
+    "Mobile Apps (5)": "Aplikasi Mobile (5)",
+    "UI/UX Design (2)": "Desain UI/UX (2)",
+    "Filter Projects By:": "Filter Proyek Berdasarkan:",
+    "Filter By:": "Saring Berdasarkan:",
+    "[ Total: 16 Web, Mobile & UI/UX Projects ]": "[ Total: 16 Proyek Web, Mobile & UI/UX ]",
+    "[ Showing 16 of 16 Projects ]": "[ Menampilkan 16 dari 16 Proyek ]",
+    "[ Showing 9 of 16 Projects ]": "[ Menampilkan 9 dari 16 Proyek ]",
+    "[ Showing 5 of 16 Projects ]": "[ Menampilkan 5 dari 16 Proyek ]",
+    "[ Showing 2 of 16 Projects ]": "[ Menampilkan 2 dari 16 Proyek ]",
+    "AVAILABLE FOR FULL-TIME & CONTRACTS": "TERSEDIA UNTUK FULL-TIME & KONTRAK",
+    "[ 2026 INFORMATICS ENG. GRADUATE ]": "[ LULUSAN TEKNIK INFORMATIKA 2026 ]",
+    "CREATIVE DEVELOPER • UI/UX SPECIALIST • SYSTEM ARCHITECT": "PENGEMBANG KREATIF • SPESIALIS UI/UX • ARSITEK SISTEM",
+    "Primary Discipline •": "Disiplin Utama •",
+    "Creative Developer": "Pengembang Kreatif",
+    "Frontend Engineer": "Frontend Engineer",
+    "UI/UX Systems Designer": "Desainer Sistem UI/UX",
+    "Defensive Cyber Security": "Keamanan Siber Defensif",
+    "Full-Stack Web Architect": "Arsitek Web Full-Stack",
+    "Mobile App Engineer": "Software Engineer Mobile",
+    "Informatics Engineering graduate focused on building performant web applications, rigorous design systems in Figma, and defensive secure coding architectures.": "Lulusan Teknik Informatika yang berfokus pada pembangunan aplikasi web berkinerja tinggi, sistem desain presisi di Figma, dan arsitektur pengkodean aman defensif.",
+    "Explore Curated Works": "Jelajahi Karya Terpilih",
+    "Download Curriculum Vitae": "Unduh Curriculum Vitae",
+    "Projects Completed": "Proyek Selesai",
+    "B.Sc. In Informatics": "Sarjana Komputer (S.Kom)",
+    "Field Experiences": "Pengalaman Industri",
+    "JAKARTA • GMT+7": "JAKARTA • GMT+7",
+    "Selected Works": "Karya Pilihan",
+    "Selected Works.": "Karya Pilihan.",
+    "Archive (16) →": "Arsip (16) →",
+    "Slide left/right or click blurred adjacent cards to bring into center focus": "Geser kanan/kiri atau klik kartu di samping untuk memusatkan tampilan",
+    "Web Architecture": "Arsitektur Web",
+    "Inspect Specs": "Lihat Spesifikasi",
+    "Code": "Kode",
+    "Live →": "Kunjungi Web →",
+    "LMS Pintar — Academic Platform": "LMS Pintar — Portal Manajemen Akademik",
+    "Multi-portal learning management system featuring segregated operational dashboards for administrators, instructors, and students with robust progress auditing.": "Sistem manajemen pembelajaran multi-portal dengan dashboard operasional terpisah untuk administrator, guru, dan siswa yang dilengkapi pelacakan progres belajar.",
+    "Escrow Marketplace": "Marketplace Rekber Escrow",
+    "JokiSkripsiku — Campus Dev Lab": "JokiSkripsiku — Campus Dev Lab",
+    "Academic consultation and software engineering marketplace connecting university students with verified mentors, incorporating escrow rekber payment settlement.": "Platform konsultasi akademik dan rekayasa perangkat lunak yang menghubungkan mahasiswa dengan mentor terverifikasi, dilengkapi sistem rekber escrow.",
+    "Fashion E-Commerce": "E-Commerce Fashion",
+    "Loopa — Fashion & Thrift Platform": "Loopa — Marketplace Fashion & Thrift",
+    "Contemporary fashion thrift marketplace engineered with rapid server-side filtering, verified seller profile storefronts, and tactile interaction design.": "Marketplace fashion antarkonsumen modern dengan filter sisi server yang cepat, etalase penjual terverifikasi, dan desain interaksi taktil.",
+    "Digital Wedding Platform": "Platform Undangan Digital",
+    "Nikahku — Digital SaaS Invitation": "Nikahku — SaaS Undangan Pernikahan",
+    "Multi-theme digital wedding invitation SaaS featuring automated guest URL generation, live RSVP confirmations, and integrated digital envelope payments.": "Platform SaaS undangan pernikahan digital multi-tema dengan generator tautan nama tamu otomatis, buku tamu RSVP real-time, dan amplop digital.",
+    "Mobile Financial Manager": "Aplikasi Finansial Mobile",
+    "Pockiva — Pocket Budgeting": "Pockiva — Manajemen Keuangan Kantong",
+    "Cross-platform personal finance mobile app engineered with Flutter, Riverpod state container, and Supabase cloud persistence for goal-oriented budgeting.": "Aplikasi tabungan dan finansial pribadi modern berbasis Flutter, state management Riverpod, dan Supabase untuk perencanaan target keuangan.",
+    "AI Assistant & PWA": "Asisten AI & PWA",
+    "Qoro — Intelligent Product Assistant": "Qoro — Ekosistem Asisten Produk AI",
+    "Product discovery and requirements engineering suite linking an Expo React Native Web client with an automated Telegram assistant for instant PRD generation.": "Platform penemuan dan arsitektur produk yang memadukan Expo React Native Web dengan bot asisten Telegram untuk pembuatan PRD otomatis.",
+    "B2B Procurement & Profile": "Pengadaan B2B & Korporat",
+    "Velmora Niaga Nusantara": "PT Velmora Niaga Nusantara",
+    "Comprehensive corporate multi-category industrial B2B supply portal with verified equipment catalogues and streamlined Request for Quotation (RFQ) pipelines.": "Portal pengadaan industri B2B korporat multi-kategori dengan katalog perlengkapan industri terverifikasi dan alur Request for Quotation (RFQ) digital.",
+    "Event Booking & E-Ticketing": "Pemesanan Tiket & Event",
+    "Event-ku — Ticket System": "Event-ku — Sistem Tiket & Event",
+    "Full-featured event exploration platform with schedule timelines, tier selection, and instantaneous QR code e-ticket validation for attendees.": "Platform penelusuran event modern dengan jadwal interaktif, pemilihan jenis tiket, dan penerbitan tiket elektronik berbasis validasi kode QR.",
+    "View Complete Project Archive (16)": "Lihat Seluruh Arsip Proyek (16)",
+    "Explore all 16 projects": "Jelajahi seluruh 16 proyek",
+    "Professional Profile": "Profil Profesional",
+    "Engineering Philosophy.": "Filosofi Rekayasa Perangkat Lunak.",
+    "Informatics Engineering background bridging modern frontend architecture, robust UI/UX systems in Figma, and defensive security protocols.": "Latar belakang Teknik Informatika yang memadukan arsitektur frontend modern, sistem UI/UX presisi di Figma, dan protokol keamanan siber defensif.",
+    "I am an Informatics Engineering graduate who builds digital products at the intersection of frontend engineering, design systems, and defensive security.": "Saya adalah lulusan Teknik Informatika yang membangun produk digital pada titik temu antara rekayasa frontend, sistem desain, dan keamanan siber defensif.",
+    "My workflow focuses on writing clean, accessible code, designing systematic interfaces in Figma, and maintaining security awareness throughout development.": "Alur kerja saya berfokus pada penulisan kode yang bersih dan aksesibel, perancangan antarmuka sistematis di Figma, serta penerapan standar keamanan di setiap tahap pengembangan.",
+    "Core Technical Pillars": "Pilar Teknis Utama",
+    "Pillar 01": "Pilar 01",
+    "Web Engineering": "Rekayasa Web",
+    "Building responsive, accessible web applications with clean code principles, component-driven development, and strong typing in TypeScript.": "Membangun aplikasi web responsif dan aksesibel dengan prinsip kode bersih, arsitektur berbasis komponen, dan sistem tipe data yang kuat di TypeScript.",
+    "Pillar 02": "Pilar 02",
+    "Design Systems": "Sistem Desain",
+    "Designing accessible, scalable user interfaces in Figma with atomic components, consistent typography, color tokens, and interactive micro-prototypes.": "Merancang antarmuka pengguna yang terukur dan aksesibel di Figma dengan komponen atomik, tipografi konsisten, token warna, dan prototipe interaktif.",
+    "Pillar 03": "Pilar 03",
+    "Security Awareness": "Kesadaran Keamanan",
+    "Integrating defensive security practices, vulnerability identification, input sanitation, and OWASP Top 10 awareness into frontend architectures.": "Mengintegrasikan praktik keamanan defensif, identifikasi celah keamanan, sanitasi input pengguna, dan kesadaran OWASP Top 10 ke dalam arsitektur aplikasi.",
+    "Core Competencies & Toolchain": "Kompetensi Utama & Alat Kerja",
+    "Technology Stack.": "Teknologi & Alat Kerja.",
+    "Interactive stack arena. Drag and scatter tokens anywhere across the canvas.": "Kanvas stack interaktif. Geser, tumpuk, dan acak token ke mana saja di dalam area canvas.",
+    "Re-Scatter Tokens": "Acak Ulang Token",
+    "SMKN 5 Kab. Tangerang": "SMKN 5 Kab. Tangerang",
+    "Institut Teknologi dan Bisnis Bina Sarana Global": "Institut Teknologi dan Bisnis Bina Sarana Global",
+    "Portfolio Home": "Beranda Portofolio",
+    "Main Portfolio ↑": "Portofolio Utama ↑",
+    "Project Details": "Detail Proyek",
+    "INTERACTIVE DRAG CANVAS • FREELY MOVABLE TOKENS": "KANVAS INTERAKTIF • GESER & TUMPUK BEBAS",
+    "Career Ledger": "Catatan Karier",
+    "Career Ledger.": "Catatan Karier.",
+    "Chronological record of employment, mentorship, and degree attainment.": "Catatan kronologis pengalaman kerja profesional, mentorship, dan riwayat pendidikan formal.",
+    "Professional Track": "Jalur Profesional",
+    "Work Experience & Technical Roles.": "Pengalaman Kerja & Peran Teknis.",
+    "Academic Foundation": "Fondasi Akademik",
+    "Education History & Qualifications.": "Riwayat Pendidikan & Gelar Akademik.",
+    "Security Intern": "Intern Keamanan Siber",
+    "UI/UX Design Mentor": "Mentor Desain UI/UX",
+    "Production Intern": "Intern Produksi",
+    "Bachelor of Informatics Engineering": "Sarjana Komputer (S.Kom) Teknik Informatika",
+    "PT Secunity Mitra Teknologi • Jakarta": "PT Secunity Mitra Teknologi • Jakarta",
+    "SMK Mitra Permata • Tangerang": "SMK Mitra Permata • Tangerang",
+    "PT Interkayu Nusantara • Tangerang": "PT Interkayu Nusantara • Tangerang",
+    "S.Kom. • University Level": "S.Kom. • Jenjang Strata 1",
+    "S.Kom. • Institut Teknologi dan Bisnis Bina Sarana Global": "S.Kom. • Institut Teknologi dan Bisnis Bina Sarana Global",
+    "Conducted web application penetration testing, vulnerability discovery, and authored remediation audit reports prioritizing OWASP threat mitigation.": "Melakukan penetration testing aplikasi web, identifikasi celah keamanan, dan menyusun laporan audit remediasi dengan prioritas mitigasi ancaman OWASP.",
+    "Instructed 10th-grade vocational computing students in foundational UX research, wireframing workflows, and interactive prototype delivery using Figma.": "Mengajar siswa SMK jurusan komputer dalam riset UX dasar, pembuatan wireframe sistematis, dan pengembangan prototipe interaktif menggunakan Figma.",
+    "Collaborated on production lines covering material selection, quality control, and standard operational procedures in industrial manufacturing.": "Bekerja sama dalam lini produksi industri manufaktur yang mencakup pemilihan material, kontrol kualitas, dan prosedur operasional standar.",
+    "Comprehensive curriculum focused on Software Engineering, Relational Database Systems, Network Architecture, and Defensive Cyber Systems.": "Kurikulum komprehensif yang berfokus pada Rekayasa Perangkat Lunak, Sistem Basis Data Relasional, Arsitektur Jaringan, dan Sistem Keamanan Siber Defensif.",
+    "Vocational High School Diploma": "Sekolah Menengah Kejuruan (SMK)",
+    "Computer & Network Engineering • SMKN 5 Kab. Tangerang": "Teknik Komputer & Jaringan • SMKN 5 Kab. Tangerang",
+    "Computer and Network Engineering vocational diploma with technical competencies in Linux server administration, TCP/IP networking, and hardware diagnostics.": "Ijazah kejuruan Teknik Komputer dan Jaringan dengan kompetensi teknis dalam administrasi server Linux, jaringan TCP/IP, dan pemeliharaan perangkat keras.",
+    "DIRECT CONTACT": "KONTAK LANGSUNG",
+    "Let's Build Something Exceptional.": "Mari Membangun Karya Luar Biasa.",
+    "Available for full-time frontend and full-stack software development positions, UI/UX systems design contracts, and technical collaborations.": "Terbuka untuk posisi full-time software developer, kontrak desain sistem UI/UX, serta kolaborasi rekayasa teknis.",
+    "Direct Communication Channel": "Saluran Komunikasi Langsung",
+    "Copy Address": "Salin Email",
+    "Copied!": "Tersalin!",
+    "Send Mail →": "Kirim Email →",
+    "GITHUB REPOSITORIES": "REPOSITORI GITHUB",
+    "LINKEDIN NETWORK": "JARINGAN LINKEDIN",
+    "INSTAGRAM PROFILE": "PROFIL INSTAGRAM",
+    "DOSSIER SPECIFICATION • ARCHIVE RECORD": "SPESIFIKASI DOSSIER • REKOR ARSIP",
+    "VERIFIED PRODUCTION SYSTEM": "SISTEM PRODUKSI TERVERIFIKASI",
+    "VERIFIED PRODUCTION SYSTEM • DEFENSIF SECURE CODING": "SISTEM PRODUKSI TERVERIFIKASI • PENGKODEAN AMAN DEFENSIF",
+    "ESC KEY TO CLOSE": "TEKAN ESC UNTUK MENUTUP",
+    "Close Dossier": "Tutup Dossier",
+    "Key Technical Highlights": "Sorotan Teknis Utama",
+    "Verification & Links": "Verifikasi & Tautan",
+    "Verification & External Links": "Tautan Eksternal & Verifikasi",
+    "Launch Live Project": "Jalankan Proyek Live",
+    "Inspect Repository": "Periksa Repositori",
+    "Open Live Deployment": "Kunjungi Web Live",
+    "View Source Repository": "Buka Repositori GitHub",
+    "Open Figma Prototype": "Buka Prototipe Figma",
+    "Download APK Release": "Unduh Rilis APK",
+    "Live Preview / Deployed": "Pratinjau Live / Terpasang",
+    "View Project Details": "Lihat Detail Proyek"
+  };
+
   const languageCopy = {
+    ...masterIdDictionary,
     "Agung Rizki Saputra | Creative Developer & UI/UX Designer": "Agung Rizki Saputra | Developer Kreatif & Desainer UI/UX",
     "Portfolio of Agung Rizki Saputra — Creative Developer and UI/UX Designer. Informatics Engineering graduate crafting clean, secure, and user-centric web applications.": "Portofolio Agung Rizki Saputra — Developer Kreatif dan Desainer UI/UX. Lulusan Teknik Informatika yang membangun aplikasi web yang rapi, aman, dan berpusat pada pengguna.",
     "All Projects | Agung Rizki Saputra": "Semua Proyek | Agung Rizki Saputra",
@@ -18,6 +171,21 @@ document.addEventListener("DOMContentLoaded", () => {
     "Skills": "Keahlian",
     "Skills & Tech": "Keahlian & Teknologi",
     "Projects": "Proyek",
+    "Capabilities": "Kemampuan",
+    "Works": "Karya",
+    "Profile": "Profil",
+    "Experience": "Pengalaman",
+    "Re-Scatter Stack": "Acak Ulang Stack",
+    "Interactive stack arena. Drag and scatter tokens anywhere across the canvas.": "Arena stack interaktif. Geser dan acak token ke mana saja di dalam area canvas.",
+    "Core Competencies & Toolchain": "Kompetensi Utama & Alat Kerja",
+    "INTERACTIVE DRAG CANVAS • FREELY MOVABLE TOKENS": "KANVAS GESER INTERAKTIF • TOKEN BEBAS DIGERAKKAN",
+    "Re-Scatter Tokens": "Acak Ulang Token",
+    "Interactive Physics Arena: Click, drag, and fling any technology token freely across the canvas": "Arena Fisika Interaktif: Klik, geser, dan lemparkan token teknologi secara bebas di atas kanvas",
+    "Let's Build Something Exceptional.": "Mari Membangun Karya Luar Biasa.",
+    "Direct Contact": "Kontak Langsung",
+    "Selected Works": "Karya Pilihan",
+    "Slide left/right or click blurred adjacent cards to bring into center focus": "Geser kiri/kanan atau klik kartu di samping untuk memindahkannya ke fokus tengah",
+    "Inspect Specs": "Lihat Spesifikasi",
     "Selected Work": "Karya Pilihan",
     "Experience": "Pengalaman",
     "Contact": "Kontak",
@@ -25,8 +193,9 @@ document.addEventListener("DOMContentLoaded", () => {
     "Toggle Navigation Menu": "Buka/Tutup Menu Navigasi",
     "Mobile Navigation": "Navigasi Mobile",
     "Close Mobile Menu": "Tutup Menu Mobile",
-    "All Projects Archive (12)": "Arsip Semua Proyek (12)",
-    "All Projects Archive (9)": "Arsip Semua Proyek (12)",
+    "All Projects Archive (16)": "Arsip Semua Proyek (16)",
+    "All Projects Archive (12)": "Arsip Semua Proyek (16)",
+    "All Projects Archive (9)": "Arsip Semua Proyek (16)",
     "Available for Full-Time & Freelance • 2026": "Terbuka untuk Kerja Penuh Waktu & Freelance • 2026",
     "Specializing in": "Berfokus pada",
     "Informatics Engineering graduate with a strong focus on": "Lulusan Teknik Informatika dengan fokus kuat pada",
@@ -113,10 +282,12 @@ document.addEventListener("DOMContentLoaded", () => {
     "A Flutter news app concept with clear typography, category browsing, and a smooth reading experience.": "Konsep aplikasi berita Flutter dengan tipografi yang jelas, penelusuran kategori, dan pengalaman membaca yang nyaman.",
     "View Headline Hub project details": "Lihat detail proyek Headline Hub",
     "Explore more selected projects.": "Jelajahi karya pilihan lainnya.",
-    "Browse all 12 web, mobile, and UI/UX projects, with filters to explore each category.": "Jelajahi 12 proyek web, mobile, dan UI/UX, gunakan filter untuk melihat setiap kategori.",
-    "Browse all 9 web and mobile projects, with filters to explore each category.": "Jelajahi 9 proyek web dan mobile, gunakan filter untuk melihat setiap kategori.",
-    "Explore All 12 Projects": "Jelajahi Semua 12 Proyek",
-    "Explore All 9 Projects": "Jelajahi Semua 9 Proyek",
+    "Browse all 16 web, mobile, and UI/UX projects, with filters to explore each category.": "Jelajahi 16 proyek web, mobile, dan UI/UX, gunakan filter untuk melihat setiap kategori.",
+    "Browse all 12 web, mobile, and UI/UX projects, with filters to explore each category.": "Jelajahi 16 proyek web, mobile, dan UI/UX, gunakan filter untuk melihat setiap kategori.",
+    "Browse all 9 web and mobile projects, with filters to explore each category.": "Jelajahi 16 proyek web, mobile, dan UI/UX, gunakan filter untuk melihat setiap kategori.",
+    "Explore All 16 Projects": "Jelajahi Semua 16 Proyek",
+    "Explore All 12 Projects": "Jelajahi Semua 16 Proyek",
+    "Explore All 9 Projects": "Jelajahi Semua 16 Proyek",
     "// 04 • Milestones & Background": "// 04 • Perjalanan & Latar Belakang",
     "Career path &": "Perjalanan karier &",
     "academic journey.": "akademik.",
@@ -255,16 +426,20 @@ document.addEventListener("DOMContentLoaded", () => {
     "// Curated Works Catalogue": "// Katalog Karya Pilihan",
     "All": "Semua",
     "All.": "Semua.",
-    "[ Total: 12 Web, Mobile & UI/UX Projects ]": "[ Total: 12 Proyek Web, Mobile & UI/UX ]",
-    "[ Total: 09 Web, Mobile & UI/UX Projects ]": "[ Total: 09 Proyek Web, Mobile & UI/UX ]",
+    "[ Total: 16 Web, Mobile & UI/UX Projects ]": "[ Total: 16 Proyek Web, Mobile & UI/UX ]",
+    "[ Total: 12 Web, Mobile & UI/UX Projects ]": "[ Total: 16 Proyek Web, Mobile & UI/UX ]",
+    "[ Total: 09 Web, Mobile & UI/UX Projects ]": "[ Total: 16 Proyek Web, Mobile & UI/UX ]",
     "Explore web development, cross-platform mobile apps, and UI/UX design work with the technology foundation behind each project.": "Jelajahi karya pengembangan web, aplikasi mobile lintas platform, dan desain UI/UX beserta teknologi yang digunakan.",
     "Filter By:": "Filter:",
-    "All Projects (12)": "Semua Proyek (12)",
-    "All Projects (9)": "Semua Proyek (9)",
-    "Web Development (6)": "Pengembangan Web (6)",
-    "Web Development (4)": "Pengembangan Web (4)",
-    "Mobile Apps (4)": "Aplikasi Mobile (4)",
-    "Mobile Apps (3)": "Aplikasi Mobile (3)",
+    "All Projects (16)": "Semua Proyek (16)",
+    "All Projects (12)": "Semua Proyek (16)",
+    "All Projects (9)": "Semua Proyek (16)",
+    "Web Development (9)": "Pengembangan Web (9)",
+    "Web Development (6)": "Pengembangan Web (9)",
+    "Web Development (4)": "Pengembangan Web (9)",
+    "Mobile Apps (5)": "Aplikasi Mobile (5)",
+    "Mobile Apps (4)": "Aplikasi Mobile (5)",
+    "Mobile Apps (3)": "Aplikasi Mobile (5)",
     "UI/UX Design (2)": "Desain UI/UX (2)",
     "React Server/Client": "React Server/Client",
     "Supabase & PostgreSQL": "Supabase & PostgreSQL",
@@ -333,11 +508,49 @@ document.addEventListener("DOMContentLoaded", () => {
     "07 / Mobile & AI": "07 / Mobile & AI",
     "08 / Featured Mobile": "08 / Mobile Pilihan",
     "09 / Featured Web": "09 / Web Pilihan",
+    "10 / Mobile": "10 / Aplikasi Mobile",
     "10 / UI/UX Design": "10 / Desain UI/UX",
+    "11 / Mobile & AI": "11 / Mobile & AI",
     "11 / Featured Web": "11 / Web Pilihan",
+    "12 / Mobile": "12 / Aplikasi Mobile",
     "12 / Featured Web": "12 / Web Pilihan",
-    "Total: 12 Web, Mobile & UI/UX Projects": "Total: 12 Proyek Web, Mobile & UI/UX",
-    "Total: 09 Web, Mobile & UI/UX Projects": "Total: 12 Proyek Web, Mobile & UI/UX",
+    "13 / Featured Mobile": "13 / Mobile Pilihan",
+    "14 / Mobile": "14 / Aplikasi Mobile",
+    "15 / UI/UX Design": "15 / Desain UI/UX",
+    "16 / UI/UX Design": "16 / Desain UI/UX",
+    "Total: 16 Web, Mobile & UI/UX Projects": "Total: 16 Proyek Web, Mobile & UI/UX",
+    "Total: 12 Web, Mobile & UI/UX Projects": "Total: 16 Proyek Web, Mobile & UI/UX",
+    "Total: 09 Web, Mobile & UI/UX Projects": "Total: 16 Proyek Web, Mobile & UI/UX",
+    "Pockiva": "Pockiva",
+    "Pockiva — Personal Savings & Finance Tracker": "Pockiva — Pelacak Tabungan & Finansial Pribadi",
+    "Savings Tracker": "Pelacak Tabungan",
+    "Mobile Development • Personal Savings & Finance": "Pengembangan Mobile • Tabungan & Finansial Pribadi",
+    "A Flutter personal savings tracker app engineered with Riverpod and Supabase to manage goal-based saving pockets, cash inflows, and disciplined targets.": "Aplikasi pelacak tabungan pribadi berbasis Flutter dengan Riverpod dan Supabase untuk mengelola kantong tabungan terarah, pencatatan arus kas, dan target finansial yang terukur.",
+    "View Pockiva project details": "Lihat detail proyek Pockiva",
+    "Qoro": "Qoro",
+    "Qoro — AI Product Assistant & Workspace": "Qoro — Asisten Produk AI & Workspace",
+    "Product Assistant": "Asisten Produk",
+    "Mobile & Product Architecture • AI Assistant Ecosystem": "Mobile & Arsitektur Produk • Ekosistem Asisten AI",
+    "An intelligent product architecture assistant combining an Expo / React Native Web PWA with a Telegram bot for automated PRD generation and sprint planning.": "Ekosistem asisten arsitektur produk cerdas yang memadukan PWA Expo / React Native Web dengan bot Telegram untuk pembuatan PRD otomatis dan perencanaan sprint.",
+    "View Qoro project details": "Lihat detail proyek Qoro",
+    "JokiSkripsiku": "JokiSkripsiku",
+    "JokiSkripsiku — Campus Dev Lab & Mentorship Platform": "JokiSkripsiku — Platform Konsultasi & Mentoring Kampus",
+    "Academic Marketplace": "Marketplace Edukasi",
+    "Web Development • Academic Consultation & Marketplace": "Pengembangan Web • Konsultasi Akademik & Marketplace",
+    "An academic assistance marketplace connecting students with verified mentors, featuring escrow rekber payments, live order tracking, and consultation workflows.": "Platform marketplace bantuan akademik yang menghubungkan mahasiswa dengan mentor terverifikasi, dilengkapi pembayaran rekber escrow, pelacakan pesanan, dan alur konsultasi.",
+    "View JokiSkripsiku project details": "Lihat detail proyek JokiSkripsiku",
+    "Loopa": "Loopa",
+    "Loopa — C2C Fashion & Thrift Marketplace": "Loopa — Marketplace Fashion & Thrift C2C",
+    "Fashion E-Commerce": "E-Commerce Fashion",
+    "Web Development • C2C Fashion Marketplace": "Pengembangan Web • Marketplace Fashion C2C",
+    "A playful C2C fashion and thrift marketplace platform featuring dynamic catalog feeds, seller storefronts, secure checkout, and interactive product exploration.": "Platform marketplace fashion dan thrift C2C yang dinamis dengan katalog produk interaktif, etalase penjual, checkout aman, dan eksplorasi produk yang mulus.",
+    "View Loopa project details": "Lihat detail proyek Loopa",
+    "Nikahku": "Nikahku",
+    "Nikahku — Digital Wedding Invitation Platform": "Nikahku — Platform Undangan Digital",
+    "Invitation Platform": "Platform Undangan",
+    "Web Development • Digital Wedding Invitation Platform": "Pengembangan Web • Platform Undangan Digital",
+    "A digital wedding invitation SaaS platform with customizable themes, personalized guest link generation, real-time RSVP tracking, and instant gift registry.": "Platform SaaS undangan pernikahan digital dengan berbagai tema pilihan, generator tautan tamu, pengelolaan buku tamu/RSVP, dan amplop digital terintegrasi.",
+    "View Nikahku project details": "Lihat detail proyek Nikahku",
     "EventKu": "EventKu",
     "Event Platform": "Platform Event",
     "A modern event discovery and instant ticketing platform featuring curated category filters, interactive schedules, and official QR-code e-ticketing.": "Platform penelusuran event modern dan pemesanan tiket instan dengan filter kategori terkurasi, jadwal interaktif, dan e-ticket resmi berbasis kode QR.",
@@ -470,6 +683,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     document.querySelectorAll("[data-language-toggle]").forEach((button) => {
       button.setAttribute("aria-pressed", String(button.dataset.languageToggle === language));
+      button.classList.toggle("active", button.dataset.languageToggle === language);
     });
 
     const openModal = document.querySelector("#modal:not(.hidden)");
@@ -847,15 +1061,18 @@ document.addEventListener("DOMContentLoaded", () => {
       }
     }
 
+    if (modal) modal.scrollTop = 0;
     if (modalDialog) modalDialog.scrollTop = 0;
     modal.classList.remove("hidden");
     document.body.style.overflow = "hidden";
+    if (window.portfolioLenis) window.portfolioLenis.stop();
   };
 
   const closeProjectModal = () => {
     if (!modal) return;
     modal.classList.add("hidden");
     document.body.style.overflow = "";
+    if (window.portfolioLenis) window.portfolioLenis.start();
   };
 
   document.querySelectorAll(".project-view-trigger, .eye-icon, .project-detail-btn").forEach((btn) => {
@@ -889,6 +1106,13 @@ document.addEventListener("DOMContentLoaded", () => {
 
     featureCards.forEach(enableMockupTilt);
     if (modalPreview) enableMockupTilt(modalPreview);
+  }
+
+  if (modal) {
+    modal.addEventListener("wheel", (e) => {
+      // Allow native scrolling inside modal container
+      e.stopPropagation();
+    }, { passive: true });
   }
 
   if (closeModalBtn) {
@@ -963,59 +1187,57 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   // --------------------------------------------------------------------------
-  // 8. All Projects Interactive Filter (Optimized for Pinterest Masonry)
+  // --------------------------------------------------------------------------
+  // 8. All Projects Interactive Filter (Fixed & Animated Counter)
   // --------------------------------------------------------------------------
   const filterButtons = document.querySelectorAll(".filter-btn");
-  const projectItems = document.querySelectorAll(".masonry-item, .archive-card");
-  const archiveProjectsContainer = document.getElementById("archiveProjectsContainer");
-  const filterHideTimers = new WeakMap();
-  if (filterButtons.length > 0 && projectItems.length > 0) {
+  const archiveCards = document.querySelectorAll(".archive-card, .archive-project-card");
+  const filterCountDisplay = document.getElementById("filterCountDisplay");
+
+  if (filterButtons.length > 0 && archiveCards.length > 0) {
+    const totalCount = archiveCards.length;
+
     filterButtons.forEach((btn) => {
       btn.addEventListener("click", () => {
         filterButtons.forEach((b) => b.classList.remove("active"));
         btn.classList.add("active");
 
         const targetCategory = btn.getAttribute("data-filter");
-        if (archiveProjectsContainer) {
-          archiveProjectsContainer.setAttribute("data-active-filter", targetCategory);
+        let visibleCount = 0;
+
+        archiveCards.forEach((card) => {
+          const cardCategory = card.getAttribute("data-category");
+          const shouldShow = targetCategory === "all" || cardCategory === targetCategory;
+
+          if (shouldShow) {
+            visibleCount++;
+            card.classList.remove("is-filtered-out");
+            card.style.display = "";
+            card.style.opacity = "1";
+            card.style.transform = "translateY(0) scale(1)";
+          } else {
+            card.classList.add("is-filtered-out");
+            card.style.display = "none";
+            card.style.opacity = "0";
+            card.style.transform = "translateY(12px) scale(0.96)";
+          }
+        });
+
+        // Update live counter badge
+        if (filterCountDisplay) {
+          const isId = document.documentElement.lang === "id";
+          const countText = isId 
+            ? `[ Menampilkan ${visibleCount} dari ${totalCount} Proyek ]`
+            : `[ Showing ${visibleCount} of ${totalCount} Projects ]`;
+          filterCountDisplay.textContent = countText;
         }
 
-        document.querySelectorAll(".archive-featured-layout, .selected-work-layout").forEach((layout) => {
-          layout.classList.toggle("is-filtered-web", targetCategory === "web");
-          layout.classList.toggle("is-filtered-mobile", targetCategory === "mobile");
-          layout.classList.toggle("is-filtered-design", targetCategory === "design");
-        });
-
-        document.querySelectorAll(".archive-project-grid").forEach((grid) => {
-          grid.classList.toggle("is-filtered", targetCategory !== "all");
-        });
-
-        projectItems.forEach((item) => {
-          const pendingHide = filterHideTimers.get(item);
-          if (pendingHide) {
-            clearTimeout(pendingHide);
-            filterHideTimers.delete(item);
-          }
-
-          const itemCategory = item.getAttribute("data-category");
-          if (targetCategory === "all" || itemCategory === targetCategory) {
-            item.classList.remove("is-filtered-out");
-            item.style.display = "";
-            requestAnimationFrame(() => {
-              item.style.opacity = "1";
-              item.style.transform = "translateY(0) scale(1)";
-            });
-          } else {
-            item.style.opacity = "0";
-            item.style.transform = "translateY(12px) scale(0.97)";
-            const hideTimer = setTimeout(() => {
-              item.classList.add("is-filtered-out");
-              item.style.display = "none";
-              filterHideTimers.delete(item);
-            }, 250);
-            filterHideTimers.set(item, hideTimer);
-          }
-        });
+        // Inform Lenis to update scroll dimensions
+        if (window.portfolioLenis) {
+          setTimeout(() => {
+            window.portfolioLenis.resize();
+          }, 300);
+        }
       });
     });
   }
@@ -1156,16 +1378,11 @@ document.addEventListener("DOMContentLoaded", () => {
         const tailX = this.x - Math.cos(this.angle) * this.length;
         const tailY = this.y - Math.sin(this.angle) * this.length;
 
-        const grad = ctx.createLinearGradient(tailX, tailY, this.x, this.y);
-        grad.addColorStop(0, `rgba(52, 87, 213, 0)`);
-        grad.addColorStop(0.7, `rgba(52, 87, 213, ${0.45 * this.opacity})`);
-        grad.addColorStop(1, `rgba(255, 255, 255, ${0.95 * this.opacity})`);
-
         ctx.beginPath();
         ctx.moveTo(tailX, tailY);
         ctx.lineTo(this.x, this.y);
-        ctx.strokeStyle = grad;
-        ctx.lineWidth = 2.0;
+        ctx.strokeStyle = `rgba(255, 255, 255, ${0.85 * this.opacity})`;
+        ctx.lineWidth = 1.5;
         ctx.shadowColor = "rgba(52, 87, 213, 0.9)";
         ctx.shadowBlur = 9;
         ctx.stroke();
@@ -1449,3 +1666,578 @@ function showCopiedFeedback(btnElement) {
     btnElement.style.backgroundColor = "";
   }, 2200);
 }
+
+// ----------------------------------------------------------------------------
+// 11. Lenis Smooth Scroll & GSAP ScrollTrigger Motion Engine
+// ----------------------------------------------------------------------------
+document.addEventListener("DOMContentLoaded", () => {
+  const reducedMotionQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
+  if (reducedMotionQuery.matches) return;
+
+  // Initialize Lenis Smooth Scrolling with instant responsiveness (Zero Deadzone & Butter-Smooth Momentum)
+  if (typeof Lenis !== "undefined") {
+    const lenis = new Lenis({
+      lerp: 0.1, // Direct, silky response without deadzone lag
+      wheelMultiplier: 1.05,
+      touchMultiplier: 1.5,
+      smoothWheel: true,
+      smoothTouch: false,
+    });
+
+    window.portfolioLenis = lenis;
+
+    // Single unified RAF loop synchronized with GSAP ScrollTrigger
+    if (typeof gsap !== "undefined" && typeof ScrollTrigger !== "undefined") {
+      gsap.registerPlugin(ScrollTrigger);
+      lenis.on("scroll", ScrollTrigger.update);
+
+      gsap.ticker.add((time) => {
+        lenis.raf(time * 1000);
+      });
+      gsap.ticker.lagSmoothing(0);
+
+      // Section Badges & Header Micro-Animations
+      gsap.utils.toArray(".editorial-badge").forEach((el) => {
+        gsap.from(el, {
+          scrollTrigger: {
+            trigger: el,
+            start: "top 88%",
+            toggleActions: "play none none none"
+          },
+          opacity: 0,
+          y: 16,
+          duration: 0.6,
+          ease: "power2.out"
+        });
+      });
+
+      // Guarantee archive cards are 100% visible
+      document.querySelectorAll(".archive-project-card").forEach((card) => {
+        card.style.opacity = "1";
+        card.style.display = "flex";
+        card.style.visibility = "visible";
+      });
+
+      // Experience Timeline Cards Stagger
+      gsap.utils.toArray(".exp-dramatic-card").forEach((card) => {
+        gsap.from(card, {
+          scrollTrigger: {
+            trigger: card,
+            start: "top 88%",
+            toggleActions: "play none none none"
+          },
+          opacity: 0,
+          x: -24,
+          duration: 0.7,
+          ease: "power2.out"
+        });
+      });
+    }
+
+    // Lenis Smooth Navigation Anchor Links
+    document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+      anchor.addEventListener("click", function (e) {
+        const targetId = this.getAttribute("href");
+        if (targetId && targetId !== "#" && targetId.startsWith("#")) {
+          const targetEl = document.querySelector(targetId);
+          if (targetEl) {
+            e.preventDefault();
+            lenis.scrollTo(targetEl, { offset: -70 });
+          }
+        }
+      });
+    });
+  }
+
+  // --------------------------------------------------------------------------
+  // 12. 3D Card Arc Carousel & Curved Track Controller
+  // --------------------------------------------------------------------------
+  const arcStage = document.getElementById("arcCarouselStage");
+  const arcTrack = document.getElementById("arcCarouselTrack");
+  const arcCards = Array.from(document.querySelectorAll("#arcCarouselTrack .arc-card"));
+  const arcPrevBtn = document.getElementById("arcPrevBtn");
+  const arcNextBtn = document.getElementById("arcNextBtn");
+  const arcActiveIndexEl = document.getElementById("carouselActiveIndex");
+  const arcTotalCountEl = document.getElementById("carouselTotalCount");
+  const arcIndicators = Array.from(document.querySelectorAll("#arcIndicators [data-indicator]"));
+
+  if (arcTrack && arcCards.length > 0) {
+    let currentArcIndex = 0;
+    const totalArcCards = arcCards.length;
+    if (arcTotalCountEl) {
+      arcTotalCountEl.textContent = String(totalArcCards).padStart(2, "0");
+    }
+
+    const updateArcCarousel = (index, immediate = false) => {
+      currentArcIndex = (index + totalArcCards) % totalArcCards;
+
+      if (arcActiveIndexEl) {
+        arcActiveIndexEl.textContent = String(currentArcIndex + 1).padStart(2, "0");
+      }
+
+      // Update indicators
+      arcIndicators.forEach((ind, i) => {
+        if (i === currentArcIndex) {
+          ind.className = "w-8 h-2 rounded-full bg-[#00f0ff] transition-all duration-300";
+        } else {
+          ind.className = "w-2.5 h-2 rounded-full bg-white/20 hover:bg-white/50 transition-all duration-300";
+        }
+      });
+
+      // Compute card width + gap for centering
+      const cardRect = arcCards[0].getBoundingClientRect();
+      const cardWidth = cardRect.width || 420;
+      const gap = 36;
+      const step = cardWidth + gap;
+
+      // Track offset to center the active card
+      const targetTrackX = -currentArcIndex * step;
+
+      if (typeof gsap !== "undefined" && !immediate) {
+        gsap.to(arcTrack, {
+          x: targetTrackX,
+          duration: 0.7,
+          ease: "power3.out"
+        });
+      } else {
+        arcTrack.style.transform = `translateX(${targetTrackX}px)`;
+      }
+
+      // 3D cylindrical perspective on each card
+      arcCards.forEach((card, i) => {
+        const offset = i - currentArcIndex;
+        const isActive = i === currentArcIndex;
+
+        card.classList.toggle("is-active", isActive);
+
+        if (typeof gsap !== "undefined") {
+          const rotY = Math.max(-28, Math.min(28, offset * 12));
+          const transZ = isActive ? 50 : -Math.min(180, Math.abs(offset) * 45);
+          const cardScale = isActive ? 1.04 : Math.max(0.88, 1 - Math.abs(offset) * 0.05);
+          const opacity = isActive ? 1 : Math.max(0.45, 1 - Math.abs(offset) * 0.22);
+
+          gsap.to(card, {
+            rotationY: rotY,
+            z: transZ,
+            scale: cardScale,
+            opacity: opacity,
+            duration: 0.65,
+            ease: "power2.out",
+            overwrite: "auto"
+          });
+        }
+      });
+    };
+
+    // Initialize position
+    updateArcCarousel(0, true);
+
+    if (arcPrevBtn) {
+      arcPrevBtn.addEventListener("click", (e) => {
+        e.preventDefault();
+        updateArcCarousel(currentArcIndex - 1);
+      });
+    }
+
+    if (arcNextBtn) {
+      arcNextBtn.addEventListener("click", (e) => {
+        e.preventDefault();
+        updateArcCarousel(currentArcIndex + 1);
+      });
+    }
+
+    // Direct card click jumps to card
+    arcCards.forEach((card, idx) => {
+      card.addEventListener("click", (e) => {
+        if (e.target.closest(".project-view-trigger") || e.target.closest("a")) return;
+        if (idx !== currentArcIndex) {
+          e.preventDefault();
+          updateArcCarousel(idx);
+        }
+      });
+    });
+
+    // Indicator clicks
+    arcIndicators.forEach((btn, idx) => {
+      btn.addEventListener("click", () => updateArcCarousel(idx));
+    });
+
+    // Touch / Pointer Drag
+    let isDragging = false;
+    let startX = 0;
+    const dragThreshold = 45;
+
+    arcTrack.addEventListener("pointerdown", (e) => {
+      isDragging = true;
+      startX = e.clientX;
+    });
+
+    window.addEventListener("pointerup", (e) => {
+      if (!isDragging) return;
+      isDragging = false;
+      const diffX = e.clientX - startX;
+      if (diffX < -dragThreshold) {
+        updateArcCarousel(currentArcIndex + 1);
+      } else if (diffX > dragThreshold) {
+        updateArcCarousel(currentArcIndex - 1);
+      }
+    });
+
+    if (arcStage) {
+      arcStage.addEventListener("keydown", (e) => {
+        if (e.key === "ArrowLeft") updateArcCarousel(currentArcIndex - 1);
+        if (e.key === "ArrowRight") updateArcCarousel(currentArcIndex + 1);
+      });
+    }
+  }
+
+  // --------------------------------------------------------------------------
+  // 13. Magnetic Cursor Attraction Engine ([data-magnetic])
+  // --------------------------------------------------------------------------
+  if (typeof gsap !== "undefined" && !reducedMotionQuery.matches) {
+    const magneticElements = document.querySelectorAll("[data-magnetic]");
+    magneticElements.forEach((el) => {
+      const xTo = gsap.quickTo(el, "x", { duration: 0.35, ease: "power3.out" });
+      const yTo = gsap.quickTo(el, "y", { duration: 0.35, ease: "power3.out" });
+
+      el.addEventListener("mousemove", (e) => {
+        const rect = el.getBoundingClientRect();
+        const centerX = rect.left + rect.width / 2;
+        const centerY = rect.top + rect.height / 2;
+        const dx = (e.clientX - centerX) * 0.35;
+        const dy = (e.clientY - centerY) * 0.35;
+        xTo(dx);
+        yTo(dy);
+      });
+
+      el.addEventListener("mouseleave", () => {
+        gsap.to(el, { x: 0, y: 0, duration: 0.6, ease: "elastic.out(1, 0.4)" });
+      });
+    });
+  }
+
+  // --------------------------------------------------------------------------
+  // 14. Layered Parallax Depth Engine (Ambient Orbs & Hero Viewport)
+  // --------------------------------------------------------------------------
+  if (typeof gsap !== "undefined" && typeof ScrollTrigger !== "undefined" && !reducedMotionQuery.matches) {
+    gsap.utils.toArray(".arc-ambient-orb").forEach((orb) => {
+      gsap.to(orb, {
+        yPercent: -25,
+        ease: "none",
+        scrollTrigger: {
+          trigger: orb.parentElement,
+          start: "top bottom",
+          end: "bottom top",
+          scrub: 1.2
+        }
+      });
+    });
+
+    const heroPhotoStage = document.getElementById("heroPhotoStage");
+    if (heroPhotoStage) {
+      gsap.to(heroPhotoStage, {
+        y: 45,
+        ease: "none",
+        scrollTrigger: {
+          trigger: "#home",
+          start: "top top",
+          end: "bottom top",
+          scrub: 0.8
+        }
+      });
+    }
+  }
+
+  // Initialize Horizontal Focus Carousel & Studio Clock
+  initFocusCarousel();
+  initStudioClock();
+});
+
+// --------------------------------------------------------------------------
+// 15. Horizontal Focus Coverflow Carousel Engine (Depth-of-Field Stage)
+// --------------------------------------------------------------------------
+function initFocusCarousel() {
+  const track = document.getElementById("focusCarouselTrack");
+  const viewport = document.querySelector(".focus-carousel-viewport");
+  const slides = document.querySelectorAll(".focus-carousel-slide");
+  const prevBtn = document.getElementById("sliderPrevBtn");
+  const nextBtn = document.getElementById("sliderNextBtn");
+  const currentIndexEl = document.getElementById("sliderCurrentIndex");
+  const totalCountEl = document.getElementById("sliderTotalCount");
+  const dotsContainer = document.getElementById("sliderDotsContainer");
+
+  if (!track || !slides.length) return;
+
+  let currentIndex = 0;
+  const total = slides.length;
+
+  if (totalCountEl) {
+    totalCountEl.textContent = String(total).padStart(2, "0");
+  }
+
+  // Generate Pagination Dots
+  if (dotsContainer) {
+    dotsContainer.innerHTML = "";
+    slides.forEach((_, idx) => {
+      const dot = document.createElement("button");
+      dot.type = "button";
+      dot.className = `slider-dot ${idx === 0 ? "is-active" : ""}`;
+      dot.setAttribute("aria-label", `Slide ${idx + 1}`);
+      dot.addEventListener("click", () => goToSlide(idx));
+      dotsContainer.appendChild(dot);
+    });
+  }
+
+  function goToSlide(index) {
+    if (index < 0) index = 0;
+    if (index >= total) index = total - 1;
+    currentIndex = index;
+
+    // Calculate center offset
+    const activeSlide = slides[currentIndex];
+    const viewportWidth = viewport.offsetWidth;
+    const slideOffset = activeSlide.offsetLeft;
+    const slideWidth = activeSlide.offsetWidth;
+    const translateX = (viewportWidth / 2) - (slideOffset + slideWidth / 2);
+
+    track.style.transform = `translateX(${translateX}px)`;
+
+    // Update active / blurred states
+    slides.forEach((slide, idx) => {
+      if (idx === currentIndex) {
+        slide.classList.add("is-active");
+      } else {
+        slide.classList.remove("is-active");
+      }
+    });
+
+    // Update numeric counter
+    if (currentIndexEl) {
+      currentIndexEl.textContent = String(currentIndex + 1).padStart(2, "0");
+    }
+
+    // Update dots
+    if (dotsContainer) {
+      const dots = dotsContainer.querySelectorAll(".slider-dot");
+      dots.forEach((dot, idx) => {
+        dot.classList.toggle("is-active", idx === currentIndex);
+      });
+    }
+  }
+
+  // Allow clicking on any blurred side slide to bring it to center
+  slides.forEach((slide, idx) => {
+    slide.addEventListener("click", (e) => {
+      if (e.target.closest("a") || e.target.closest("button.project-detail-btn")) return;
+      if (idx !== currentIndex) {
+        e.preventDefault();
+        goToSlide(idx);
+      }
+    });
+  });
+
+  if (prevBtn) {
+    prevBtn.addEventListener("click", () => {
+      goToSlide((currentIndex - 1 + total) % total);
+    });
+  }
+
+  if (nextBtn) {
+    nextBtn.addEventListener("click", () => {
+      goToSlide((currentIndex + 1) % total);
+    });
+  }
+
+  // Keyboard navigation
+  window.addEventListener("keydown", (e) => {
+    if (!viewport) return;
+    const rect = viewport.getBoundingClientRect();
+    const inView = rect.top < window.innerHeight && rect.bottom > 0;
+    if (!inView) return;
+
+    if (e.key === "ArrowLeft") {
+      goToSlide((currentIndex - 1 + total) % total);
+    } else if (e.key === "ArrowRight") {
+      goToSlide((currentIndex + 1) % total);
+    }
+  });
+
+  // Touch & Swipe gestures
+  let touchStartX = 0;
+  let touchEndX = 0;
+
+  viewport.addEventListener("touchstart", (e) => {
+    touchStartX = e.changedTouches[0].screenX;
+  }, { passive: true });
+
+  viewport.addEventListener("touchend", (e) => {
+    touchEndX = e.changedTouches[0].screenX;
+    const deltaX = touchStartX - touchEndX;
+    if (Math.abs(deltaX) > 40) {
+      if (deltaX > 0) {
+        goToSlide((currentIndex + 1) % total);
+      } else {
+        goToSlide((currentIndex - 1 + total) % total);
+      }
+    }
+  }, { passive: true });
+
+  // Recalculate on window resize
+  window.addEventListener("resize", () => {
+    goToSlide(currentIndex);
+  });
+
+  // Start with Slide 0 centered
+  setTimeout(() => {
+    goToSlide(0);
+  }, 100);
+}
+
+// --------------------------------------------------------------------------
+// 16. Live Studio Telemetry Clock
+// --------------------------------------------------------------------------
+function initStudioClock() {
+  const clockEl = document.getElementById("liveClock");
+  if (!clockEl) return;
+
+  function update() {
+    const now = new Date();
+    const options = { timeZone: "Asia/Jakarta", hour12: false, hour: "2-digit", minute: "2-digit", second: "2-digit" };
+    clockEl.textContent = `${now.toLocaleTimeString("en-GB", options)} WIB`;
+  }
+  update();
+  setInterval(update, 1000);
+}
+
+// --------------------------------------------------------------------------
+// --------------------------------------------------------------------------
+// 17. Draggable Technology Stack Physics Arena (Chaotic Overlapping & Clustered Stacks)
+// --------------------------------------------------------------------------
+function initDraggableStack() {
+  const arena = document.getElementById("stackArena");
+  const tokens = document.querySelectorAll(".draggable-stack-token");
+  const resetBtn = document.getElementById("resetStackBtn");
+  if (!arena || !tokens.length) return;
+
+  function scatterTokens() {
+    const arenaWidth = arena.clientWidth || 800;
+    const arenaHeight = arena.clientHeight || 620;
+
+    tokens.forEach((token, idx) => {
+      // Natural chaotic distribution: allow overlapping coordinates across arena
+      const maxW = Math.max(100, arenaWidth - 140);
+      const maxH = Math.max(100, arenaHeight - 110);
+
+      // Random position with clustering
+      const x = Math.floor(Math.random() * maxW) + 15;
+      const y = Math.floor(Math.random() * maxH) + 15;
+
+      // Random expressive rotation between -28deg and +28deg
+      const rot = ((Math.random() - 0.5) * 56).toFixed(1);
+
+      // Natural vertical stacking (z-index between 1 and 35)
+      const zIndex = Math.floor(Math.random() * 35) + 1;
+
+      token.style.left = `${x}px`;
+      token.style.top = `${y}px`;
+      token.style.transform = `rotate(${rot}deg)`;
+      token.style.zIndex = zIndex;
+      token.dataset.currentRot = rot;
+    });
+  }
+
+  scatterTokens();
+  if (resetBtn) resetBtn.addEventListener("click", scatterTokens);
+
+  tokens.forEach((token) => {
+    let isDragging = false;
+    let startX = 0;
+    let startY = 0;
+    let initialLeft = 0;
+    let initialTop = 0;
+
+    token.addEventListener("pointerdown", (e) => {
+      isDragging = true;
+      token.classList.add("is-dragging");
+      token.setPointerCapture(e.pointerId);
+      startX = e.clientX;
+      startY = e.clientY;
+      initialLeft = parseFloat(token.style.left) || token.offsetLeft;
+      initialTop = parseFloat(token.style.top) || token.offsetTop;
+      
+      // Elevate dragged token to highest layer
+      token.style.zIndex = "9999";
+      const currentRot = token.dataset.currentRot || 0;
+      token.style.transform = `scale(1.15) rotate(${currentRot}deg)`;
+    });
+
+    token.addEventListener("pointermove", (e) => {
+      if (!isDragging) return;
+      const dx = e.clientX - startX;
+      const dy = e.clientY - startY;
+      const arenaRect = arena.getBoundingClientRect();
+      const tokenWidth = token.offsetWidth;
+      const tokenHeight = token.offsetHeight;
+
+      let newX = initialLeft + dx;
+      let newY = initialTop + dy;
+
+      // Keep within arena bounds with buffer
+      newX = Math.max(6, Math.min(arenaRect.width - tokenWidth - 6, newX));
+      newY = Math.max(6, Math.min(arenaRect.height - tokenHeight - 6, newY));
+
+      token.style.left = `${newX}px`;
+      token.style.top = `${newY}px`;
+    });
+
+    const stopDrag = (e) => {
+      if (!isDragging) return;
+      isDragging = false;
+      token.classList.remove("is-dragging");
+      try { token.releasePointerCapture(e.pointerId); } catch (_) {}
+      
+      const currentRot = token.dataset.currentRot || 0;
+      token.style.transform = `scale(1) rotate(${currentRot}deg)`;
+      token.style.zIndex = "50";
+    };
+
+    token.addEventListener("pointerup", stopDrag);
+    token.addEventListener("pointercancel", stopDrag);
+  });
+}
+
+// --------------------------------------------------------------------------
+// 18. Sculpted Photo 3D Mouse Parallax Tilt (Item 9)
+// --------------------------------------------------------------------------
+function initSculptedPhotoTilt() {
+  const stages = document.querySelectorAll(".sculpted-portrait-stage");
+  stages.forEach((stage) => {
+    const wrapper = stage.querySelector(".sculpted-portrait-wrapper");
+    if (!wrapper) return;
+
+    stage.addEventListener("pointermove", (e) => {
+      if (e.pointerType === "touch") return;
+      const rect = stage.getBoundingClientRect();
+      const x = (e.clientX - rect.left) / rect.width - 0.5;
+      const y = (e.clientY - rect.top) / rect.height - 0.5;
+      wrapper.style.transform = `perspective(1000px) rotateX(${-y * 14}deg) rotateY(${x * 16}deg) scale3d(1.02, 1.02, 1.02)`;
+    });
+
+    stage.addEventListener("pointerleave", () => {
+      wrapper.style.transform = "perspective(1000px) rotateX(0deg) rotateY(0deg) scale3d(1, 1, 1)";
+    });
+  });
+}
+
+// Attach Draggable Stack and Sculpted Tilt initialization
+document.addEventListener("DOMContentLoaded", () => {
+  initDraggableStack();
+  initSculptedPhotoTilt();
+  
+  // Guarantee archive cards are visible immediately
+  document.querySelectorAll(".archive-project-card").forEach((card) => {
+    card.style.opacity = "1";
+    card.style.display = "flex";
+    card.style.visibility = "visible";
+  });
+});

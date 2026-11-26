@@ -4,1162 +4,797 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Agung Rizki Saputra | Creative Developer & UI/UX Designer</title>
+  <title>Agung Rizki Saputra — Creative Developer &amp; UI/UX Engineer</title>
   <meta name="description"
-    content="Portfolio of Agung Rizki Saputra — Creative Developer and UI/UX Designer. Informatics Engineering graduate who designs clean, secure, and user-oriented web applications." />
+    content="Personal portfolio of Agung Rizki Saputra. Creative Developer and UI/UX Designer. Informatics Engineering graduate crafting clean, secure, and user-oriented web applications." />
 
-  <!-- Google Fonts -->
+  <!-- Google Fonts: Space Grotesk, Plus Jakarta Sans, JetBrains Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700;800&display=swap"
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700;800;900&display=swap"
     rel="stylesheet">
 
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
 
-  <!-- Font Awesome 6 -->
+  <!-- Font Awesome 6 Icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css">
 
   <!-- Custom Design System Stylesheet -->
   <link rel="stylesheet" href="css/style.css" />
 </head>
 
-<body class="bg-white text-[#171717] antialiased selection:bg-[#3457d5] selection:text-white">
+<body class="bg-[#08080a] text-[#ffffff] antialiased selection:bg-[#2563eb] selection:text-[#ffffff]">
 
   <!-- ====================================================================
-         Navbar (Clean White Editorial)
-         ==================================================================== -->
-  <!-- ====================================================================
-         Navbar (Futuristic Glassmorphic Floating Island)
-         ==================================================================== -->
-  <nav id="navbar" class="transition-all duration-300" aria-label="Main Navigation">
-
-    <!-- Brand Monogram with Status Beacon -->
-    <a href="#home" class="brand-mark group" aria-label="Home">
+       1. Top Architectural Studio Header (Ultra-Luxury Floating Dock)
+       ==================================================================== -->
+  <header id="navbar" class="studio-luxury-navbar" aria-label="Primary Navigation">
+    <!-- Brand Identity Monogram & Status -->
+    <a href="#home" class="brand-mark group" aria-label="Agung Rizki Saputra Home">
       <span class="brand-emblem">
         <span>ARS</span>
-        <span class="brand-status-dot"></span>
+        <span class="brand-status-dot" title="Available for opportunities"></span>
       </span>
-      <span class="font-['Space_Grotesk'] font-bold text-sm tracking-tight hidden sm:inline-block">
-        Agung Rizki Saputra<span class="text-[#3457d5]">.</span>
-      </span>
+      <div class="brand-title-wrap">
+        <span class="brand-name font-['Space_Grotesk']">AGUNG RIZKI SAPUTRA</span>
+        <span class="brand-subtitle font-mono">Software Engineer</span>
+      </div>
     </a>
 
-    <!-- Modern Nav Links Cluster -->
-    <div class="hidden lg:flex items-center nav-links-cluster">
-      <a href="#about" class="nav-link">About</a>
-      <a href="#skills" class="nav-link">Skills</a>
-      <a href="#project" class="nav-link">Projects</a>
+    <!-- Minimalist Architectural Nav Links Cluster (Desktop) -->
+    <nav class="nav-links-cluster hidden md:flex" aria-label="Desktop Navigation">
+      <a href="#work" class="nav-link">Works</a>
+      <a href="#about" class="nav-link">Profile</a>
+      <a href="#skills" class="nav-link">Capabilities</a>
       <a href="#experience" class="nav-link">Experience</a>
-      <!-- <a href="#education" class="nav-link">Education</a> -->
-      <a href="#contact" class="nav-link">Contact</a>
-    </div>
-
-    <!-- Right Quick CTA & Mobile Hamburger -->
-    <div class="flex items-center gap-2.5">
-      <div class="language-switch" role="group" aria-label="Choose language">
-        <button type="button" data-language-toggle="en" aria-pressed="true">EN</button>
-        <button type="button" data-language-toggle="id" aria-pressed="false">ID</button>
-      </div>
-      <a href="#contact" class="hidden sm:inline-flex nav-cta-btn">
-        <span>Let's Talk</span>
-        <i class="fas fa-arrow-right text-[10px]"></i>
-      </a>
-
-      <button id="menu-toggle"
-        class="lg:hidden p-2 rounded-full bg-[#f7f7f5] border border-[#e8e8e6] text-[#171717] hover:bg-[#eaeaea] transition-colors"
-        aria-label="Toggle Navigation Menu" aria-expanded="false">
-        <i class="fas fa-bars-staggered text-sm"></i>
-      </button>
-    </div>
-
-  </nav>
-
-  <!-- Mobile Backdrop (Root Level — Strictly Hidden on Desktop) -->
-  <div id="mobile-backdrop" class="lg:hidden"></div>
-
-  <!-- Mobile Navigation Drawer (Root Level — Strictly Hidden on Desktop) -->
-  <aside id="mobile-menu" class="lg:hidden" aria-label="Mobile Navigation">
-    <div class="flex items-center justify-between border-b border-[#e8e8e6] pb-5 mb-8">
-      <div class="flex items-center gap-2.5">
-        <span
-          class="w-8 h-8 rounded-full bg-[#171717] text-white flex items-center justify-center font-mono font-bold text-xs">ARS</span>
-        <span class="font-['Space_Grotesk'] font-bold text-[#171717] text-lg">Agung Rizki Saputra</span>
-      </div>
-      <button id="close-menu"
-        class="w-8 h-8 rounded-full bg-[#f7f7f5] text-[#737373] hover:text-[#171717] flex items-center justify-center text-xl transition-transform hover:rotate-90"
-        aria-label="Close Mobile Menu">
-        &times;
-      </button>
-    </div>
-
-    <nav class="flex flex-col space-y-3 font-mono text-sm uppercase tracking-wider">
-      <div class="language-switch w-fit mb-2" role="group" aria-label="Choose language">
-        <button type="button" data-language-toggle="en" aria-pressed="true">EN</button>
-        <button type="button" data-language-toggle="id" aria-pressed="false">ID</button>
-      </div>
-      <a href="#home"
-        class="py-2.5 px-3 rounded-lg hover:bg-[#f7f7f5] text-[#737373] hover:text-[#171717] transition-colors">00.
-        Home</a>
-      <a href="#about"
-        class="py-2.5 px-3 rounded-lg hover:bg-[#f7f7f5] text-[#737373] hover:text-[#3457d5] transition-colors">01.
-        About Me</a>
-      <a href="#skills"
-        class="py-2.5 px-3 rounded-lg hover:bg-[#f7f7f5] text-[#737373] hover:text-[#3457d5] transition-colors">02.
-        Skills & Tech</a>
-      <a href="#project"
-        class="py-2.5 px-3 rounded-lg hover:bg-[#f7f7f5] text-[#737373] hover:text-[#3457d5] transition-colors">03.
-        Selected Work</a>
-      <a href="#experience"
-        class="py-2.5 px-3 rounded-lg hover:bg-[#f7f7f5] text-[#737373] hover:text-[#3457d5] transition-colors">04.
-        Experience</a>
-      <a href="#contact"
-        class="py-2.5 px-3 rounded-lg hover:bg-[#f7f7f5] text-[#737373] hover:text-[#3457d5] transition-colors">05.
-        Contact</a>
-      <a href="all-projects.html"
-        class="py-2.5 px-3 rounded-lg bg-[#f0f4ff] text-[#3457d5] font-semibold hover:bg-[#3457d5] hover:text-white transition-colors mt-4">
-        <i class="fas fa-layer-group mr-2"></i> All Projects Archive (12)
-      </a>
     </nav>
 
-    <div class="mt-auto pt-6 border-t border-[#e8e8e6] font-mono text-xs text-[#737373]">
-      <p class="mb-1.5 font-medium text-[#171717]">agungriskisaputra64@gmail.com</p>
-      <p class="text-[#a3a3a3]">&copy; 2026 Agung Rizki Saputra</p>
+    <!-- Controls & Action Cluster -->
+    <div class="nav-action-cluster">
+      <!-- High-End Bilingual Toggle -->
+      <div class="language-switch" role="group" aria-label="Language selection">
+        <button type="button" data-language-toggle="en" class="lang-btn active" aria-pressed="true">EN</button>
+        <button type="button" data-language-toggle="id" class="lang-btn" aria-pressed="false">ID</button>
+      </div>
+
+      <!-- Direct Luxury CTA Button -->
+      <a href="#contact" class="nav-cta-btn hidden sm:inline-flex" data-magnetic>
+        <span>Initiate Contact</span>
+        <i class="fas fa-arrow-up-right text-[10px] cta-arrow"></i>
+      </a>
+
+      <!-- Mobile Menu Trigger -->
+      <button id="menu-toggle" class="mobile-menu-trigger md:hidden" aria-label="Open Navigation Menu">
+        <i class="fas fa-bars text-xs"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Backdrop & Panel -->
+  <div id="mobile-backdrop" class="fixed inset-0 bg-black/80 z-[9998] hidden backdrop-blur-sm"></div>
+  <aside id="mobile-menu"
+    class="fixed top-0 right-0 w-80 max-w-full h-full bg-[#0c0c12] border-l border-[#22222e] z-[9999] p-7 flex flex-col justify-between transform translate-x-full transition-transform duration-300">
+    <div>
+      <div class="flex items-center justify-between pb-5 border-b border-[#22222e] mb-6">
+        <div class="flex items-center gap-2.5">
+          <span
+            class="w-7 h-7 rounded-full bg-[#161622] border border-[#2a2a3e] text-white font-mono text-[10px] font-bold flex items-center justify-center">ARS</span>
+          <span class="font-['Space_Grotesk'] font-bold text-white text-xs tracking-tight">AGUNG RIZKI SAPUTRA</span>
+        </div>
+        <button id="close-menu"
+          class="w-8 h-8 rounded-full bg-[#161622] border border-[#2a2a3e] text-[#a1a1aa] hover:text-white flex items-center justify-center transition-colors"
+          aria-label="Close menu">
+          <i class="fas fa-xmark text-xs"></i>
+        </button>
+      </div>
+      <nav class="flex flex-col gap-3.5 font-mono text-xs uppercase tracking-wider">
+        <a href="#home"
+          class="mobile-nav-link text-[#a1a1aa] hover:text-white hover:translate-x-1 transition-all py-1.5 flex items-center justify-between">
+          <span>Home</span>
+          <i class="fas fa-arrow-right text-[10px] text-[#404050]"></i>
+        </a>
+        <a href="#work"
+          class="mobile-nav-link text-[#a1a1aa] hover:text-white hover:translate-x-1 transition-all py-1.5 flex items-center justify-between">
+          <span>Works</span>
+          <i class="fas fa-arrow-right text-[10px] text-[#404050]"></i>
+        </a>
+        <a href="#about"
+          class="mobile-nav-link text-[#a1a1aa] hover:text-white hover:translate-x-1 transition-all py-1.5 flex items-center justify-between">
+          <span>Profile</span>
+          <i class="fas fa-arrow-right text-[10px] text-[#404050]"></i>
+        </a>
+        <a href="#skills"
+          class="mobile-nav-link text-[#a1a1aa] hover:text-white hover:translate-x-1 transition-all py-1.5 flex items-center justify-between">
+          <span>Capabilities</span>
+          <i class="fas fa-arrow-right text-[10px] text-[#404050]"></i>
+        </a>
+        <a href="#experience"
+          class="mobile-nav-link text-[#a1a1aa] hover:text-white hover:translate-x-1 transition-all py-1.5 flex items-center justify-between">
+          <span>Experience</span>
+          <i class="fas fa-arrow-right text-[10px] text-[#404050]"></i>
+        </a>
+        <a href="#contact"
+          class="mobile-nav-link text-[#a1a1aa] hover:text-white hover:translate-x-1 transition-all py-1.5 flex items-center justify-between">
+          <span>Contact</span>
+          <i class="fas fa-arrow-right text-[10px] text-[#404050]"></i>
+        </a>
+      </nav>
+    </div>
+    <div class="font-mono text-xs text-[#71717a] pt-5 border-t border-[#22222e]">
+      <p class="text-white mb-1">agungriskisaputra64@gmail.com</p>
+      <p>&copy; 2026 Agung Rizki Saputra</p>
     </div>
   </aside>
 
   <!-- ====================================================================
-         Hero Section with Interactive Constellations ("Rasi Bintang")
-         ==================================================================== -->
-  <header id="home" class="hero-section editorial-grid-clean relative overflow-hidden">
+       2. Hero Section — "The Name as Monument"
+       ==================================================================== -->
+  <section id="home"
+    class="min-h-screen pt-32 pb-20 px-6 lg:px-12 max-w-[1440px] mx-auto flex flex-col justify-between">
 
-    <!-- Interactive Constellation Canvas ("Rasi Bintang Engine") -->
-    <canvas id="constellationCanvas" aria-hidden="true"></canvas>
+    <!-- Top Studio Telemetry Bar -->
+    <div
+      class="flex flex-wrap items-center justify-between gap-4 font-mono text-xs uppercase tracking-widest text-[#a1a1aa] pb-8 border-b border-[#22222a]">
+      <div class="flex items-center gap-3">
+        <span class="w-2 h-2 bg-[#10b981] rounded-full inline-block animate-pulse"></span>
+        <span class="text-white font-bold">AVAILABLE FOR FULL-TIME &amp; CONTRACTS</span>
+        <div class="micro-audio-meter hidden sm:flex ml-2">
+          <span></span><span></span><span></span><span></span>
+        </div>
+      </div>
+    </div>
 
-    <!-- Soft Glowing Celestial Nebulae -->
-    <div class="celestial-nebula celestial-nebula-blue" aria-hidden="true"></div>
-    <div class="celestial-nebula celestial-nebula-purple" aria-hidden="true"></div>
+    <!-- The Monumental Typographic Headline -->
+    <div class="py-10 lg:py-16 select-none">
+      <div class="flex flex-wrap items-center gap-3 font-mono text-xs uppercase tracking-widest mb-4">
+        <span
+          class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#14141e] border border-[#242436] text-[#60a5fa] font-bold text-[11px]">
+          <span class="w-1.5 h-1.5 rounded-full bg-[#2563eb] animate-pulse"></span>
+          PRIMARY IDENTITY
+        </span>
+        <span class="text-[#404050] hidden sm:inline">&bull;</span>
+        <span class="text-[#a1a1aa] font-semibold text-[11px] sm:text-xs">CREATIVE DEVELOPER &bull; UI/UX SPECIALIST
+          &bull; SYSTEM ARCHITECT</span>
+      </div>
+      <h1 class="monument-headline tracking-tighter" aria-label="Agung Rizki Saputra">
+        <span class="monument-line hover:text-[#2563eb] transition-colors duration-300">AGUNG RIZKI</span>
+        <span class="monument-line text-white hover:text-[#2563eb] transition-colors duration-300">SAPUTRA<span
+            class="text-[#2563eb]">.</span></span>
+      </h1>
+    </div>
 
-    <!-- Orbital Rings & Constellation Beacons -->
-    <div class="celestial-orbit-ring w-[680px] h-[680px] -top-24 -right-24" aria-hidden="true"></div>
-    <div class="celestial-orbit-ring w-[440px] h-[440px] -bottom-20 -left-20" aria-hidden="true"></div>
-    <div class="constellation-beacon top-[22%] left-[10%]" aria-hidden="true"></div>
-    <div class="constellation-beacon top-[38%] right-[12%]" aria-hidden="true"></div>
-    <div class="constellation-beacon bottom-[24%] left-[42%]" aria-hidden="true"></div>
+    <!-- Asymmetric Split Stage: Left Manifesto & Right Cinematic Viewport -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-end pt-8 border-t border-[#22222a]">
 
-    <div class="max-w-7xl mx-auto px-6 w-full relative z-10">
-
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
-
-        <!-- Left Editorial Content (Span 7) -->
-        <div class="lg:col-span-7 flex flex-col items-start">
-
-          <!-- Availability Badge with Celestial Star -->
-          <div class="editorial-badge accent mb-6">
-            <span class="status-indicator-dot"></span>
-            <span>Available for Full-Time & Freelance &bull; 2026</span>
+      <!-- Left Column: Manifesto & Actions (Span 7) -->
+      <div class="lg:col-span-7 flex flex-col justify-between">
+        <div class="mb-8">
+          <div class="font-mono text-xs text-[#2563eb] font-bold uppercase tracking-widest mb-3">
+            Primary Discipline &bull; <span id="dynamic-text" class="text-white border-b border-white pb-0.5"></span>
           </div>
-
-          <!-- Primary Headline -->
-          <h1 class="hero-editorial-title mb-6">
-            Agung Rizki<br />
-            <span class="text-[#3457d5]">
-              Saputra.
-            </span>
-          </h1>
-
-          <!-- Dynamic Role Ticker -->
-          <div class="font-mono text-base sm:text-xl text-[#737373] mb-6 flex items-center flex-wrap gap-2">
-            <span>Specializing in</span>
-            <span id="dynamic-text" class="text-[#171717] font-bold border-b-2 border-[#3457d5] pb-0.5"></span>
-          </div>
-
-          <!-- Editorial Bio -->
-          <p class="text-[#737373] text-base sm:text-lg leading-relaxed max-w-2xl mb-8">
-            Informatics Engineering graduate with a strong focus on <strong class="text-[#171717] font-semibold">Web
-              Development</strong>, <strong class="text-[#171717] font-semibold">UI/UX Design</strong>, and <strong
-              class="text-[#171717] font-semibold">Secure Coding principles</strong>. Building functional, responsive
-            web experiences with deliberate visual poise.
+          <p class="text-xl sm:text-2xl lg:text-3xl font-light text-[#d4d4d8] leading-snug tracking-tight max-w-2xl">
+            Informatics Engineering graduate focused on building performant web applications, rigorous design systems in
+            Figma, and defensive secure coding architectures.
           </p>
-
-          <!-- Actions CTA -->
-          <div class="flex flex-wrap items-center gap-4 mb-12">
-            <a href="#project" class="btn-primary">
-              <span>View Featured Work</span>
-              <i class="fas fa-arrow-down text-xs"></i>
-            </a>
-            <a href="https://drive.google.com/file/d/1EiYzSRCTmEtfHWWNj8dNcFuiRE2CDEbF/view?usp=sharing" target="_blank"
-              rel="noopener noreferrer" class="btn-secondary">
-              <i class="fas fa-file-arrow-down text-[#3457d5] text-xs"></i>
-              <span>Download CV</span>
-            </a>
-            <a href="#contact" class="btn-secondary">
-              <i class="far fa-envelope text-xs"></i>
-              <span>Get in Touch</span>
-            </a>
-          </div>
-
-          <!-- Stats Meta Bar -->
-          <div class="grid grid-cols-3 gap-6 pt-8 border-t border-[#e8e8e6] w-full max-w-xl font-mono text-xs">
-            <div>
-              <p class="font-['Space_Grotesk'] text-2xl sm:text-3xl font-extrabold text-[#171717]">12</p>
-              <p class="text-[#737373] uppercase tracking-wider mt-1">Projects Built</p>
-            </div>
-            <div>
-              <p class="font-['Space_Grotesk'] text-2xl sm:text-3xl font-extrabold text-[#3457d5]">2026</p>
-              <p class="text-[#737373] uppercase tracking-wider mt-1">B.Sc. Graduate</p>
-            </div>
-            <div>
-              <p class="font-['Space_Grotesk'] text-2xl sm:text-3xl font-extrabold text-[#171717]">3+</p>
-              <p class="text-[#737373] uppercase tracking-wider mt-1">Work Experiences</p>
-            </div>
-          </div>
-
         </div>
 
-        <!-- Right: Liquid Chrome Morphing Fluid Portal (High-Concept Avant-Garde Model) -->
-        <div class="lg:col-span-5 flex justify-center lg:justify-end">
-          <div class="hero-liquid-stage" id="heroPhotoStage">
-            <div class="hero-liquid-wrapper" id="heroArchWrapper">
+        <!-- Solid Primary Actions -->
+        <div class="flex flex-wrap items-center gap-4 mb-10">
+          <a href="#work"
+            class="bg-white hover:bg-[#e4e4e7] text-black font-mono text-xs font-bold uppercase tracking-wider px-7 py-3.5 rounded-sm transition-colors duration-200 flex items-center gap-2"
+            data-magnetic>
+            <span>Explore Curated Works</span>
+            <i class="fas fa-arrow-down text-xs"></i>
+          </a>
+          <a href="https://drive.google.com/file/d/1EiYzSRCTmEtfHWWNj8dNcFuiRE2CDEbF/view?usp=sharing" target="_blank"
+            rel="noopener noreferrer"
+            class="bg-[#121216] hover:bg-[#1a1a22] text-white border border-[#2a2a34] font-mono text-xs font-bold uppercase tracking-wider px-6 py-3.5 rounded-sm transition-colors duration-200 flex items-center gap-2"
+            data-magnetic>
+            <i class="fas fa-file-pdf text-[#2563eb]"></i>
+            <span>Download Curriculum Vitae</span>
+          </a>
+          <a href="all-projects.html"
+            class="bg-[#121216] hover:bg-[#1a1a22] text-[#a1a1aa] hover:text-white border border-[#2a2a34] font-mono text-xs font-bold uppercase tracking-wider px-6 py-3.5 rounded-sm transition-colors duration-200">
+            <span>Archive (16)</span>
+          </a>
+        </div>
 
-              <!-- Deep Radiant Cobalt Fluid Aura (Morphing Backlight) -->
-              <div class="liquid-fluid-aura liquid-fluid-aura--primary" aria-hidden="true"></div>
-              <div class="liquid-fluid-aura liquid-fluid-aura--secondary" aria-hidden="true"></div>
+        <!-- High-Density Metrics Ledger -->
+        <div class="grid grid-cols-3 gap-6 pt-6 border-t border-[#22222a] font-mono">
+          <div>
+            <div class="text-3xl lg:text-4xl font-extrabold text-white font-['Space_Grotesk']">16</div>
+            <div class="text-[11px] text-[#71717a] uppercase tracking-wider mt-1">Projects Completed</div>
+          </div>
+          <div>
+            <div class="text-3xl lg:text-4xl font-extrabold text-[#2563eb] font-['Space_Grotesk']">2026</div>
+            <div class="text-[11px] text-[#71717a] uppercase tracking-wider mt-1">B.Sc. In Informatics</div>
+          </div>
+          <div>
+            <div class="text-3xl lg:text-4xl font-extrabold text-white font-['Space_Grotesk']">3+</div>
+            <div class="text-[11px] text-[#71717a] uppercase tracking-wider mt-1">Field Experiences</div>
+          </div>
+        </div>
+      </div>
 
-              <!-- Detached Fluid Orbit Droplet Ring -->
-              <div class="liquid-orbit-ring" aria-hidden="true"></div>
-
-              <!-- Main Kinetic Liquid Fluid Droplet Container -->
-              <div class="hero-liquid-container">
-                <!-- Liquid Mercury / Chrome Specular Rim -->
-                <div class="liquid-chrome-specular" aria-hidden="true"></div>
-
-                <!-- Liquid Internal Caustic & Rim Glow -->
-                <div class="liquid-inner-glow" aria-hidden="true"></div>
-
-                <!-- Portrait Photo inside Morphing Liquid -->
-                <img src="images/a.jpg" alt="Agung Rizki Saputra" class="hero-liquid-photo" id="heroMainPhoto" />
-
-                <!-- Liquid Chrome Light Reflection Sweep -->
-                <div class="liquid-chrome-glint" aria-hidden="true"></div>
+      <!-- Right Column: Precision Architectural Viewfinder Portrait (Span 5) -->
+      <div class="lg:col-span-5 flex justify-center lg:justify-end">
+        <div class="sculpted-portrait-stage" id="heroPhotoStage">
+          <div class="sculpted-wireframe-contour"></div>
+          <div class="sculpted-portrait-wrapper">
+            <div class="sculpted-photo-frame">
+              <img src="images/a.jpg" alt="Agung Rizki Saputra" loading="eager" />
+              <div
+                class="absolute bottom-3 inset-x-3 bg-[#08080a]/95 border border-[#262632] p-2.5 flex items-center justify-between font-mono text-[10px] z-20">
+                <span class="text-white font-bold tracking-wider">ARS &bull; 2026</span>
+                <span class="text-[#2563eb] font-semibold">JAKARTA &bull; GMT+7</span>
               </div>
-
-              <!-- Floating Celestial Star Pins -->
-              <span class="hero-celestial-pin" style="top:-16px;left:24px;font-size:1.1rem;">✦</span>
-              <span class="hero-celestial-pin" style="bottom:48px;right:-14px;font-size:0.85rem;">✦</span>
-
-              <!-- Floating Signature Pill -->
-              <div class="hero-signature-pill">
-                <span class="w-2 h-2 rounded-full bg-[#3457d5] animate-pulse"></span>
-                <span class="font-mono text-[11px] font-bold text-[#171717] uppercase tracking-wider">Agung Rizki
-                  Saputra</span>
-                <span class="text-[#e8e8e6]">|</span>
-                <span class="font-mono text-[10px] text-[#737373] tracking-widest uppercase">Creative Dev &bull;
-                  2026</span>
-              </div>
-
             </div>
           </div>
         </div>
-
       </div>
 
     </div>
 
-    <a class="hero-scroll-cue" href="#about" aria-label="Scroll to About section">
-      <span>Scroll to explore</span>
-      <i class="fas fa-arrow-down scroll-indicator" aria-hidden="true"></i>
-    </a>
-  </header>
+  </section>
 
   <!-- ====================================================================
-         About Me Section (With Authentic Organic Blob & Scroll Expansion)
-         ==================================================================== -->
-  <section id="about" class="about-section py-28 px-6">
+       3. Selected Works — The Interactive Split-Stage Showcase
+       ==================================================================== -->
+  <section id="work"
+    class="py-28 px-4 sm:px-6 lg:px-12 max-w-[1600px] mx-auto border-t border-[#22222a] overflow-hidden">
 
-    <!-- SVG Clip-Path & Aura Definition -->
-    <svg width="0" height="0" class="absolute pointer-events-none">
-      <defs>
-        <clipPath id="blob" clipPathUnits="objectBoundingBox">
-          <path
-            d="M0.42,-0.625C0.543,-0.549,0.653,-0.451,0.727,-0.328C0.802,-0.205,0.84,-0.058,0.824,0.091C0.808,0.24,0.739,0.389,0.625,0.487C0.511,0.586,0.352,0.635,0.202,0.657C0.052,0.68,-0.09,0.676,-0.232,0.638C-0.374,0.601,-0.515,0.53,-0.589,0.411C-0.664,0.293,-0.673,0.126,-0.688,-0.063C-0.704,-0.252,-0.726,-0.462,-0.627,-0.543C-0.528,-0.624,-0.309,-0.577,-0.14,-0.603C0.028,-0.629,0.215,-0.725,0.42,-0.625Z"
-            transform="scale(1.1) translate(0.05, 0.05)"></path>
-        </clipPath>
-        <linearGradient id="blobAuraGrad" gradientTransform="rotate(45)">
-          <stop offset="0%" stop-color="#3457d5" stop-opacity="1" />
-          <stop offset="55%" stop-color="#2643af" stop-opacity="0.95" />
-          <stop offset="100%" stop-color="#1a32a0" stop-opacity="0.9" />
-        </linearGradient>
-      </defs>
-    </svg>
-
-    <div class="max-w-7xl mx-auto">
-
-      <!-- Section Header -->
-      <div class="max-w-3xl mb-16">
-        <div class="editorial-badge mb-3">
-          <span>// 01 &bull; Profile & Philosophy</span>
+    <!-- Section Header with Real-Time Controller & Counter -->
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8 px-2 sm:px-0">
+      <div>
+        <div class="font-mono text-xs text-[#2563eb] font-bold uppercase tracking-widest mb-2 flex items-center gap-2">
+          <span class="w-2 h-2 bg-[#2563eb] inline-block"></span>
+          <span>Selected Works</span>
         </div>
-        <h2
-          class="font-['Space_Grotesk'] text-3xl sm:text-5xl font-extrabold text-[#171717] tracking-tight leading-tight">
-          Crafting digital products where aesthetic poise meets secure, functional engineering.
+        <h2 class="text-4xl sm:text-6xl font-extrabold font-['Space_Grotesk'] tracking-tight text-white uppercase">
+          Selected Works.
         </h2>
       </div>
 
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
-
-        <!-- Left Column: Scroll Expansion Media with Authentic Fluid Blob (Span 5) -->
-        <div class="lg:col-span-5 flex justify-center">
-
-          <div class="scroll-expansion-stage w-full">
-            <div id="scrollExpandMedia" class="scroll-expansion-media">
-
-              <!-- Rotating Ambient SVG Aura -->
-              <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" class="blob-aura-svg">
-                <path fill="url(#blobAuraGrad)"
-                  d="M42,-62.5C54.3,-54.9,65.3,-45.1,72.7,-32.8C80.2,-20.5,84,-5.8,82.4,9.1C80.8,24,73.9,38.9,62.5,48.7C51.1,58.6,35.2,63.5,20.2,65.7C5.2,68,-9,67.6,-23.2,63.8C-37.4,60.1,-51.5,53,-58.9,41.1C-66.4,29.3,-67.3,12.6,-68.8,-6.3C-70.4,-25.2,-72.6,-46.2,-62.7,-54.3C-52.8,-62.4,-30.9,-57.7,-14,-60.3C2.8,-62.9,21.5,-72.5,42,-62.5Z"
-                  transform="translate(100 100)" />
-              </svg>
-
-              <!-- Profile Image with Organic Blob Clip-Path -->
-              <img src="images/p.jpg" alt="Agung Rizki Saputra Profile" class="profile-blob-image" />
-
-              <!-- Floating Parallax Badges (Responding to Scroll) -->
-              <div id="blobBadgeTop" class="blob-floating-badge -top-4 -right-2 sm:-right-4">
-                <span class="w-2 h-2 rounded-full bg-[#3457d5]"></span>
-                <span>Informatics Eng. '26</span>
-              </div>
-
-            </div>
-          </div>
-
-        </div>
-
-        <!-- Right Narrative & Pillars (Span 7) -->
-        <div class="lg:col-span-7 flex flex-col justify-between h-full">
-
-          <div class="space-y-6 text-[#737373] text-base sm:text-lg leading-relaxed font-normal">
-            <p>
-              I am a graduate of a bachelor’s degree program in the field of <strong
-                class="text-[#171717] font-semibold">Informatics
-                Engineering</strong> with a deep passion for Web Development, UI/UX Design, and Cybersecurity. My work
-              centers on creating web applications that are not merely interactive and aesthetically refined, but also
-              performant, responsive, and grounded in secure coding principles.
-            </p>
-            <p class="text-[#737373] text-base">
-              Having conducted vulnerability testing and web penetration testing during my security internship, I
-              approach every frontend architecture with heightened awareness of user data integrity, robust validation,
-              and clean information hierarchy.
-            </p>
-            <p class="text-[#737373] text-base">
-              I am experienced in turning complex workflows into intuitive wireframes and interactive prototypes with
-              <strong class="text-[#171717]">Figma</strong>, and translating them into responsive code using <strong
-                class="text-[#171717]">HTML5, CSS3, JavaScript, Tailwind CSS, Bootstrap, and PHP</strong>.
-            </p>
-          </div>
-
-          <!-- 3 Core Pillars -->
-          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-8 pt-8 border-t border-[#e8e8e6]">
-
-            <div class="p-5 rounded-2xl bg-white border border-[#e8e8e6] shadow-sm">
-              <div
-                class="w-10 h-10 rounded-xl bg-[#f0f4ff] border border-[#3457d5]/30 text-[#3457d5] flex items-center justify-center text-base mb-3">
-                <i class="fas fa-layer-group"></i>
-              </div>
-              <h3 class="font-bold text-[#171717] text-sm mb-1">Deliberate UI/UX</h3>
-              <p class="text-xs text-[#737373] leading-relaxed">User-first wireframes, interactive prototypes, and
-                design systems built in Figma.</p>
-            </div>
-
-            <div class="p-5 rounded-2xl bg-white border border-[#e8e8e6] shadow-sm">
-              <div
-                class="w-10 h-10 rounded-xl bg-[#f0f4ff] border border-[#3457d5]/30 text-[#3457d5] flex items-center justify-center text-base mb-3">
-                <i class="fas fa-code"></i>
-              </div>
-              <h3 class="font-bold text-[#171717] text-sm mb-1">Modern Web Craft</h3>
-              <p class="text-xs text-[#737373] leading-relaxed">Responsive layouts, clean semantic code, and lightweight
-                DOM interactions.</p>
-            </div>
-
-            <div class="p-5 rounded-2xl bg-white border border-[#e8e8e6] shadow-sm">
-              <div
-                class="w-10 h-10 rounded-xl bg-[#ecfdf5] border border-emerald-500/30 text-emerald-600 flex items-center justify-center text-base mb-3">
-                <i class="fas fa-shield-halved"></i>
-              </div>
-              <h3 class="font-bold text-[#171717] text-sm mb-1">Security Mindset</h3>
-              <p class="text-xs text-[#737373] leading-relaxed">Practical penetration testing foundations and defensive
-                coding standards.</p>
-            </div>
-
-          </div>
-
-        </div>
-
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ====================================================================
-         Skills & Technologies Matrix (Clean White)
-         ==================================================================== -->
-  <section id="skills" class="py-28 px-6 bg-white editorial-grid-clean relative overflow-hidden">
-    <!-- Interactive Constellation Canvas ("Rasi Bintang" on Grid Section) -->
-    <canvas class="constellation-bg-canvas" id="skillsConstellationCanvas" aria-hidden="true"></canvas>
-    <div class="celestial-nebula celestial-nebula-blue" style="top: 15%; right: -5%; width: 500px; height: 500px;"
-      aria-hidden="true"></div>
-    <div class="celestial-nebula celestial-nebula-purple" style="bottom: 10%; left: -5%; width: 480px; height: 480px;"
-      aria-hidden="true"></div>
-
-    <div class="max-w-7xl mx-auto relative z-10">
-
-      <!-- Section Header -->
-      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-16">
-        <div class="max-w-2xl">
-          <div class="editorial-badge mb-3">
-            <span>// 02 &bull; Technical Capabilities</span>
-          </div>
-          <h2 class="font-['Space_Grotesk'] text-3xl sm:text-5xl font-extrabold text-[#171717] tracking-tight">
-            Tools, technologies & <span class="text-[#3457d5]">engineering stack.</span>
-          </h2>
-        </div>
-        <p class="max-w-md text-sm text-[#737373] leading-relaxed">
-          Proficiencies categorized by development lifecycle, from visual research and user flow prototyping to frontend
-          execution and security testing.
-        </p>
-      </div>
-
-      <!-- Skills: 2-row premium layout -->
-
-      <!-- Row 1: Wide stats banner -->
-      <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-6">
+      <!-- Slider Controls & Telemetry -->
+      <div class="flex items-center gap-4 sm:gap-6">
+        <!-- Live Counter -->
         <div
-          class="bg-[#f7f7f5] border border-[#e8e8e6] rounded-2xl p-5 flex flex-col gap-1.5 group hover:border-[#3457d5]/30 hover:bg-[#f0f4ff] transition-all duration-300">
-          <span class="font-mono text-[10px] text-[#737373] uppercase tracking-widest">01 &bull; Proficiency</span>
-          <span class="font-['Space_Grotesk'] text-2xl font-extrabold text-[#171717]">Frontend</span>
-          <div class="flex gap-1 mt-1">
-            <span class="h-1.5 flex-1 rounded-full bg-[#3457d5]"></span>
-            <span class="h-1.5 flex-1 rounded-full bg-[#3457d5]"></span>
-            <span class="h-1.5 flex-1 rounded-full bg-[#3457d5]"></span>
-            <span class="h-1.5 flex-1 rounded-full bg-[#3457d5]"></span>
-            <span class="h-1.5 flex-1 rounded-full bg-[#e8e8e6]"></span>
-          </div>
-          <span class="font-mono text-[10px] text-[#3457d5] mt-0.5">Advanced</span>
-        </div>
-        <div
-          class="bg-[#f7f7f5] border border-[#e8e8e6] rounded-2xl p-5 flex flex-col gap-1.5 group hover:border-[#3457d5]/30 hover:bg-[#f0f4ff] transition-all duration-300">
-          <span class="font-mono text-[10px] text-[#737373] uppercase tracking-widest">02 &bull; Proficiency</span>
-          <span class="font-['Space_Grotesk'] text-2xl font-extrabold text-[#171717]">Backend</span>
-          <div class="flex gap-1 mt-1">
-            <span class="h-1.5 flex-1 rounded-full bg-[#3457d5]"></span>
-            <span class="h-1.5 flex-1 rounded-full bg-[#3457d5]"></span>
-            <span class="h-1.5 flex-1 rounded-full bg-[#3457d5]"></span>
-            <span class="h-1.5 flex-1 rounded-full bg-[#e8e8e6]"></span>
-            <span class="h-1.5 flex-1 rounded-full bg-[#e8e8e6]"></span>
-          </div>
-          <span class="font-mono text-[10px] text-[#3457d5] mt-0.5">Intermediate</span>
-        </div>
-        <div
-          class="bg-[#f7f7f5] border border-[#e8e8e6] rounded-2xl p-5 flex flex-col gap-1.5 group hover:border-[#3457d5]/30 hover:bg-[#f0f4ff] transition-all duration-300">
-          <span class="font-mono text-[10px] text-[#737373] uppercase tracking-widest">03 &bull; Proficiency</span>
-          <span class="font-['Space_Grotesk'] text-2xl font-extrabold text-[#171717]">Mobile</span>
-          <div class="flex gap-1 mt-1">
-            <span class="h-1.5 flex-1 rounded-full bg-[#3457d5]"></span>
-            <span class="h-1.5 flex-1 rounded-full bg-[#3457d5]"></span>
-            <span class="h-1.5 flex-1 rounded-full bg-[#3457d5]"></span>
-            <span class="h-1.5 flex-1 rounded-full bg-[#e8e8e6]"></span>
-            <span class="h-1.5 flex-1 rounded-full bg-[#e8e8e6]"></span>
-          </div>
-          <span class="font-mono text-[10px] text-[#3457d5] mt-0.5">Intermediate</span>
-        </div>
-        <div
-          class="bg-[#f7f7f5] border border-[#e8e8e6] rounded-2xl p-5 flex flex-col gap-1.5 group hover:border-[#3457d5]/30 hover:bg-[#f0f4ff] transition-all duration-300">
-          <span class="font-mono text-[10px] text-[#737373] uppercase tracking-widest">04 &bull; Proficiency</span>
-          <span class="font-['Space_Grotesk'] text-2xl font-extrabold text-[#171717]">UI/UX</span>
-          <div class="flex gap-1 mt-1">
-            <span class="h-1.5 flex-1 rounded-full bg-[#3457d5]"></span>
-            <span class="h-1.5 flex-1 rounded-full bg-[#3457d5]"></span>
-            <span class="h-1.5 flex-1 rounded-full bg-[#3457d5]"></span>
-            <span class="h-1.5 flex-1 rounded-full bg-[#3457d5]"></span>
-            <span class="h-1.5 flex-1 rounded-full bg-[#e8e8e6]"></span>
-          </div>
-          <span class="font-mono text-[10px] text-[#3457d5] mt-0.5">Advanced</span>
-        </div>
-      </div>
-
-      <!-- Row 2: Detailed skill cards grid -->
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
-
-        <!-- Left column: Frontend + Mobile -->
-        <div class="flex flex-col gap-6">
-
-          <!-- Frontend Card -->
-          <div class="skills-category-card">
-            <div class="flex items-center gap-4 mb-5">
-              <div
-                class="w-11 h-11 rounded-xl bg-gradient-to-br from-orange-500/10 to-blue-500/10 border border-[#e8e8e6] flex items-center justify-center">
-                <i class="fas fa-laptop-code text-[#3457d5] text-lg"></i>
-              </div>
-              <div>
-                <span class="font-mono text-[10px] text-[#3457d5] font-bold uppercase tracking-widest">01 &bull;
-                  Frontend</span>
-                <h3 class="font-['Space_Grotesk'] text-lg font-bold text-[#171717] mt-0.5">Frontend Development</h3>
-              </div>
-            </div>
-            <p class="text-xs text-[#737373] leading-relaxed mb-5">Membangun antarmuka client yang semantic, responsif,
-              dan aksesibel dengan teknologi web modern.</p>
-            <div class="flex flex-wrap gap-2">
-              <span class="skill-pill"><i class="fab fa-html5 text-orange-500"></i> HTML5</span>
-              <span class="skill-pill"><i class="fab fa-css3-alt text-blue-500"></i> CSS3</span>
-              <span class="skill-pill"><i class="fab fa-js text-yellow-500"></i> JavaScript</span>
-              <span class="skill-pill"><img src="https://img.icons8.com/color/48/tailwindcss.png" alt="Tailwind CSS" />
-                Tailwind</span>
-              <span class="skill-pill"><i class="fab fa-bootstrap text-purple-600"></i> Bootstrap</span>
-              <span class="skill-pill"><i class="fas fa-layer-group text-slate-700"></i> Next.js</span>
-              <span class="skill-pill"><i class="fab fa-react text-sky-500"></i> React</span>
-              <span class="skill-pill"><i class="fas fa-code text-blue-600"></i> TypeScript</span>
-            </div>
-          </div>
-
-          <!-- Mobile Card -->
-          <div class="skills-category-card">
-            <div class="flex items-center gap-4 mb-5">
-              <div
-                class="w-11 h-11 rounded-xl bg-gradient-to-br from-sky-500/10 to-cyan-500/10 border border-[#e8e8e6] flex items-center justify-center">
-                <i class="fas fa-mobile-screen text-sky-500 text-lg"></i>
-              </div>
-              <div>
-                <span class="font-mono text-[10px] text-[#3457d5] font-bold uppercase tracking-widest">03 &bull;
-                  Mobile</span>
-                <h3 class="font-['Space_Grotesk'] text-lg font-bold text-[#171717] mt-0.5">Mobile Development</h3>
-              </div>
-            </div>
-            <p class="text-xs text-[#737373] leading-relaxed mb-5">Mengembangkan aplikasi mobile cross-platform dengan
-              Flutter dan Dart untuk Android & iOS.</p>
-            <div class="flex flex-wrap gap-2">
-              <span class="skill-pill"><img src="https://img.icons8.com/color/48/flutter.png" alt="Flutter" />
-                Flutter</span>
-              <span class="skill-pill"><i class="fas fa-cube text-sky-500"></i> Dart</span>
-              <span class="skill-pill"><i class="fas fa-arrows-split-up-and-left text-[#3457d5]"></i>
-                Cross-Platform</span>
-              <span class="skill-pill"><i class="fas fa-mobile text-[#737373]"></i> Mobile UX</span>
-            </div>
-          </div>
-
+          class="font-mono text-sm tracking-widest text-[#a1a1aa] bg-[#121216] border border-[#22222a] px-4 py-2.5 rounded-sm flex items-center gap-2">
+          <span id="sliderCurrentIndex" class="text-white font-bold text-base">01</span>
+          <span class="text-[#71717a]">/</span>
+          <span id="sliderTotalCount" class="text-[#71717a]">08</span>
         </div>
 
-        <!-- Right column: Backend + Design/Security -->
-        <div class="flex flex-col gap-6">
-
-          <!-- Backend Card -->
-          <div class="skills-category-card">
-            <div class="flex items-center gap-4 mb-5">
-              <div
-                class="w-11 h-11 rounded-xl bg-gradient-to-br from-indigo-500/10 to-emerald-500/10 border border-[#e8e8e6] flex items-center justify-center">
-                <i class="fas fa-server text-indigo-500 text-lg"></i>
-              </div>
-              <div>
-                <span class="font-mono text-[10px] text-[#3457d5] font-bold uppercase tracking-widest">02 &bull;
-                  Systems</span>
-                <h3 class="font-['Space_Grotesk'] text-lg font-bold text-[#171717] mt-0.5">Backend & Database</h3>
-              </div>
-            </div>
-            <p class="text-xs text-[#737373] leading-relaxed mb-5">Mengelola logika aplikasi, database, API, serta alur
-              penyimpanan lokal dan cloud.</p>
-            <div class="flex flex-wrap gap-2">
-              <span class="skill-pill"><i class="fab fa-php text-indigo-600"></i> PHP</span>
-              <span class="skill-pill"><i class="fas fa-database text-sky-600"></i> MySQL / SQL</span>
-              <span class="skill-pill"><i class="fas fa-network-wired text-emerald-600"></i> RESTful APIs</span>
-              <span class="skill-pill"><i class="fas fa-server text-[#737373]"></i> Web Servers</span>
-              <span class="skill-pill"><i class="fab fa-laravel text-red-500"></i> Laravel</span>
-              <span class="skill-pill"><i class="fas fa-box-open text-amber-600"></i> Composer</span>
-              <span class="skill-pill"><i class="fas fa-cloud text-emerald-600"></i> Supabase</span>
-              <span class="skill-pill"><i class="fas fa-database text-sky-600"></i> PostgreSQL</span>
-              <span class="skill-pill"><i class="fas fa-arrows-rotate text-[#3457d5]"></i> Local Persistence &amp;
-                Sync</span>
-            </div>
-          </div>
-
-          <!-- Design & Security Card -->
-          <div class="skills-category-card">
-            <div class="flex items-center gap-4 mb-5">
-              <div
-                class="w-11 h-11 rounded-xl bg-gradient-to-br from-purple-500/10 to-pink-500/10 border border-[#e8e8e6] flex items-center justify-center">
-                <i class="fas fa-shield-halved text-purple-500 text-lg"></i>
-              </div>
-              <div>
-                <span class="font-mono text-[10px] text-[#3457d5] font-bold uppercase tracking-widest">04 &bull; Design
-                  &amp; Security</span>
-                <h3 class="font-['Space_Grotesk'] text-lg font-bold text-[#171717] mt-0.5">Design & Security</h3>
-              </div>
-            </div>
-            <p class="text-xs text-[#737373] leading-relaxed mb-5">Prototyping visual di Figma yang dipadukan dengan
-              kesadaran uji penetrasi dan secure coding.</p>
-            <div class="flex flex-wrap gap-2">
-              <span class="skill-pill"><i class="fab fa-figma text-purple-500"></i> Figma</span>
-              <span class="skill-pill"><i class="fas fa-pen-ruler text-pink-600"></i> Wireframing</span>
-              <span class="skill-pill"><i class="fas fa-bug text-emerald-600"></i> Pentesting</span>
-              <span class="skill-pill"><i class="fas fa-lock text-[#3457d5]"></i> Secure Coding</span>
-              <span class="skill-pill"><i class="fas fa-shield text-[#737373]"></i> OWASP</span>
-              <span class="skill-pill"><i class="fas fa-spider text-orange-600"></i> Burp Suite</span>
-              <span class="skill-pill"><i class="fas fa-terminal text-emerald-700"></i> Nmap</span>
-            </div>
-          </div>
-
+        <!-- Left / Right Navigation Buttons -->
+        <div class="flex items-center gap-2">
+          <button id="sliderPrevBtn" type="button" class="slider-arrow-btn" aria-label="Previous Project" data-magnetic>
+            <i class="fas fa-arrow-left"></i>
+          </button>
+          <button id="sliderNextBtn" type="button" class="slider-arrow-btn" aria-label="Next Project" data-magnetic>
+            <i class="fas fa-arrow-right"></i>
+          </button>
         </div>
 
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ====================================================================
-         Featured Projects Section (Varied Editorial Showcase)
-         ==================================================================== -->
-  <section id="project" class="py-28 px-6 bg-[#f7f7f5] border-t border-b border-[#e8e8e6]">
-    <div class="max-w-7xl mx-auto">
-
-      <!-- Section Header -->
-      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-16">
-        <div class="max-w-2xl">
-          <div class="editorial-badge mb-3">
-            <span>// 03 &bull; Selected Work</span>
-          </div>
-          <h2 class="font-['Space_Grotesk'] text-3xl sm:text-5xl font-extrabold text-[#171717] tracking-tight">
-            Featured <span class="text-[#3457d5]">Projects.</span>
-          </h2>
-        </div>
-      </div>
-
-      <!-- 3 Featured Projects — 1 big featured card + 2 compact right stack -->
-      <div class="selected-work-layout">
-
-        <!-- Featured Card: 01 — LMS Pintar (Live Web) -->
-        <article class="project-feature-card project-card group" data-project-theme="learning">
-          <div class="project-mockup-stage" role="group"
-            aria-label="LMS Pintar dashboards for admin, teacher, and student">
-            <div class="project-mockup-window project-mockup-window--left">
-              <img src="images/projects/muweb/lms/lms2.jpeg" alt="LMS Pintar teacher dashboard" loading="lazy" />
-            </div>
-            <div class="project-mockup-window project-mockup-window--right">
-              <img src="images/projects/muweb/lms/lms3.jpeg" alt="LMS Pintar student dashboard" loading="lazy" />
-            </div>
-            <div class="project-mockup-window project-mockup-window--front">
-              <img src="images/projects/muweb/lms/lms1.jpeg" alt="LMS Pintar administrator dashboard" loading="lazy" />
-            </div>
-          </div>
-          <div class="project-card-overlay"></div>
-          <div class="project-card-content">
-            <div class="flex items-center justify-between mb-3">
-              <span class="project-number text-[#93c5fd]">01 / Featured Web</span>
-              <span
-                class="px-3 py-1 text-[10px] font-mono font-semibold tracking-wider text-[#3457d5] bg-white/95 border border-[#3457d5]/30 rounded-full shadow-sm backdrop-blur-md">Next.js
-                &bull; TypeScript</span>
-            </div>
-            <h3 class="group-hover:text-[#93c5fd] transition-colors duration-300">LMS Pintar</h3>
-            <p>An integrated academic portal with dedicated dashboards for administrators, teachers, and students to
-              manage courses, classes, assignments, exams, and learning progress.</p>
-            <button class="project-detail-btn project-view-trigger" type="button"
-              data-title="LMS Pintar — Academic Management Portal"
-              data-category="Web Development &bull; Learning Management System"
-              data-tech="Next.js App Router, React Server/Client Components, TypeScript, Tailwind CSS, Local Repository Persistence with Sync, Supabase, PostgreSQL"
-              data-description="A school learning management platform with dedicated dashboards for administrators, teachers, and students. Administrators manage users, classes, subjects, schedules, exams, and announcements; teachers organize learning materials, assignments, and grades; students access lessons, coursework, exams, and learning progress in one portal."
-              data-image="images/projects/muweb/lms/lms1.jpeg" data-mockup-left="images/projects/muweb/lms/lms2.jpeg"
-              data-mockup-right="images/projects/muweb/lms/lms3.jpeg"
-              data-github="https://github.com/AgungRizkiSaputra/lms-terpadu" data-github-label="GitHub Repository"
-              data-live="https://lms-terpadu.netlify.app/" data-live-label="Live Deployed Web"
-              aria-label="View LMS Pintar project details">
-              <span>View Project Details</span>
-              <i class="fas fa-arrow-up-right-from-square"></i>
-            </button>
-          </div>
-        </article>
-
-        <!-- Right Stack: 02 + 03 -->
-        <div class="selected-work-stack">
-
-          <!-- Compact: 02 — QurbanQu Livestock -->
-          <article class="project-card project-card-compact group" data-project-theme="livestock">
-            <div class="project-mockup-stage project-mockup-stage--mobile project-mockup-stage--compact" role="group"
-              aria-label="QurbanQu mobile app screens">
-              <div class="project-mockup-window project-mockup-window--left">
-                <img src="images/projects/mumobile/qurban/q2.jpg" alt="QurbanQu livestock browsing screen"
-                  loading="lazy" />
-              </div>
-              <div class="project-mockup-window project-mockup-window--right">
-                <img src="images/projects/mumobile/qurban/q3.jpg" alt="QurbanQu payment details screen"
-                  loading="lazy" />
-              </div>
-              <div class="project-mockup-window project-mockup-window--front">
-                <img src="images/projects/mumobile/qurban/q1.jpg" alt="QurbanQu welcome screen" loading="lazy" />
-              </div>
-            </div>
-            <div class="project-card-overlay"></div>
-            <div class="project-card-content">
-              <div class="flex items-center justify-between mb-2">
-                <span class="project-number text-[#93c5fd]">02 / Mobile</span>
-                <span
-                  class="px-2.5 py-0.5 text-[10px] font-mono font-semibold tracking-wider text-[#3457d5] bg-white/95 border border-[#3457d5]/30 rounded-full shadow-sm backdrop-blur-md">Flutter
-                  &bull; Supabase</span>
-              </div>
-              <h3 class="group-hover:text-[#93c5fd] transition-colors duration-300">QurbanQu Livestock</h3>
-              <p>A livestock marketplace concept with verified weights, quality filters, transparent pricing, and a
-                clear booking flow.</p>
-              <button class="project-detail-btn project-view-trigger" type="button" data-title="QurbanQu Livestock"
-                data-category="Mobile Development &bull; Livestock Marketplace"
-                data-tech="Flutter, Dart, Supabase, PostgreSQL, Mobile UI"
-                data-description="A mobile livestock marketplace concept designed around a clear purchasing journey, with livestock discovery, transparent product details, and a focused booking experience."
-                data-image="images/projects/mumobile/qurban/q1.jpg"
-                data-mockup-left="images/projects/mumobile/qurban/q2.jpg"
-                data-mockup-right="images/projects/mumobile/qurban/q3.jpg" data-mockup-type="mobile"
-                data-github="https://github.com/Gusnaldi99/qurbanku" data-github-label="GitHub Profile"
-                data-live="https://www.figma.com/proto/Pb6H6GwnJpii4D6Z6dSINw/UI-PROJECT-3?node-id=0-1&t=AmooNPbdVSciI6OO-1"
-                data-live-label="Open Figma Prototype" aria-label="View QurbanQu Livestock project details">
-                <span>View Details</span>
-                <i class="fas fa-arrow-up-right-from-square"></i>
-              </button>
-            </div>
-          </article>
-
-          <!-- Compact: 03 — Headline Hub (Flutter) -->
-          <article class="project-card project-card-compact group" data-project-theme="news">
-            <img src="images/projects/mumobile/news/3.png" alt="Headline Hub news app screens" loading="lazy" />
-            <div class="project-card-overlay"></div>
-            <div class="project-card-content">
-              <div class="flex items-center justify-between mb-2">
-                <span class="project-number text-[#93c5fd]">03 / Mobile</span>
-                <span
-                  class="px-2.5 py-0.5 text-[10px] font-mono font-semibold tracking-wider text-[#3457d5] bg-white/95 border border-[#3457d5]/30 rounded-full shadow-sm backdrop-blur-md">Flutter
-                  &bull; News API</span>
-              </div>
-              <h3 class="group-hover:text-[#93c5fd] transition-colors duration-300">Headline Hub</h3>
-              <p>A Flutter news app concept with clear typography, category browsing, and a smooth reading experience.
-              </p>
-              <button class="project-detail-btn project-view-trigger" type="button" data-title="Headline Hub"
-                data-category="Mobile Development &bull; Cross-Platform" data-tech="Flutter, Dart, News API, Mobile UI"
-                data-description="Clean cross-platform news app concept developed with Flutter. Designed around clear typography, category browsing, and a smooth reading experience."
-                data-image="images/projects/mumobile/news/3.png" data-github="#" data-github-label="Flutter Repository"
-                data-live="#" data-live-label="Download APK Release" aria-label="View Headline Hub project details">
-                <span>View Details</span>
-                <i class="fas fa-arrow-up-right-from-square"></i>
-              </button>
-            </div>
-          </article>
-
-        </div>
-      </div>
-
-      <!-- Callout Banner to Archive -->
-      <div
-        class="mt-10 p-8 rounded-2xl bg-white border border-[#e8e8e6] shadow-sm flex flex-col sm:flex-row items-center justify-between gap-6 text-center sm:text-left">
-        <div>
-          <h4 class="font-['Space_Grotesk'] font-bold text-[#171717] text-xl">Explore more selected projects.</h4>
-          <p class="text-xs sm:text-sm text-[#737373] mt-1">Browse all 12 web, mobile, and UI/UX projects, with filters
-            to
-            explore each category.</p>
-        </div>
-        <a href="all-projects.html" class="btn-primary whitespace-nowrap">
-          <span>Explore All 12 Projects</span>
-          <i class="fas fa-arrow-right text-xs"></i>
+        <a href="all-projects.html"
+          class="hidden sm:inline-flex items-center gap-2 font-mono text-xs text-white hover:text-[#2563eb] uppercase tracking-wider font-bold underline underline-offset-4 pl-4 border-l border-[#22222a]">
+          <span>Archive (16) &rarr;</span>
         </a>
       </div>
-
     </div>
-  </section>
 
-  <!-- ====================================================================
-         Experience & Education Section — Dramatic Visual Timeline
-         ==================================================================== -->
-  <section id="experience" class="py-28 px-6" style="background: linear-gradient(180deg, #fff 0%, #f7f7f5 100%);">
-    <div class="max-w-7xl mx-auto">
-
-      <!-- Section Header -->
-      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-20">
-        <div>
-          <div class="editorial-badge mb-3">
-            <span>// 04 &bull; Milestones &amp; Background</span>
-          </div>
-          <h2 class="font-['Space_Grotesk'] text-3xl sm:text-5xl font-extrabold text-[#171717] tracking-tight">
-            Career path &amp; <span class="text-[#3457d5]">academic journey.</span>
-          </h2>
-        </div>
-        <div class="flex gap-6 font-mono text-xs text-[#737373] shrink-0">
-          <div class="text-center">
-            <p class="font-['Space_Grotesk'] text-3xl font-extrabold text-[#3457d5]">3+</p>
-            <p class="uppercase tracking-widest mt-1">Experiences</p>
-          </div>
-          <div class="text-center">
-            <p class="font-['Space_Grotesk'] text-3xl font-extrabold text-[#171717]">4</p>
-            <p class="uppercase tracking-widest mt-1">Study Levels</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- Experience: Full-width dramatic cards -->
-      <div class="mb-20">
-        <div class="flex items-center gap-4 mb-10">
-          <div
-            class="w-12 h-12 rounded-2xl bg-[#3457d5] flex items-center justify-center shadow-lg shadow-[#3457d5]/25">
-            <i class="fas fa-briefcase text-white text-lg"></i>
-          </div>
-          <div>
-            <span class="font-mono text-[10px] text-[#3457d5] uppercase tracking-widest font-bold">Work History</span>
-            <h3 class="font-['Space_Grotesk'] text-2xl font-extrabold text-[#171717]">Professional Experience</h3>
-          </div>
-        </div>
-
-        <!-- Experience Cards — horizontal numbered layout -->
-        <div class="flex flex-col gap-5">
-
-          <!-- EXP 01 -->
-          <div class="exp-dramatic-card group">
-            <div class="exp-card-number">01</div>
-            <div class="exp-card-accent" style="background:#3457d5;"></div>
-            <div class="exp-card-body">
-              <div class="flex flex-wrap items-start justify-between gap-4">
-                <div>
-                  <span class="font-mono text-[10px] text-[#3457d5] font-bold uppercase tracking-widest mb-1 block">Feb
-                    2026 — Jun 2026 &bull; Fulltime Internship</span>
-                  <h4
-                    class="font-['Space_Grotesk'] text-xl sm:text-2xl font-extrabold text-[#171717] group-hover:text-[#3457d5] transition-colors">
-                    Security Intern</h4>
-                  <p class="font-semibold text-sm text-[#737373] mt-0.5">PT Secunity Mitra Teknologi</p>
-                </div>
-                <span class="exp-role-badge bg-[#f0f4ff] text-[#3457d5] border-[#3457d5]/20"><i
-                    class="fas fa-shield-halved mr-1.5"></i>Cybersecurity</span>
-              </div>
-              <p class="text-sm text-[#737373] leading-relaxed mt-4 max-w-2xl">
-                Conducted penetration testing and vulnerability analysis on web applications and systems. Identified
-                potential attack vectors and authored actionable risk reports with remediation recommendations.
-              </p>
-              <div class="flex flex-wrap gap-2 mt-4">
-                <span class="exp-tag">Penetration Testing</span>
-                <span class="exp-tag">Vulnerability Analysis</span>
-                <span class="exp-tag">Web Security</span>
-                <span class="exp-tag">Risk Reporting</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- EXP 02 -->
-          <div class="exp-dramatic-card group">
-            <div class="exp-card-number">02</div>
-            <div class="exp-card-accent" style="background:#7c3aed;"></div>
-            <div class="exp-card-body">
-              <div class="flex flex-wrap items-start justify-between gap-4">
-                <div>
-                  <span class="font-mono text-[10px] text-[#7c3aed] font-bold uppercase tracking-widest mb-1 block">Sep
-                    2025 — Nov 2025 &bull; Mentorship</span>
-                  <h4
-                    class="font-['Space_Grotesk'] text-xl sm:text-2xl font-extrabold text-[#171717] group-hover:text-[#7c3aed] transition-colors">
-                    UI/UX Design Mentor</h4>
-                  <p class="font-semibold text-sm text-[#737373] mt-0.5">SMK Mitra Permata</p>
-                </div>
-                <span class="exp-role-badge bg-purple-50 text-purple-700 border-purple-200"><i
-                    class="fab fa-figma mr-1.5"></i>UI/UX Design</span>
-              </div>
-              <p class="text-sm text-[#737373] leading-relaxed mt-4 max-w-2xl">
-                Formulated curriculum and guided Grade 10 vocational students in foundational UI/UX methodologies using
-                Figma. Mentored through wireframing, component structuring, and interactive prototype delivery.
-              </p>
-              <div class="flex flex-wrap gap-2 mt-4">
-                <span class="exp-tag">Figma Mentoring</span>
-                <span class="exp-tag">Wireframing</span>
-                <span class="exp-tag">Design Systems</span>
-                <span class="exp-tag">Curriculum Design</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- EXP 03 -->
-          <div class="exp-dramatic-card group">
-            <div class="exp-card-number">03</div>
-            <div class="exp-card-accent" style="background:#059669;"></div>
-            <div class="exp-card-body">
-              <div class="flex flex-wrap items-start justify-between gap-4">
-                <div>
-                  <span
-                    class="font-mono text-[10px] text-emerald-700 font-bold uppercase tracking-widest mb-1 block">May
-                    2022 — Jul 2022 &bull; Industrial Internship</span>
-                  <h4
-                    class="font-['Space_Grotesk'] text-xl sm:text-2xl font-extrabold text-[#171717] group-hover:text-emerald-700 transition-colors">
-                    Production Intern</h4>
-                  <p class="font-semibold text-sm text-[#737373] mt-0.5">PT Interkayu Nusantara</p>
-                </div>
-                <span class="exp-role-badge bg-emerald-50 text-emerald-700 border-emerald-200"><i
-                    class="fas fa-industry mr-1.5"></i>Manufacturing</span>
-              </div>
-              <p class="text-sm text-[#737373] leading-relaxed mt-4 max-w-2xl">
-                Actively participated in manufacturing operations from raw timber selection to quality finishing and
-                coating, collaborating with floor teams to maintain target output and production standards.
-              </p>
-              <div class="flex flex-wrap gap-2 mt-4">
-                <span class="exp-tag">Operations</span>
-                <span class="exp-tag">Quality Control</span>
-                <span class="exp-tag">Team Coordination</span>
-              </div>
-            </div>
-          </div>
-
-        </div>
-      </div>
-
-      <!-- Education: 2-column asymmetric cards -->
-      <div id="education">
-        <div class="flex items-center gap-4 mb-10">
-          <div class="w-12 h-12 rounded-2xl bg-[#171717] flex items-center justify-center shadow-lg shadow-black/15">
-            <i class="fas fa-graduation-cap text-white text-lg"></i>
-          </div>
-          <div>
-            <span class="font-mono text-[10px] text-[#737373] uppercase tracking-widest font-bold">Academic
-              Background</span>
-            <h3 class="font-['Space_Grotesk'] text-2xl font-extrabold text-[#171717]">Education History</h3>
-          </div>
-        </div>
-
-        <!-- Education Grid — 2 big + 2 compact -->
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
-
-          <!-- Univ (Large highlighted) -->
-          <div class="edu-card edu-card-featured md:col-span-2">
-            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-              <div class="flex items-center gap-4">
-                <div
-                  class="w-14 h-14 rounded-2xl bg-[#3457d5] flex items-center justify-center shadow-lg shadow-[#3457d5]/30 shrink-0">
-                  <i class="fas fa-university text-white text-xl"></i>
-                </div>
-                <div>
-                  <span class="font-mono text-[10px] text-[#3457d5] font-bold uppercase tracking-widest">2022 —
-                    2026</span>
-                  <h4 class="font-['Space_Grotesk'] text-xl sm:text-2xl font-extrabold text-[#171717] mt-0.5">Bachelor
-                    of Informatics Engineering</h4>
-                  <p class="text-sm text-[#737373] mt-0.5">S.Kom. &bull; University Level</p>
-                </div>
-              </div>
-              <span class="editorial-badge accent shrink-0"><i class="fas fa-star mr-1.5 text-[10px]"></i>Highest
-                Degree</span>
-            </div>
-            <div class="mt-5 pt-5 border-t border-[#3457d5]/15 grid grid-cols-2 sm:grid-cols-4 gap-4">
-              <div class="text-center p-3 rounded-xl bg-[#f0f4ff] border border-[#3457d5]/15">
-                <p class="font-mono text-[10px] text-[#3457d5] uppercase tracking-wider">Focus</p>
-                <p class="font-semibold text-sm text-[#171717] mt-1">Web Dev</p>
-              </div>
-              <div class="text-center p-3 rounded-xl bg-[#f0f4ff] border border-[#3457d5]/15">
-                <p class="font-mono text-[10px] text-[#3457d5] uppercase tracking-wider">Focus</p>
-                <p class="font-semibold text-sm text-[#171717] mt-1">Mobile Dev</p>
-              </div>
-              <div class="text-center p-3 rounded-xl bg-[#f0f4ff] border border-[#3457d5]/15">
-                <p class="font-mono text-[10px] text-[#3457d5] uppercase tracking-wider">Focus</p>
-                <p class="font-semibold text-sm text-[#171717] mt-1">UI/UX Design</p>
-              </div>
-              <div class="text-center p-3 rounded-xl bg-[#f0f4ff] border border-[#3457d5]/15">
-                <p class="font-mono text-[10px] text-[#3457d5] uppercase tracking-wider">Focus</p>
-                <p class="font-semibold text-sm text-[#171717] mt-1">Cybersecurity</p>
-              </div>
-            </div>
-          </div>
-
-          <!-- SMK -->
-          <div class="edu-card">
-            <div class="flex items-center gap-3 mb-4">
-              <div class="w-10 h-10 rounded-xl bg-[#f7f7f5] border border-[#e8e8e6] flex items-center justify-center">
-                <i class="fas fa-school text-[#171717] text-base"></i>
-              </div>
-              <div>
-                <span class="font-mono text-[10px] text-[#737373] uppercase tracking-widest">2019 — 2022</span>
-                <h4 class="font-['Space_Grotesk'] text-lg font-bold text-[#171717]">Vocational High (SMK)</h4>
-              </div>
-            </div>
-            <p class="text-xs text-[#737373] leading-relaxed">Programming languages, web authoring, algorithmic problem
-              solving, dan interface design foundations.</p>
-            <div class="flex flex-wrap gap-1.5 mt-3">
-              <span class="exp-tag">Web Authoring</span>
-              <span class="exp-tag">Algorithms</span>
-            </div>
-          </div>
-
-          <!-- SMP -->
-          <div class="edu-card">
-            <div class="flex items-center gap-3 mb-4">
-              <div class="w-10 h-10 rounded-xl bg-[#f7f7f5] border border-[#e8e8e6] flex items-center justify-center">
-                <i class="fas fa-book-open text-[#171717] text-base"></i>
-              </div>
-              <div>
-                <span class="font-mono text-[10px] text-[#737373] uppercase tracking-widest">2016 — 2019</span>
-                <h4 class="font-['Space_Grotesk'] text-lg font-bold text-[#171717]">Junior High (SMP)</h4>
-              </div>
-            </div>
-            <p class="text-xs text-[#737373] leading-relaxed">Rasa ingin tahu awal di komputer, digital media, dan
-              eksplorasi teknologi kreatif dimulai di sini.</p>
-            <div class="flex flex-wrap gap-1.5 mt-3">
-              <span class="exp-tag">Digital Media</span>
-              <span class="exp-tag">Technology</span>
-            </div>
-          </div>
-
-          <!-- SD -->
-          <div class="edu-card md:col-span-2">
-            <div class="flex items-center gap-3">
-              <div
-                class="w-10 h-10 rounded-xl bg-[#f7f7f5] border border-[#e8e8e6] flex items-center justify-center shrink-0">
-                <i class="fas fa-child text-[#171717] text-base"></i>
-              </div>
-              <div>
-                <span class="font-mono text-[10px] text-[#737373] uppercase tracking-widest">2010 — 2016 &bull;
-                  Elementary School (SD)</span>
-                <p class="text-sm text-[#737373] mt-0.5">Disiplin, analytical thinking, dan semangat belajar yang
-                  dibangun sejak dini — fondasi dari segala hal yang datang berikutnya.</p>
-              </div>
-            </div>
-          </div>
-
-        </div>
-      </div>
-
+    <!-- Interaction Guide -->
+    <div
+      class="font-mono text-[11px] text-[#71717a] uppercase tracking-wider mb-6 px-2 sm:px-0 flex items-center gap-3">
+      <i class="fas fa-arrows-left-right text-[#2563eb]"></i>
+      <span>Slide left/right or click blurred adjacent cards to bring into center focus</span>
     </div>
-  </section>
 
-  <!-- ====================================================================
-         Contact Section (Clean White)
-         ==================================================================== -->
-  <section id="contact"
-    class="py-28 px-6 bg-[#f7f7f5] border-t border-[#e8e8e6] editorial-grid-clean relative overflow-hidden">
-    <!-- Interactive Constellation Canvas ("Rasi Bintang" on Grid Section) -->
-    <canvas class="constellation-bg-canvas" id="contactConstellationCanvas" aria-hidden="true"></canvas>
-    <div class="celestial-nebula celestial-nebula-blue" style="top: 20%; left: -5%; width: 500px; height: 500px;"
-      aria-hidden="true"></div>
-    <div class="celestial-nebula celestial-nebula-purple" style="bottom: 10%; right: -5%; width: 480px; height: 480px;"
-      aria-hidden="true"></div>
+    <!-- Horizontal Coverflow Viewport with Depth-of-Field Stage -->
+    <div class="focus-carousel-viewport relative w-full overflow-hidden select-none">
+      <div id="focusCarouselTrack" class="focus-carousel-track">
 
-    <div class="max-w-7xl mx-auto relative z-10">
-
-      <div class="max-w-3xl mx-auto text-center mb-16">
-        <div class="editorial-badge accent mb-4">
-          <span class="status-indicator-dot"></span>
-          <span>Get in Touch &bull; Open for Collaboration</span>
-        </div>
-        <h2
-          class="font-['Space_Grotesk'] text-4xl sm:text-6xl font-extrabold text-[#171717] tracking-tight leading-tight">
-          Have a project or opportunity?<br />
-          <span class="text-[#3457d5]">
-            Let's build something remarkable.
-          </span>
-        </h2>
-        <p class="mt-4 text-base sm:text-lg text-[#737373] leading-relaxed max-w-xl mx-auto">
-          Currently available for full-time frontend and web development positions, UI/UX design contracts, or
-          interesting technical collaborations.
-        </p>
-      </div>
-
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch max-w-5xl mx-auto">
-
-        <!-- Direct Email Box (Span 7) -->
-        <div class="lg:col-span-7 contact-card-main flex flex-col justify-between">
-          <div>
-            <div class="flex items-center gap-2 mb-6 text-xs font-mono text-emerald-600 font-medium">
-              <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
-              <span>Fast response &bull; typically within 24 hours</span>
+        <!-- PROJECT 01: LMS Pintar -->
+        <article class="focus-carousel-slide studio-work-card group is-active" data-slide-index="0"
+          data-project-id="lms">
+          <div class="work-mockup-frame">
+            <div class="work-screen-strip">
+              <img src="images/projects/muweb/lms/lms1.jpeg" alt="LMS Pintar admin dashboard" class="strip-main"
+                loading="lazy" />
+              <div class="strip-duo">
+                <img src="images/projects/muweb/lms/lms2.jpeg" alt="LMS Pintar teacher dashboard" loading="lazy" />
+                <img src="images/projects/muweb/lms/lms3.jpeg" alt="LMS Pintar student dashboard" loading="lazy" />
+              </div>
             </div>
-
-            <h3 class="font-['Space_Grotesk'] text-2xl sm:text-3xl font-bold text-[#171717] mb-2">Send a Direct Message
+          </div>
+          <div class="work-meta-body">
+            <div class="flex items-center justify-between mb-3 font-mono text-xs">
+              <span class="text-[#2563eb] font-bold">Web Architecture</span>
+              <span class="text-[#71717a]">Next.js &bull; TypeScript &bull; Supabase</span>
+            </div>
+            <h3
+              class="text-2xl sm:text-3xl font-bold font-['Space_Grotesk'] text-white group-hover:text-[#2563eb] transition-colors mb-2">
+              LMS Pintar — Academic Platform
             </h3>
-            <p class="text-xs sm:text-sm text-[#737373] leading-relaxed mb-8">
-              Click to copy email address or open directly in your mail client:
+            <p class="text-sm text-[#a1a1aa] leading-relaxed mb-6">
+              Multi-portal learning management system featuring segregated operational dashboards for administrators,
+              instructors, and students with robust progress auditing.
             </p>
-
-            <!-- Interactive Email Card -->
-            <div
-              class="p-4 sm:p-5 rounded-2xl bg-[#f7f7f5] border border-[#e8e8e6] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
-              <div class="flex items-center gap-3">
-                <div
-                  class="w-10 h-10 rounded-xl bg-[#f0f4ff] border border-[#3457d5]/30 text-[#3457d5] flex items-center justify-center text-lg">
-                  <i class="far fa-envelope"></i>
-                </div>
-                <div>
-                  <p class="font-mono text-[10px] text-[#737373] uppercase tracking-widest font-semibold">Email Address
-                  </p>
-                  <a href="mailto:agungriskisaputra64@gmail.com"
-                    class="text-sm sm:text-base font-bold text-[#171717] hover:text-[#3457d5] transition-colors">
-                    agungriskisaputra64@gmail.com
-                  </a>
-                </div>
-              </div>
-
-              <div class="flex items-center gap-2 w-full sm:w-auto">
-                <button type="button" onclick="copyToClipboard('agungriskisaputra64@gmail.com', this)"
-                  class="btn-secondary w-full sm:w-auto text-xs py-2.5 px-4 font-mono">
-                  <i class="far fa-copy text-xs"></i>
-                  <span>Copy</span>
-                </button>
-                <a href="mailto:agungriskisaputra64@gmail.com"
-                  class="btn-primary w-full sm:w-auto text-xs py-2.5 px-4 font-mono">
-                  <span>Send</span>
+            <div class="flex items-center justify-between pt-4 border-t border-[#22222a]">
+              <button type="button"
+                class="project-detail-btn project-view-trigger text-xs font-mono font-bold uppercase text-white hover:text-[#2563eb] flex items-center gap-2"
+                data-title="LMS Pintar — Academic Management Portal"
+                data-category="Web Development &bull; Learning Management System"
+                data-tech="Next.js App Router, React Server/Client Components, TypeScript, Tailwind CSS, Supabase, PostgreSQL"
+                data-description="A school learning management platform with dedicated dashboards for administrators, teachers, and students. Administrators manage users, classes, subjects, schedules, exams, and announcements; teachers organize learning materials, assignments, and grades; students access lessons, coursework, exams, and learning progress in one portal."
+                data-image="images/projects/muweb/lms/lms1.jpeg" data-mockup-left="images/projects/muweb/lms/lms2.jpeg"
+                data-mockup-right="images/projects/muweb/lms/lms3.jpeg"
+                data-github="https://github.com/AgungRizkiSaputra/lms-terpadu" data-github-label="GitHub Repository"
+                data-live="https://lms-terpadu.netlify.app/" data-live-label="Live Deployed Web">
+                <span>Inspect Specs</span>
+                <i class="fas fa-arrow-up-right-from-square text-[10px]"></i>
+              </button>
+              <div class="flex items-center gap-3 font-mono text-xs">
+                <a href="https://github.com/AgungRizkiSaputra/lms-terpadu" target="_blank" rel="noopener noreferrer"
+                  class="text-[#71717a] hover:text-white">
+                  <i class="fab fa-github"></i> Code
+                </a>
+                <a href="https://lms-terpadu.netlify.app/" target="_blank" rel="noopener noreferrer"
+                  class="text-[#2563eb] hover:underline font-bold">
+                  Live &rarr;
                 </a>
               </div>
             </div>
           </div>
+        </article>
 
-          <div
-            class="mt-8 pt-6 border-t border-[#e8e8e6] flex items-center justify-between font-mono text-xs text-[#737373]">
-            <span>Location: Indonesia 🇮🇩</span>
-            <span>Timezone: GMT+7</span>
+        <!-- PROJECT 02: JokiSkripsiku -->
+        <article class="focus-carousel-slide studio-work-card group" data-slide-index="1" data-project-id="joki">
+          <div class="work-mockup-frame">
+            <div class="work-screen-strip">
+              <img src="images/projects/muweb/joki/joki1.jpeg" alt="JokiSkripsiku homepage" class="strip-main"
+                loading="lazy" />
+              <div class="strip-duo">
+                <img src="images/projects/muweb/joki/joki2.jpeg" alt="JokiSkripsiku service catalog" loading="lazy" />
+                <img src="images/projects/muweb/joki/joki3.jpeg" alt="JokiSkripsiku order tracking" loading="lazy" />
+              </div>
+            </div>
+          </div>
+          <div class="work-meta-body">
+            <div class="flex items-center justify-between mb-3 font-mono text-xs">
+              <span class="text-[#2563eb] font-bold">Escrow Marketplace</span>
+              <span class="text-[#71717a]">Next.js 14 &bull; Tailwind &bull; PostgreSQL</span>
+            </div>
+            <h3
+              class="text-2xl sm:text-3xl font-bold font-['Space_Grotesk'] text-white group-hover:text-[#2563eb] transition-colors mb-2">
+              JokiSkripsiku — Campus Dev Lab
+            </h3>
+            <p class="text-sm text-[#a1a1aa] leading-relaxed mb-6">
+              Academic consultation and software engineering marketplace connecting university students with verified
+              mentors, incorporating escrow rekber payment settlement.
+            </p>
+            <div class="flex items-center justify-between pt-4 border-t border-[#22222a]">
+              <button type="button"
+                class="project-detail-btn project-view-trigger text-xs font-mono font-bold uppercase text-white hover:text-[#2563eb] flex items-center gap-2"
+                data-title="JokiSkripsiku — Campus Dev Lab & Mentorship Platform"
+                data-category="Web Development &bull; Academic Consultation & Marketplace"
+                data-tech="Next.js 14 App Router, TypeScript, Tailwind CSS, Supabase PostgreSQL, Escrow Rekber Direct Settlement"
+                data-description="Campus Dev Lab — JokiSkripsiku is a full-featured academic and software consultation marketplace built with Next.js 14 App Router, TypeScript, and Supabase PostgreSQL. It provides a secure escrow settlement system (Rekber Direct Settlement), dynamic order status tracking, mentor service catalogs across engineering disciplines, and direct consultation channels to ensure academic project success."
+                data-image="images/projects/muweb/joki/joki1.jpeg"
+                data-mockup-left="images/projects/muweb/joki/joki2.jpeg"
+                data-mockup-right="images/projects/muweb/joki/joki3.jpeg"
+                data-github="https://github.com/AgungRizkiSaputra/Campus-dev-lab" data-github-label="GitHub Repository"
+                data-live="https://jokiskripsiku.vercel.app/" data-live-label="Live Deployed Web">
+                <span>Inspect Specs</span>
+                <i class="fas fa-arrow-up-right-from-square text-[10px]"></i>
+              </button>
+              <div class="flex items-center gap-3 font-mono text-xs">
+                <a href="https://github.com/AgungRizkiSaputra/Campus-dev-lab" target="_blank" rel="noopener noreferrer"
+                  class="text-[#71717a] hover:text-white">
+                  <i class="fab fa-github"></i> Code
+                </a>
+                <a href="https://jokiskripsiku.vercel.app/" target="_blank" rel="noopener noreferrer"
+                  class="text-[#2563eb] hover:underline font-bold">
+                  Live &rarr;
+                </a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 03: Loopa -->
+        <article class="focus-carousel-slide studio-work-card group" data-slide-index="2" data-project-id="loopa">
+          <div class="work-mockup-frame">
+            <div class="work-screen-strip">
+              <img src="images/projects/muweb/loopa/loopa1.jpeg" alt="Loopa storefront" class="strip-main"
+                loading="lazy" />
+              <div class="strip-duo">
+                <img src="images/projects/muweb/loopa/loopa2.jpeg" alt="Loopa product feed" loading="lazy" />
+                <img src="images/projects/muweb/loopa/loopa3.jpeg" alt="Loopa merchant dashboard" loading="lazy" />
+              </div>
+            </div>
+          </div>
+          <div class="work-meta-body">
+            <div class="flex items-center justify-between mb-3 font-mono text-xs">
+              <span class="text-[#2563eb] font-bold">Fashion E-Commerce</span>
+              <span class="text-[#71717a]">Next.js 14 &bull; Supabase SSR &bull; React 18</span>
+            </div>
+            <h3
+              class="text-2xl sm:text-3xl font-bold font-['Space_Grotesk'] text-white group-hover:text-[#2563eb] transition-colors mb-2">
+              Loopa — Fashion &amp; Thrift Platform
+            </h3>
+            <p class="text-sm text-[#a1a1aa] leading-relaxed mb-6">
+              Contemporary fashion thrift marketplace engineered with rapid server-side filtering, verified seller
+              profile storefronts, and tactile interaction design.
+            </p>
+            <div class="flex items-center justify-between pt-4 border-t border-[#22222a]">
+              <button type="button"
+                class="project-detail-btn project-view-trigger text-xs font-mono font-bold uppercase text-white hover:text-[#2563eb] flex items-center gap-2"
+                data-title="Loopa — C2C Fashion &amp; Thrift Marketplace"
+                data-category="Web Development &bull; C2C Fashion Marketplace"
+                data-tech="Next.js 14, React 18, TypeScript, Tailwind CSS, Supabase SSR, Framer Motion"
+                data-description="Loopa is an expressive, modern consumer-to-consumer fashion marketplace platform developed using Next.js 14, React 18, TypeScript, Tailwind CSS, and Supabase SSR. It incorporates playful, tactile UI motion, instant search and categorization, multi-image product showcases, and a streamlined transaction flow designed for the next generation of online fashion buyers and sellers."
+                data-image="images/projects/muweb/loopa/loopa1.jpeg"
+                data-mockup-left="images/projects/muweb/loopa/loopa2.jpeg"
+                data-mockup-right="images/projects/muweb/loopa/loopa3.jpeg"
+                data-github="https://github.com/AgungRizkiSaputra/Loopa-Ecom" data-github-label="GitHub Repository">
+                <span>Inspect Specs</span>
+                <i class="fas fa-arrow-up-right-from-square text-[10px]"></i>
+              </button>
+              <div class="flex items-center gap-3 font-mono text-xs">
+                <a href="https://github.com/AgungRizkiSaputra/Loopa-Ecom" target="_blank" rel="noopener noreferrer"
+                  class="text-white hover:text-[#2563eb] font-bold">
+                  <i class="fab fa-github"></i> GitHub Repository
+                </a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 04: Nikahku -->
+        <article class="focus-carousel-slide studio-work-card group" data-slide-index="3" data-project-id="nikahku">
+          <div class="work-mockup-frame">
+            <div class="work-screen-strip">
+              <img src="images/projects/muweb/plawed/plawed1.jpeg" alt="Nikahku landing page" class="strip-main"
+                loading="lazy" />
+              <div class="strip-duo">
+                <img src="images/projects/muweb/plawed/plawed2.jpeg" alt="Nikahku invitation template" loading="lazy" />
+                <img src="images/projects/muweb/plawed/plawed3.jpeg" alt="Nikahku RSVP manager" loading="lazy" />
+              </div>
+            </div>
+          </div>
+          <div class="work-meta-body">
+            <div class="flex items-center justify-between mb-3 font-mono text-xs">
+              <span class="text-[#2563eb] font-bold">Digital Invitation Platform</span>
+              <span class="text-[#71717a]">Next.js &bull; TypeScript &bull; Supabase</span>
+            </div>
+            <h3
+              class="text-2xl sm:text-3xl font-bold font-['Space_Grotesk'] text-white group-hover:text-[#2563eb] transition-colors mb-2">
+              Nikahku — Digital Invitation System
+            </h3>
+            <p class="text-sm text-[#a1a1aa] leading-relaxed mb-6">
+              Multi-tenant digital wedding invitation SaaS allowing couples to select responsive templates, generate
+              unique guest URLs, and track live RSVP submissions.
+            </p>
+            <div class="flex items-center justify-between pt-4 border-t border-[#22222a]">
+              <button type="button"
+                class="project-detail-btn project-view-trigger text-xs font-mono font-bold uppercase text-white hover:text-[#2563eb] flex items-center gap-2"
+                data-title="Nikahku — Digital Wedding Invitation Platform"
+                data-category="Web Development &bull; Digital Wedding Invitation Platform"
+                data-tech="Next.js, React, TypeScript, Tailwind CSS, Supabase, PostgreSQL"
+                data-description="Nikahku is a multi-tenant digital wedding invitation SaaS platform built with Next.js, React, TypeScript, Tailwind CSS, and Supabase. Couples can select from an elegant catalog of responsive wedding templates, customize bride & groom profiles, generate personalized guest attendance invitations, track RSVPs with real-time greetings, and manage digital gift registries effortlessly."
+                data-image="images/projects/muweb/plawed/plawed1.jpeg"
+                data-mockup-left="images/projects/muweb/plawed/plawed2.jpeg"
+                data-mockup-right="images/projects/muweb/plawed/plawed3.jpeg"
+                data-github="https://github.com/AgungRizkiSaputra/Nikahku" data-github-label="GitHub Repository">
+                <span>Inspect Specs</span>
+                <i class="fas fa-arrow-up-right-from-square text-[10px]"></i>
+              </button>
+              <div class="flex items-center gap-3 font-mono text-xs">
+                <a href="https://github.com/AgungRizkiSaputra/Nikahku" target="_blank" rel="noopener noreferrer"
+                  class="text-white hover:text-[#2563eb] font-bold">
+                  <i class="fab fa-github"></i> GitHub Repository
+                </a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 05: Pockiva -->
+        <article class="focus-carousel-slide studio-work-card group" data-slide-index="4" data-project-id="pockiva">
+          <div class="work-mockup-frame">
+            <div class="work-screen-strip">
+              <img src="images/projects/mumobile/pockiva/Pockiva1.jpeg" alt="Pockiva home screen" class="strip-main"
+                loading="lazy" />
+              <div class="strip-duo">
+                <img src="images/projects/mumobile/pockiva/Pockiva2.jpeg" alt="Pockiva savings pocket" loading="lazy" />
+                <img src="images/projects/mumobile/pockiva/Pockiva3.jpeg" alt="Pockiva analytics" loading="lazy" />
+              </div>
+            </div>
+          </div>
+          <div class="work-meta-body">
+            <div class="flex items-center justify-between mb-3 font-mono text-xs">
+              <span class="text-[#2563eb] font-bold">Mobile Finance Application</span>
+              <span class="text-[#71717a]">Flutter &bull; Dart &bull; Riverpod &bull; Supabase</span>
+            </div>
+            <h3
+              class="text-2xl sm:text-3xl font-bold font-['Space_Grotesk'] text-white group-hover:text-[#2563eb] transition-colors mb-2">
+              Pockiva — Smart Savings Pocket
+            </h3>
+            <p class="text-sm text-[#a1a1aa] leading-relaxed mb-6">
+              Cross-platform mobile personal finance application built with Flutter and Riverpod state architecture,
+              enabling pocket-based savings segmentation and telemetry.
+            </p>
+            <div class="flex items-center justify-between pt-4 border-t border-[#22222a]">
+              <button type="button"
+                class="project-detail-btn project-view-trigger text-xs font-mono font-bold uppercase text-white hover:text-[#2563eb] flex items-center gap-2"
+                data-title="Pockiva — Personal Savings &amp; Finance Tracker"
+                data-category="Mobile Development &bull; Personal Savings &amp; Finance"
+                data-tech="Flutter, Dart, Riverpod, Supabase, GoRouter, Mobile UI"
+                data-description="Pockiva is a modern mobile finance and savings tracking application engineered with Flutter, Dart, Riverpod state management, Supabase cloud sync, and GoRouter. Users can allocate savings into separate purpose-driven 'pockets', track transaction history, monitor progress towards saving goals with dynamic visual charts, and manage daily cash flow seamlessly."
+                data-image="images/projects/mumobile/pockiva/Pockiva1.jpeg"
+                data-mockup-left="images/projects/mumobile/pockiva/Pockiva2.jpeg"
+                data-mockup-right="images/projects/mumobile/pockiva/Pockiva3.jpeg" data-mockup-type="mobile"
+                data-github="https://github.com/AgungRizkiSaputra/Pockiva" data-github-label="GitHub Repository">
+                <span>Inspect Specs</span>
+                <i class="fas fa-arrow-up-right-from-square text-[10px]"></i>
+              </button>
+              <div class="flex items-center gap-3 font-mono text-xs">
+                <a href="https://github.com/AgungRizkiSaputra/Pockiva" target="_blank" rel="noopener noreferrer"
+                  class="text-white hover:text-[#2563eb] font-bold">
+                  <i class="fab fa-github"></i> GitHub Repository
+                </a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 06: Qoro -->
+        <article class="focus-carousel-slide studio-work-card group" data-slide-index="5" data-project-id="qoro">
+          <div class="work-mockup-frame">
+            <div class="work-screen-strip">
+              <img src="images/projects/mumobile/qoro/qoro1.jpeg" alt="Qoro workspace" class="strip-main"
+                loading="lazy" />
+              <div class="strip-duo">
+                <img src="images/projects/mumobile/qoro/qoro2.jpeg" alt="Qoro PRD editor" loading="lazy" />
+                <img src="images/projects/mumobile/qoro/qoro3.jpeg" alt="Qoro backlog" loading="lazy" />
+              </div>
+            </div>
+          </div>
+          <div class="work-meta-body">
+            <div class="flex items-center justify-between mb-3 font-mono text-xs">
+              <span class="text-[#2563eb] font-bold">AI ASSISTANT &amp; PWA</span>
+              <span class="text-[#71717a]">Expo &bull; React Native &bull; Telegram API</span>
+            </div>
+            <h3
+              class="text-2xl sm:text-3xl font-bold font-['Space_Grotesk'] text-white group-hover:text-[#2563eb] transition-colors mb-2">
+              Qoro — Product Architecture Assistant
+            </h3>
+            <p class="text-sm text-[#a1a1aa] leading-relaxed mb-6">
+              Dual-tier product workspace integrating an Expo / React Native Web PWA with a conversational Telegram bot
+              for rapid Product Requirement Document (PRD) generation.
+            </p>
+            <div class="flex items-center justify-between pt-4 border-t border-[#22222a]">
+              <button type="button"
+                class="project-detail-btn project-view-trigger text-xs font-mono font-bold uppercase text-white hover:text-[#2563eb] flex items-center gap-2"
+                data-title="Qoro — AI Product Assistant &amp; Workspace"
+                data-category="Mobile &amp; Product Architecture &bull; AI Assistant Ecosystem"
+                data-tech="Expo, React Native Web, TypeScript, Tailwind CSS, Node.js, Telegram Bot API"
+                data-description="Qoro is a dual-tier mobile and product discovery platform built using Expo, React Native Web, TypeScript, and Node.js. It bridges idea conception with development execution by allowing creators to converse through a Telegram assistant bot, automatically compiling unstructured feature thoughts into industry-standard Product Requirement Documents (PRD .md) and synchronizing them directly to a live cross-platform web workspace."
+                data-image="images/projects/mumobile/qoro/qoro1.jpeg"
+                data-mockup-left="images/projects/mumobile/qoro/qoro2.jpeg"
+                data-mockup-right="images/projects/mumobile/qoro/qoro3.jpeg" data-mockup-type="mobile"
+                data-github="https://github.com/AgungRizkiSaputra/Project-Assistant"
+                data-github-label="GitHub Repository" data-live="https://qoro.vercel.app/"
+                data-live-label="Live Web App / PWA">
+                <span>Inspect Specs</span>
+                <i class="fas fa-arrow-up-right-from-square text-[10px]"></i>
+              </button>
+              <div class="flex items-center gap-3 font-mono text-xs">
+                <a href="https://github.com/AgungRizkiSaputra/Project-Assistant" target="_blank"
+                  rel="noopener noreferrer" class="text-[#71717a] hover:text-white">
+                  <i class="fab fa-github"></i> Code
+                </a>
+                <a href="https://qoro.vercel.app/" target="_blank" rel="noopener noreferrer"
+                  class="text-[#2563eb] hover:underline font-bold">
+                  Live &rarr;
+                </a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 07: Velmora Niaga -->
+        <article class="focus-carousel-slide studio-work-card group" data-slide-index="6" data-project-id="velmora">
+          <div class="work-mockup-frame">
+            <div class="work-screen-strip">
+              <img src="images/projects/muweb/company/company1.jpeg" alt="Velmora Niaga portal homepage"
+                class="strip-main" loading="lazy" />
+              <div class="strip-duo">
+                <img src="images/projects/muweb/company/company2.jpeg" alt="Velmora catalog" loading="lazy" />
+                <img src="images/projects/muweb/company/company3.jpeg" alt="Velmora RFQ" loading="lazy" />
+              </div>
+            </div>
+          </div>
+          <div class="work-meta-body">
+            <div class="flex items-center justify-between mb-3 font-mono text-xs">
+              <span class="text-[#2563eb] font-bold">B2B Procurement Portal</span>
+              <span class="text-[#71717a]">Tailwind CSS &bull; JavaScript &bull; RFQ Engine</span>
+            </div>
+            <h3
+              class="text-2xl sm:text-3xl font-bold font-['Space_Grotesk'] text-white group-hover:text-[#2563eb] transition-colors mb-2">
+              Velmora Niaga — Industrial Procurement
+            </h3>
+            <p class="text-sm text-[#a1a1aa] leading-relaxed mb-6">
+              Corporate industrial procurement web portal connecting enterprise clients with certified industrial
+              distributors via automated digital Request for Quotation (RFQ).
+            </p>
+            <div class="flex items-center justify-between pt-4 border-t border-[#22222a]">
+              <button type="button"
+                class="project-detail-btn project-view-trigger text-xs font-mono font-bold uppercase text-white hover:text-[#2563eb] flex items-center gap-2"
+                data-title="Velmora Niaga — Industrial Procurement Portal"
+                data-category="Web Development &bull; B2B Procurement"
+                data-tech="HTML5, CSS3, JavaScript, Tailwind CSS, RFQ Workflow"
+                data-description="A corporate B2B procurement portal connecting industrial clients with verified suppliers through structured catalog browsing and digital Request for Quotation (RFQ) workflows."
+                data-image="images/projects/muweb/company/company1.jpeg"
+                data-mockup-left="images/projects/muweb/company/company2.jpeg"
+                data-mockup-right="images/projects/muweb/company/company3.jpeg"
+                data-github="https://github.com/AgungRizkiSaputra/Company_Profile" data-github-label="GitHub Repository"
+                data-live="https://comvel.netlify.app/en" data-live-label="Live Deployed Web">
+                <span>Inspect Specs</span>
+                <i class="fas fa-arrow-up-right-from-square text-[10px]"></i>
+              </button>
+              <div class="flex items-center gap-3 font-mono text-xs">
+                <a href="https://github.com/AgungRizkiSaputra/Company_Profile" target="_blank" rel="noopener noreferrer"
+                  class="text-[#71717a] hover:text-white">
+                  <i class="fab fa-github"></i> Code
+                </a>
+                <a href="https://comvel.netlify.app/en" target="_blank" rel="noopener noreferrer"
+                  class="text-[#2563eb] hover:underline font-bold">
+                  Live &rarr;
+                </a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 08: EventKu -->
+        <article class="focus-carousel-slide studio-work-card group" data-slide-index="7" data-project-id="eventku">
+          <div class="work-mockup-frame">
+            <div class="work-screen-strip">
+              <img src="images/projects/muweb/event/event1.jpeg" alt="EventKu homepage" class="strip-main"
+                loading="lazy" />
+              <div class="strip-duo">
+                <img src="images/projects/muweb/event/event2.jpeg" alt="EventKu event schedule" loading="lazy" />
+                <img src="images/projects/muweb/event/event3.jpeg" alt="EventKu ticketing" loading="lazy" />
+              </div>
+            </div>
+          </div>
+          <div class="work-meta-body">
+            <div class="flex items-center justify-between mb-3 font-mono text-xs">
+              <span class="text-[#2563eb] font-bold">Event & Ticketing System</span>
+              <span class="text-[#71717a]">JavaScript &bull; Tailwind CSS &bull; REST APIs</span>
+            </div>
+            <h3
+              class="text-2xl sm:text-3xl font-bold font-['Space_Grotesk'] text-white group-hover:text-[#2563eb] transition-colors mb-2">
+              EventKu — Discovery &amp; Ticketing
+            </h3>
+            <p class="text-sm text-[#a1a1aa] leading-relaxed mb-6">
+              Event curation and instant digital ticketing portal engineered with responsive dynamic category filters,
+              real-time schedule grids, and QR-code issuance.
+            </p>
+            <div class="flex items-center justify-between pt-4 border-t border-[#22222a]">
+              <button type="button"
+                class="project-detail-btn project-view-trigger text-xs font-mono font-bold uppercase text-white hover:text-[#2563eb] flex items-center gap-2"
+                data-title="EventKu — Event Discovery &amp; Ticketing Platform"
+                data-category="Web Development &bull; Event Platform"
+                data-tech="HTML5, CSS3, JavaScript, Tailwind CSS, RESTful APIs"
+                data-description="A modern event discovery and instant ticketing platform featuring curated category filters, interactive schedules, and official QR-code e-ticketing."
+                data-image="images/projects/muweb/event/event1.jpeg"
+                data-mockup-left="images/projects/muweb/event/event2.jpeg"
+                data-mockup-right="images/projects/muweb/event/event3.jpeg"
+                data-github="https://github.com/AgungRizkiSaputra/event-ku" data-github-label="GitHub Repository">
+                <span>Inspect Specs</span>
+                <i class="fas fa-arrow-up-right-from-square text-[10px]"></i>
+              </button>
+              <div class="flex items-center gap-3 font-mono text-xs">
+                <a href="https://github.com/AgungRizkiSaputra/event-ku" target="_blank" rel="noopener noreferrer"
+                  class="text-white hover:text-[#2563eb] font-bold">
+                  <i class="fab fa-github"></i> GitHub Repository
+                </a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+
+    <!-- Pagination Progress Dots -->
+    <div id="sliderDotsContainer" class="flex items-center justify-center gap-2 mt-8"></div>
+  </section>
+
+  <!-- ====================================================================
+       4. Profile & Engineering Philosophy
+       ==================================================================== -->
+  <section id="about" class="py-28 px-6 lg:px-12 max-w-[1440px] mx-auto border-t border-[#22222a]">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16">
+
+      <!-- Left Statement (Span 5) -->
+      <div class="lg:col-span-5">
+        <div class="font-mono text-xs text-[#2563eb] font-bold uppercase tracking-widest mb-3">
+          Profile &amp; Approach
+        </div>
+        <h2
+          class="text-3xl sm:text-5xl font-extrabold font-['Space_Grotesk'] text-white tracking-tight uppercase leading-tight mb-8">
+          Aesthetic Poise Meets Defensive Engineering.
+        </h2>
+        <div class="sculpted-portrait-stage mb-8" id="aboutPhotoStage" style="max-width: 270px; margin-left: 0;">
+          <div class="sculpted-wireframe-contour"></div>
+          <div class="sculpted-portrait-wrapper">
+            <div class="sculpted-photo-frame">
+              <img src="images/p.jpg" alt="Agung Rizki Saputra Profile" loading="lazy" />
+              <div
+                class="absolute bottom-3 inset-x-3 bg-[#08080a]/95 border border-[#262632] p-2 flex items-center justify-between font-mono text-[10px] z-20">
+                <span class="text-white font-semibold">INFORMATICS ENG.</span>
+                <span class="text-[#2563eb] font-bold">ALUMNI 2026</span>
+              </div>
+            </div>
           </div>
         </div>
+        <div class="font-mono text-xs text-[#71717a] flex items-center justify-between">
+          <span>ALUMNI INFORMATICS ENG.</span>
+          <span class="text-white">CLASS OF 2026</span>
+        </div>
+      </div>
 
-        <!-- Social Links (Span 5) -->
-        <div class="lg:col-span-5 flex flex-col justify-between gap-4">
+      <!-- Right Detailed Narrative & Pillars (Span 7) -->
+      <div class="lg:col-span-7 flex flex-col justify-between">
+        <div class="space-y-6 text-[#a1a1aa] text-base lg:text-lg leading-relaxed font-light">
+          <p>
+            I am a <strong class="text-white font-medium">Software Engineer &amp; Creative Developer</strong> holding a
+            bachelor’s degree in <strong class="text-white font-medium">Informatics Engineering</strong>. My focus spans
+            modern web ecosystems, cross-platform mobile engineering, and design systems execution.
+          </p>
+          <p>
+            Bridging conceptual interface design with production engineering, I build digital experiences in <strong
+              class="text-white font-medium">Next.js, React, TypeScript, and Flutter</strong> that are performant,
+            accessible, and grounded in clean architectural principles.
+          </p>
+          <p>
+            With hands-on security assessment experience from vulnerability auditing and penetration testing during
+            professional internships, I engineer frontend architectures with an innate defense-in-depth mindset —
+            ensuring robust input verification, resilient data flows, and uncompromised DOM integrity.
+          </p>
+        </div>
 
-          <!-- GitHub Card -->
-          <a href="https://github.com/AgungRizkiSaputra" target="_blank" rel="noopener noreferrer"
-            class="social-action-card group">
-            <div class="flex items-center gap-4">
-              <div
-                class="w-12 h-12 rounded-xl bg-[#f7f7f5] border border-[#e8e8e6] flex items-center justify-center text-2xl text-[#171717] group-hover:text-[#3457d5] transition-colors">
-                <i class="fab fa-github"></i>
-              </div>
-              <div>
-                <h4 class="font-bold text-[#171717] text-base group-hover:text-[#3457d5] transition-colors">GitHub</h4>
-                <p class="text-xs text-[#737373]">Repositories & code projects</p>
-              </div>
-            </div>
-            <i class="fas fa-arrow-right action-arrow text-sm"></i>
-          </a>
+        <!-- 3 Solid Architectural Pillars -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-10 pt-10 border-t border-[#22222a]">
+          <div class="p-6 bg-[#121216] border border-[#22222a] rounded-sm">
+            <span class="font-mono text-xs text-[#2563eb] font-bold block mb-2">UI/UX Systems</span>
+            <h3 class="text-base font-bold text-white font-['Space_Grotesk'] mb-2">Deliberate Wireframing</h3>
+            <p class="text-xs text-[#71717a] leading-relaxed">
+              Design systems, interactive user journeys, and component token structures built in Figma.
+            </p>
+          </div>
 
-          <!-- LinkedIn Card -->
-          <a href="https://www.linkedin.com/in/agung-rizki-saputra-06051a2a7/" target="_blank" rel="noopener noreferrer"
-            class="social-action-card group">
-            <div class="flex items-center gap-4">
-              <div
-                class="w-12 h-12 rounded-xl bg-[#f0f4ff] border border-[#3457d5]/20 flex items-center justify-center text-2xl text-[#3457d5] group-hover:text-[#2643af] transition-colors">
-                <i class="fab fa-linkedin-in"></i>
-              </div>
-              <div>
-                <h4 class="font-bold text-[#171717] text-base group-hover:text-[#3457d5] transition-colors">LinkedIn
-                </h4>
-                <p class="text-xs text-[#737373]">Professional network & profile</p>
-              </div>
-            </div>
-            <i class="fas fa-arrow-right action-arrow text-sm"></i>
-          </a>
+          <div class="p-6 bg-[#121216] border border-[#22222a] rounded-sm">
+            <span class="font-mono text-xs text-[#2563eb] font-bold block mb-2">Frontend Architecture</span>
+            <h3 class="text-base font-bold text-white font-['Space_Grotesk'] mb-2">Frontend Engineering</h3>
+            <p class="text-xs text-[#71717a] leading-relaxed">
+              Lightweight, accessible DOM architectures using modern Next.js 14, React, and Flutter.
+            </p>
+          </div>
 
-          <!-- Instagram Card -->
-          <a href="https://www.instagram.com/agunggrzksptra_/" target="_blank" rel="noopener noreferrer"
-            class="social-action-card group">
-            <div class="flex items-center gap-4">
-              <div
-                class="w-12 h-12 rounded-xl bg-[#fdf2f8] border border-pink-500/20 flex items-center justify-center text-2xl text-pink-600 group-hover:text-[#3457d5] transition-colors">
-                <i class="fab fa-instagram"></i>
-              </div>
-              <div>
-                <h4 class="font-bold text-[#171717] text-base group-hover:text-[#3457d5] transition-colors">Instagram
-                </h4>
-                <p class="text-xs text-[#737373]">Creative visuals & updates</p>
-              </div>
-            </div>
-            <i class="fas fa-arrow-right action-arrow text-sm"></i>
-          </a>
-
+          <div class="p-6 bg-[#121216] border border-[#22222a] rounded-sm">
+            <span class="font-mono text-xs text-[#2563eb] font-bold block mb-2">Defensive Security</span>
+            <h3 class="text-base font-bold text-white font-['Space_Grotesk'] mb-2">Security Auditing</h3>
+            <p class="text-xs text-[#71717a] leading-relaxed">
+              Penetration testing fundamentals, OWASP defensive practices, and input verification.
+            </p>
+          </div>
         </div>
 
       </div>
@@ -1168,91 +803,424 @@
   </section>
 
   <!-- ====================================================================
-         Footer (Clean White Minimalist)
-         ==================================================================== -->
-  <footer class="py-10 px-6 border-t border-[#e8e8e6] bg-white font-mono text-xs text-[#737373]">
-    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
-      <div class="flex items-center gap-2.5">
+       Capabilities & Technology Stack (Item 5: Unified Interactive Arena)
+       ==================================================================== -->
+  <section id="skills" class="py-28 px-6 lg:px-12 max-w-[1440px] mx-auto border-t border-[#22222a]">
+
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+      <div>
+        <div class="font-mono text-xs text-[#2563eb] font-bold uppercase tracking-widest mb-2 flex items-center gap-2">
+          <span class="w-2 h-2 bg-[#2563eb] inline-block"></span>
+          <span>Core Competencies &amp; Toolchain</span>
+        </div>
+        <h2 class="text-4xl sm:text-6xl font-extrabold font-['Space_Grotesk'] tracking-tight text-white uppercase">
+          Technology Stack.
+        </h2>
+      </div>
+      <div class="flex flex-col sm:flex-row sm:items-center gap-4">
+        <p class="font-mono text-xs text-[#71717a] max-w-sm uppercase">
+          Interactive stack arena. Drag and scatter tokens anywhere across the canvas.
+        </p>
+        <button id="resetStackBtn" type="button"
+          class="inline-flex items-center gap-2 px-4 py-2.5 bg-[#121216] border border-[#262632] hover:border-white text-white font-mono text-xs font-bold uppercase tracking-wider rounded-sm transition-colors cursor-pointer self-start sm:self-auto"
+          data-magnetic>
+          <i class="fas fa-shuffle text-[11px] text-[#2563eb]"></i>
+          <span>Re-Scatter Tokens</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Interactive Draggable Physics Arena (Chaotic Overlapping & Diverse Shapes) -->
+    <div id="stackArena"
+      class="stack-drag-arena arena-dot-grid relative w-full rounded-sm border border-[#22222a] bg-[#0c0c10] overflow-hidden select-none"
+      style="min-height: 620px;">
+
+      <!-- Watermark text in background -->
+      <div
+        class="absolute right-6 bottom-4 font-mono text-[10px] text-[#2a2a36] uppercase tracking-widest pointer-events-none select-none">
+        INTERACTIVE DRAG CANVAS &bull; FREELY MOVABLE TOKENS
+      </div>
+
+      <!-- 26 Draggable Tech Stack Tokens with Diverse Geometric Silhouettes -->
+      <div class="draggable-stack-token stack-shape-hex" data-tech="html5">
+        <i class="devicon-html5-plain colored text-xl"></i>
+        <span>HTML5</span>
+      </div>
+      <div class="draggable-stack-token stack-shape-circle" data-tech="css3">
+        <i class="devicon-css3-plain colored text-2xl"></i>
+        <span>CSS3</span>
+      </div>
+      <div class="draggable-stack-token stack-shape-pill" data-tech="javascript">
+        <i class="devicon-javascript-plain colored text-lg"></i>
+        <span>JavaScript</span>
+      </div>
+      <div class="draggable-stack-token stack-shape-tile" data-tech="typescript">
+        <i class="devicon-typescript-plain colored text-xl"></i>
+        <span>TypeScript</span>
+      </div>
+      <div class="draggable-stack-token stack-shape-chamfer" data-tech="react">
+        <i class="devicon-react-original colored text-xl"></i>
+        <span>React</span>
+      </div>
+      <div class="draggable-stack-token stack-shape-square" data-tech="nextjs">
+        <i class="devicon-nextjs-plain text-2xl text-white"></i>
+        <span>Next.js</span>
+      </div>
+      <div class="draggable-stack-token stack-shape-pill" data-tech="tailwindcss">
+        <i class="devicon-tailwindcss-plain colored text-lg"></i>
+        <span>Tailwind</span>
+      </div>
+      <div class="draggable-stack-token stack-shape-hex" data-tech="bootstrap">
+        <i class="devicon-bootstrap-plain colored text-xl"></i>
+        <span>Bootstrap</span>
+      </div>
+      <div class="draggable-stack-token stack-shape-circle" data-tech="flutter">
+        <i class="devicon-flutter-plain colored text-2xl"></i>
+        <span>Flutter</span>
+      </div>
+      <div class="draggable-stack-token stack-shape-tile" data-tech="dart">
+        <i class="devicon-dart-plain colored text-xl"></i>
+        <span>Dart</span>
+      </div>
+      <div class="draggable-stack-token stack-shape-chamfer" data-tech="react-native">
+        <i class="devicon-react-original colored text-xl"></i>
+        <span>React Native</span>
+      </div>
+      <div class="draggable-stack-token stack-shape-square" data-tech="expo">
+        <i class="fas fa-mobile-screen text-2xl text-[#00f0ff]"></i>
+        <span>Expo</span>
+      </div>
+      <div class="draggable-stack-token stack-shape-pill" data-tech="php">
+        <i class="devicon-php-plain colored text-lg"></i>
+        <span>PHP</span>
+      </div>
+      <div class="draggable-stack-token stack-shape-hex" data-tech="laravel">
+        <i class="devicon-laravel-plain colored text-xl"></i>
+        <span>Laravel</span>
+      </div>
+      <div class="draggable-stack-token stack-shape-circle" data-tech="nodejs">
+        <i class="devicon-nodejs-plain colored text-2xl"></i>
+        <span>Node.js</span>
+      </div>
+      <div class="draggable-stack-token stack-shape-tile" data-tech="mysql">
+        <i class="devicon-mysql-plain colored text-xl"></i>
+        <span>MySQL</span>
+      </div>
+      <div class="draggable-stack-token stack-shape-chamfer" data-tech="postgresql">
+        <i class="devicon-postgresql-plain colored text-xl"></i>
+        <span>PostgreSQL</span>
+      </div>
+      <div class="draggable-stack-token stack-shape-square" data-tech="supabase">
+        <i class="devicon-supabase-plain colored text-2xl"></i>
+        <span>Supabase</span>
+      </div>
+      <div class="draggable-stack-token stack-shape-pill" data-tech="figma">
+        <i class="devicon-figma-plain colored text-lg"></i>
+        <span>Figma</span>
+      </div>
+      <div class="draggable-stack-token stack-shape-hex" data-tech="git">
+        <i class="devicon-git-plain colored text-xl"></i>
+        <span>Git</span>
+      </div>
+      <div class="draggable-stack-token stack-shape-circle" data-tech="github">
+        <i class="devicon-github-original text-2xl text-white"></i>
+        <span>GitHub</span>
+      </div>
+      <div class="draggable-stack-token stack-shape-tile" data-tech="docker">
+        <i class="devicon-docker-plain colored text-xl"></i>
+        <span>Docker</span>
+      </div>
+      <div class="draggable-stack-token stack-shape-chamfer" data-tech="linux">
+        <i class="devicon-linux-plain text-xl text-[#fcc624]"></i>
+        <span>Linux</span>
+      </div>
+      <div class="draggable-stack-token stack-shape-square" data-tech="burpsuite">
+        <i class="fas fa-shield-halved text-2xl text-[#ef4444]"></i>
+        <span>Burp Suite</span>
+      </div>
+      <div class="draggable-stack-token stack-shape-hex" data-tech="owasp">
+        <i class="fas fa-lock text-xl text-[#10b981]"></i>
+        <span>OWASP Top 10</span>
+      </div>
+      <div class="draggable-stack-token stack-shape-pill" data-tech="python">
+        <i class="devicon-python-plain colored text-lg"></i>
+        <span>Python</span>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       6. Professional & Academic Ledger
+       ==================================================================== -->
+  <!-- ====================================================================
+       6. Professional & Academic Ledger (Item 4: Separated Work & Education)
+       ==================================================================== -->
+  <section id="experience" class="py-28 px-6 lg:px-12 max-w-[1440px] mx-auto border-t border-[#22222a]">
+
+    <!-- Main Section Header -->
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-16">
+      <div>
+        <div class="font-mono text-xs text-[#2563eb] font-bold uppercase tracking-widest mb-2 flex items-center gap-2">
+          <span class="w-2 h-2 bg-[#2563eb] inline-block"></span>
+          <span>Career Ledger</span>
+        </div>
+        <h2 class="text-4xl sm:text-6xl font-extrabold font-['Space_Grotesk'] tracking-tight text-white uppercase">
+          Career Ledger.
+        </h2>
+      </div>
+      <p class="font-mono text-xs text-[#71717a] max-w-sm uppercase">
+        Chronological record of employment, mentorship, and degree attainment.
+      </p>
+    </div>
+
+    <!-- SUBSECTION 1: WORK EXPERIENCE & TECHNICAL ROLES -->
+    <div class="mb-20">
+      <div class="flex items-center gap-3 mb-6 pb-4 border-b border-[#22222a]">
         <span
-          class="w-5 h-5 rounded bg-[#f0f4ff] text-[#3457d5] font-bold flex items-center justify-center text-[10px]">ARS</span>
-        <span class="text-[#171717] font-medium">&copy; 2026 Agung Rizki Saputra. All rights reserved.</span>
+          class="font-mono text-xs font-bold px-2.5 py-1 bg-[#161622] text-[#2563eb] border border-[#2a2a3e] rounded-sm uppercase tracking-wider">
+          Track 01
+        </span>
+        <h3 class="text-xl sm:text-2xl font-bold font-['Space_Grotesk'] text-white uppercase tracking-tight">
+          Work Experience &amp; Technical Roles.
+        </h3>
+      </div>
+
+      <div class="divide-y divide-[#22222a] border-y border-[#22222a]">
+
+        <!-- ROLE 01 -->
+        <div
+          class="py-8 grid grid-cols-1 md:grid-cols-12 gap-4 items-baseline hover:bg-[#101014] transition-colors px-4">
+          <div class="md:col-span-3 font-mono text-xs text-[#2563eb] font-bold">
+            FEB 2026 — JUN 2026
+          </div>
+          <div class="md:col-span-4">
+            <h4 class="text-xl font-bold font-['Space_Grotesk'] text-white">Security Intern</h4>
+            <p class="text-xs font-mono text-[#71717a] mt-0.5">PT Secunity Mitra Teknologi &bull; Jakarta</p>
+          </div>
+          <div class="md:col-span-5 text-sm text-[#a1a1aa] leading-relaxed">
+            Conducted web application penetration testing, vulnerability discovery, and authored remediation audit
+            reports prioritizing OWASP threat mitigation.
+          </div>
+        </div>
+
+        <!-- ROLE 02 -->
+        <div
+          class="py-8 grid grid-cols-1 md:grid-cols-12 gap-4 items-baseline hover:bg-[#101014] transition-colors px-4">
+          <div class="md:col-span-3 font-mono text-xs text-[#2563eb] font-bold">
+            SEP 2025 — NOV 2025
+          </div>
+          <div class="md:col-span-4">
+            <h4 class="text-xl font-bold font-['Space_Grotesk'] text-white">UI/UX Design Mentor</h4>
+            <p class="text-xs font-mono text-[#71717a] mt-0.5">SMK Mitra Permata &bull; Tangerang</p>
+          </div>
+          <div class="md:col-span-5 text-sm text-[#a1a1aa] leading-relaxed">
+            Instructed 10th-grade vocational computing students in foundational UX research, wireframing workflows, and
+            interactive prototype delivery using Figma.
+          </div>
+        </div>
+
+        <!-- ROLE 03 -->
+        <div
+          class="py-8 grid grid-cols-1 md:grid-cols-12 gap-4 items-baseline hover:bg-[#101014] transition-colors px-4">
+          <div class="md:col-span-3 font-mono text-xs text-[#2563eb] font-bold">
+            MAY 2022 — JUL 2022
+          </div>
+          <div class="md:col-span-4">
+            <h4 class="text-xl font-bold font-['Space_Grotesk'] text-white">Production Intern</h4>
+            <p class="text-xs font-mono text-[#71717a] mt-0.5">PT Interkayu Nusantara &bull; Tangerang</p>
+          </div>
+          <div class="md:col-span-5 text-sm text-[#a1a1aa] leading-relaxed">
+            Collaborated on production lines covering material selection, quality control, and standard operational
+            procedures in industrial manufacturing.
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- SUBSECTION 2: ACADEMIC HISTORY & QUALIFICATIONS -->
+    <div>
+      <div class="flex items-center gap-3 mb-6 pb-4 border-b border-[#22222a]">
+        <span
+          class="font-mono text-xs font-bold px-2.5 py-1 bg-[#161622] text-[#10b981] border border-[#2a2a3e] rounded-sm uppercase tracking-wider">
+          Track 02
+        </span>
+        <h3 class="text-xl sm:text-2xl font-bold font-['Space_Grotesk'] text-white uppercase tracking-tight">
+          Education History &amp; Qualifications.
+        </h3>
+      </div>
+
+      <div class="divide-y divide-[#22222a] border-y border-[#22222a]">
+
+        <!-- DEGREE -->
+        <div
+          class="py-8 grid grid-cols-1 md:grid-cols-12 gap-4 items-baseline bg-[#101014] px-4 border-l-2 border-[#10b981]">
+          <div class="md:col-span-3 font-mono text-xs text-[#10b981] font-bold">
+            2022 — 2026 &bull; DEGREE
+          </div>
+          <div class="md:col-span-4">
+            <h4 class="text-xl font-bold font-['Space_Grotesk'] text-white">Bachelor of Informatics Engineering</h4>
+            <p class="text-xs font-mono text-[#a1a1aa] mt-0.5">Software Engineering &bull; Institut Teknologi dan Bisnis
+              Bina Sarana
+              Global</p>
+          </div>
+          <div class="md:col-span-5 text-sm text-[#a1a1aa] leading-relaxed">
+            Comprehensive curriculum focused on Software Engineering, Relational Database Systems, Network Architecture,
+            and Defensive Cyber Systems.
+          </div>
+        </div>
+
+        <!-- VOCATIONAL DIPLOMA -->
+        <div
+          class="py-8 grid grid-cols-1 md:grid-cols-12 gap-4 items-baseline hover:bg-[#101014] transition-colors px-4 border-l-2 border-[#2a2a38]">
+          <div class="md:col-span-3 font-mono text-xs text-[#71717a]">
+            2019 — 2022 &bull; VOCATIONAL
+          </div>
+          <div class="md:col-span-4">
+            <h4 class="text-xl font-bold font-['Space_Grotesk'] text-white">Vocational High School Diploma</h4>
+            <p class="text-xs font-mono text-[#71717a] mt-0.5">Rekayasa Perangkat Lunak &bull; SMKN 5 Kab.
+              Tangerang</p>
+          </div>
+          <div class="md:col-span-5 text-sm text-[#a1a1aa] leading-relaxed">
+            Computer and Network Engineering vocational diploma with technical competencies in Linux server
+            administration, TCP/IP networking, and hardware diagnostics.
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ====================================================================
+       7. Direct Contact Section
+       ==================================================================== -->
+  <section id="contact" class="py-28 px-6 lg:px-12 max-w-[1440px] mx-auto border-t border-[#22222a]">
+
+    <div class="max-w-4xl mx-auto text-center flex flex-col items-center">
+      <div
+        class="font-mono text-xs text-[#2563eb] font-bold uppercase tracking-widest mb-3 flex items-center justify-center gap-2">
+        <span class="w-2 h-2 bg-[#2563eb] inline-block"></span>
+        <span>DIRECT CONTACT</span>
+      </div>
+      <h2
+        class="text-4xl sm:text-7xl font-extrabold font-['Space_Grotesk'] tracking-tight text-white uppercase leading-none mb-8 text-center">
+        Let's Build Something Exceptional.
+      </h2>
+      <p class="text-lg sm:text-xl text-[#a1a1aa] leading-relaxed max-w-2xl mb-12 text-center">
+        Available for full-time frontend and full-stack software development positions, UI/UX systems design contracts,
+        and technical collaborations.
+      </p>
+
+      <!-- Solid Action Email Card (Centered) -->
+      <div class="w-full p-8 bg-[#121216] border border-[#22222a] rounded-sm mb-12">
+        <div class="font-mono text-xs text-[#71717a] uppercase tracking-wider mb-3">Direct Communication Channel</div>
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-6">
+          <a href="mailto:agungriskisaputra64@gmail.com"
+            class="text-xl sm:text-3xl font-mono font-bold text-white hover:text-[#2563eb] transition-colors break-all">
+            agungriskisaputra64@gmail.com
+          </a>
+          <div class="flex items-center justify-center gap-3">
+            <button type="button" onclick="copyToClipboard('agungriskisaputra64@gmail.com', this)"
+              class="bg-[#1a1a22] hover:bg-white hover:text-black text-white font-mono text-xs font-bold uppercase tracking-wider px-5 py-3 rounded-sm transition-colors"
+              data-magnetic>
+              <span>Copy Address</span>
+            </button>
+            <a href="mailto:agungriskisaputra64@gmail.com"
+              class="bg-[#2563eb] hover:bg-[#1d4ed8] text-white font-mono text-xs font-bold uppercase tracking-wider px-6 py-3 rounded-sm transition-colors"
+              data-magnetic>
+              <span>Send Mail &rarr;</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Social & Network Outlets (Centered Grid) -->
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 font-mono text-xs w-full">
+        <a href="https://github.com/AgungRizkiSaputra" target="_blank" rel="noopener noreferrer"
+          class="p-4 bg-[#121216] border border-[#22222a] hover:border-white text-white flex items-center justify-between transition-colors">
+          <span>GITHUB REPOSITORIES</span>
+          <i class="fas fa-arrow-right text-[10px]"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/agung-rizki-saputra-06051a2a7/" target="_blank" rel="noopener noreferrer"
+          class="p-4 bg-[#121216] border border-[#22222a] hover:border-white text-white flex items-center justify-between transition-colors">
+          <span>LINKEDIN NETWORK</span>
+          <i class="fas fa-arrow-right text-[10px]"></i>
+        </a>
+        <a href="https://www.instagram.com/agunggrzksptra_/" target="_blank" rel="noopener noreferrer"
+          class="p-4 bg-[#121216] border border-[#22222a] hover:border-white text-white flex items-center justify-between transition-colors">
+          <span>INSTAGRAM PROFILE</span>
+          <i class="fas fa-arrow-right text-[10px]"></i>
+        </a>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ====================================================================
+       8. Minimalist Architectural Colophon / Footer
+       ==================================================================== -->
+  <footer class="py-8 px-6 lg:px-12 border-t border-[#22222a] font-mono text-xs text-[#71717a]">
+    <div class="max-w-[1440px] mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div>&copy; 2026 AGUNG RIZKI SAPUTRA. ALL RIGHTS RESERVED.</div>
+      <div class="flex items-center gap-6 text-[#a1a1aa]">
+        <a href="#home" class="hover:text-white transition-colors">Top &uarr;</a>
+        <a href="all-projects.html" class="hover:text-white transition-colors">Project Catalogue (16)</a>
       </div>
     </div>
   </footer>
 
-  <!-- Floating Scroll-to-Top Button -->
-  <a href="#home" class="scroll-top" aria-label="Scroll back to top">
-    <i class="fas fa-arrow-up text-sm"></i>
-  </a>
-
   <!-- ====================================================================
-         Project View Modal (Clean White Dialog)
-         ==================================================================== -->
-  <div id="modal" class="hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-    <div class="modal-dialog">
+       Project Detail Dialog Modal (Smooth Scrolling & Modern Close Button)
+       ==================================================================== -->
+  <div id="modal" data-lenis-prevent class="hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div data-lenis-prevent class="modal-dialog">
 
-      <!-- Modal Header Image -->
-      <div id="modalPreview" class="modal-preview relative w-full aspect-[16/10] bg-[#0b1120] overflow-hidden">
+      <!-- Modal Preview Header -->
+      <div id="modalPreview"
+        class="relative w-full aspect-[16/9] bg-[#050507] border-b border-[#22222a] overflow-hidden">
         <img id="modalImage" src="" alt="Project Preview" class="w-full h-full object-cover" />
-        <div class="modal-mockup-stage" role="group" aria-label="LMS Pintar dashboards for admin, teacher, and student">
-          <div class="modal-mockup-window modal-mockup-window--left">
-            <img src="" alt="" />
-          </div>
-          <div class="modal-mockup-window modal-mockup-window--right">
-            <img src="" alt="" />
-          </div>
-          <div class="modal-mockup-window modal-mockup-window--front">
-            <img src="" alt="" />
-          </div>
-        </div>
         <button id="closeModal"
-          class="absolute top-4 right-4 w-9 h-9 rounded-full bg-white/90 hover:bg-[#171717] hover:text-white text-[#171717] shadow-md flex items-center justify-center transition-all text-xl font-bold cursor-pointer"
-          aria-label="Close Project Modal">
-          &times;
+          class="absolute top-4 right-4 w-9 h-9 bg-[#121218]/90 hover:bg-[#2563eb] text-white border border-[#2a2a38] hover:border-[#2563eb] rounded-sm flex items-center justify-center transition-colors cursor-pointer z-50 shadow-lg"
+          aria-label="Close Modal">
+          <i class="fas fa-xmark text-sm"></i>
         </button>
       </div>
 
-      <!-- Modal Content Body -->
-      <div class="p-6 sm:p-8">
-        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
-          <span id="modalCategory" class="editorial-badge accent text-[10px]"></span>
-          <span id="modalTech" class="font-mono text-xs text-[#737373]"></span>
+      <!-- Modal Body -->
+      <div class="p-6 sm:p-10">
+        <div class="flex flex-wrap items-center justify-between gap-3 font-mono text-xs mb-3">
+          <span id="modalCategory" class="text-[#2563eb] font-bold uppercase tracking-wider"></span>
+          <span id="modalTech" class="text-[#71717a]"></span>
         </div>
+        <h3 id="modalTitle"
+          class="text-2xl sm:text-4xl font-extrabold font-['Space_Grotesk'] text-white uppercase mb-4"></h3>
+        <p id="modalDescription" class="text-[#a1a1aa] text-sm sm:text-base leading-relaxed mb-8"></p>
 
-        <h3 id="modalTitle" class="font-['Space_Grotesk'] text-2xl sm:text-3xl font-extrabold text-[#171717] mb-4"></h3>
-
-        <p id="modalDescription" class="text-[#737373] text-sm sm:text-base leading-relaxed mb-6"></p>
-
-        <!-- Project External Links: Live Deployed & GitHub Repository -->
-        <div class="flex flex-wrap items-center gap-3 my-6 pt-5 border-t border-[#e8e8e6]">
+        <!-- Action Links -->
+        <div class="flex flex-wrap items-center gap-4 pt-6 border-t border-[#22222a] font-mono text-xs font-bold">
           <a id="modalLiveBtn" href="#" target="_blank" rel="noopener noreferrer"
-            class="btn-primary flex items-center gap-2 text-xs py-2.5 px-5 font-mono">
-            <i class="fas fa-arrow-up-right-from-square text-[11px]"></i>
-            <span id="modalLiveText">Live Preview / Deployed</span>
+            class="bg-[#2563eb] hover:bg-[#1d4ed8] text-white uppercase px-6 py-3 rounded-sm flex items-center gap-2 transition-colors">
+            <span id="modalLiveText">Open Live Deployment</span>
+            <i class="fas fa-arrow-up-right-from-square text-[10px]"></i>
           </a>
-
           <a id="modalGithubBtn" href="#" target="_blank" rel="noopener noreferrer"
-            class="btn-secondary flex items-center gap-2 text-xs py-2.5 px-5 font-mono">
-            <i class="fab fa-github text-sm"></i>
-            <span id="modalGithubText">View on GitHub</span>
+            class="bg-[#18181f] hover:bg-white hover:text-black text-white border border-[#2e2e3a] uppercase px-6 py-3 rounded-sm flex items-center gap-2 transition-colors">
+            <i class="fab fa-github"></i>
+            <span id="modalGithubText">View Source Repository</span>
           </a>
-        </div>
-
-        <div class="pt-4 border-t border-[#e8e8e6] flex items-center justify-between">
-          <span class="font-mono text-xs text-[#a3a3a3]">Agung Rizki Saputra &bull; Portfolio 2026</span>
-          <button type="button"
-            onclick="document.getElementById('modal').classList.add('hidden'); document.body.style.overflow='';"
-            class="btn-secondary text-xs py-2 px-5 font-mono">
-            Close Preview
-          </button>
         </div>
       </div>
 
     </div>
   </div>
 
-  <!-- Interactive Scripts -->
+  <!-- Smooth Motion & Animation Scripts (Lenis & GSAP) -->
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="js/projects-data.js"></script>
   <script src="js/style.js" defer></script>
 </body>
-
-</html>

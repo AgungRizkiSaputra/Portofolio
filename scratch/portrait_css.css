@@ -1,0 +1,136 @@
+@keyframes audioMeterPulse {
+  0%, 100% { transform: scaleY(0.4); }
+  50% { transform: scaleY(1); }
+}
+
+/* ==========================================================================
+   DRAGGABLE TECHNOLOGY STACK ARENA (DYNAMIC INTERACTIVE TOKENS)
+   Zero Gradients • Pure Solid Tokens • Smooth Boundary Collision
+   ========================================================================== */
+.stack-drag-arena {
+  position: relative;
+  width: 100%;
+  min-height: 500px;
+  background-color: #0c0c10;
+  border: 1px solid #22222a;
+  border-radius: 4px;
+  overflow: hidden;
+  touch-action: none;
+  user-select: none;
+}
+
+.draggable-stack-token {
+  position: absolute;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  background: #121217;
+  border: 1px solid #262632;
+  border-radius: 2px;
+  padding: 0.6rem 1rem;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #ffffff;
+  cursor: grab;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.7);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.15s ease-out;
+  will-change: transform, left, top;
+}
+
+.draggable-stack-token:hover {
+  border-color: #2563eb;
+  background: #171720;
+}
+
+.draggable-stack-token.is-dragging {
+  cursor: grabbing !important;
+  z-index: 100 !important;
+  border-color: #ffffff !important;
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.95) !important;
+  transform: scale(1.1) !important;
+}
+
+/* ==========================================================================
+   AVANT-GARDE SCULPTED PHOTO SILHOUETTE & KINETIC MOTION
+   Unique Asymmetrical Architectural Silhouette • 3D Mouse Tilt • Float Motion
+   ========================================================================== */
+.sculpted-portrait-stage {
+  position: relative;
+  width: 100%;
+  max-width: 310px;
+  margin: 0 auto;
+  perspective: 1000px;
+}
+
+.sculpted-portrait-wrapper {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  animation: studioPhotoFloat 7s ease-in-out infinite;
+  transform-style: preserve-3d;
+  transition: transform 0.25s ease-out;
+}
+
+/* Unique Asymmetrical Hexa-Chamfer Contour */
+.sculpted-photo-frame {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  clip-path: polygon(14% 0%, 100% 0%, 100% 86%, 86% 100%, 0% 100%, 0% 14%);
+  background: #111116;
+  border: 1px solid #2a2a38;
+  overflow: hidden;
+}
+
+.sculpted-photo-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  filter: grayscale(100%) contrast(115%);
+  transition: filter 0.6s cubic-bezier(0.16, 1, 0.3, 1), transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.sculpted-portrait-stage:hover .sculpted-photo-frame img {
+  filter: grayscale(0%) contrast(105%);
+  transform: scale(1.05);
+}
+
+/* Floating Hairline Accent Wireframe */
+.sculpted-wireframe-contour {
+  position: absolute;
+  inset: -6px;
+  clip-path: polygon(14% 0%, 100% 0%, 100% 86%, 86% 100%, 0% 100%, 0% 14%);
+  border: 1px solid rgba(37, 99, 235, 0.6);
+  pointer-events: none;
+  z-index: 10;
+  transition: border-color 0.3s ease, inset 0.3s ease;
+}
+
+.sculpted-portrait-stage:hover .sculpted-wireframe-contour {
+  border-color: #ffffff;
+  inset: -9px;
+}
+
+@keyframes studioPhotoFloat {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-8px) rotate(0.6deg);
+  }
+}
+
+/* Guarantee 100% Visibility for all Archive Cards */
+.archive-projects-container {
+  display: grid !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+.archive-projects-container .archive-project-card {
+  display: flex !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
