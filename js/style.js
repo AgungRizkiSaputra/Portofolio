@@ -9,6 +9,251 @@ document.addEventListener("DOMContentLoaded", () => {
   
   // Expanded Complete Bilingual Dictionary (Item 1)
   const masterIdDictionary = {
+    "Agung Rizki Saputra — Creative Developer & UI/UX Engineer": "Agung Rizki Saputra — Pengembang Kreatif & Insinyur UI/UX",
+
+    "holding a bachelor’s degree in": "yang meraih gelar sarjana dalam",
+    ". My focus spans modern web ecosystems, cross-platform mobile engineering, and design systems execution.": ". Fokus saya mencakup ekosistem web modern, rekayasa mobile lintas platform, dan implementasi sistem desain.",
+    "that are performant, accessible, and grounded in clean architectural principles.": "yang berkinerja tinggi, aksesibel, dan berlandaskan prinsip arsitektur yang bersih.",
+    "Bridging conceptual interface design with production engineering, I build digital experiences in": "Menjembatani desain antarmuka konseptual dengan rekayasa produksi, saya membangun pengalaman digital dalam",
+    "With hands-on security assessment experience from vulnerability auditing and penetration testing during professional internships, I engineer frontend architectures with an innate defense-in-depth mindset — ensuring robust input verification, resilient data flows, and uncompromised DOM integrity.": "Dengan pengalaman langsung dalam asesmen keamanan dari audit kerentanan dan penetration testing selama magang profesional, saya merekayasa arsitektur frontend dengan pola pikir pertahanan berlapis (defense-in-depth) — memastikan verifikasi input yang kokoh, aliran data yang tangguh, dan integritas DOM yang terjamin.",
+    "Multi-tenant digital wedding invitation SaaS allowing couples to select responsive templates, generate unique guest URLs, and track live RSVP submissions.": "SaaS undangan pernikahan digital multi-tenant yang memungkinkan pasangan memilih template responsif, membuat URL tamu unik, dan memantau konfirmasi kehadiran RSVP secara langsung.",
+    "Cross-platform mobile personal finance application built with Flutter and Riverpod state architecture, enabling pocket-based savings segmentation and telemetry.": "Aplikasi keuangan pribadi mobile cross-platform yang dibangun dengan Flutter dan arsitektur state Riverpod, menyediakan segmentasi tabungan berbasis kantong dan analitik.",
+    "Dual-tier product workspace integrating an Expo / React Native Web PWA with a conversational Telegram bot for rapid Product Requirement Document (PRD) generation.": "Workspace produk dual-tier yang mengintegrasikan PWA Expo / React Native Web dengan bot percakapan Telegram untuk penyusunan Dokumen Kebutuhan Produk (PRD) secara cepat.",
+    "Corporate industrial procurement web portal connecting enterprise clients with certified industrial distributors via automated digital Request for Quotation (RFQ).": "Portal web pengadaan industri korporat yang menghubungkan klien enterprise dengan distributor industri tersertifikasi melalui Permintaan Penawaran Harga (RFQ) digital otomatis.",
+    "Event curation and instant digital ticketing portal engineered with responsive dynamic category filters, real-time schedule grids, and QR-code issuance.": "Portal kurasi acara dan tiket digital instan yang dirancang dengan filter kategori dinamis yang responsif, jadwal real-time, dan penerbitan tiket berformat QR-code.",
+    "A school learning management platform with dedicated dashboards for administrators, teachers, and students to manage classes, coursework, exams, and progress.": "Platform manajemen pembelajaran sekolah dengan dasbor khusus untuk administrator, guru, dan siswa dalam mengelola kelas, materi pelajaran, ujian, dan progres belajar.",
+    "A corporate B2B procurement portal connecting industrial clients with verified suppliers through structured catalog browsing and digital RFQ workflows.": "Portal pengadaan B2B korporat yang menghubungkan klien industri dengan pemasok terverifikasi melalui katalog terstruktur dan alur kerja RFQ digital.",
+    "A responsive digital wedding invitation featuring an elegant visual theme, couple profiles, soundtrack player, and RSVP event information.": "Undangan pernikahan digital responsif yang menampilkan tema visual elegan, profil pasangan, pemutar musik latar, dan informasi acara RSVP.",
+    "A livestock marketplace concept with verified animal weights, quality health filters, transparent pricing, and a clear booking flow.": "Konsep marketplace hewan ternak dengan bobot hewan terverifikasi, filter kesehatan berkualitas, harga transparan, dan alur pemesanan yang jelas.",
+    "A mobile academic planning app for managing semester course plans, approval status, and program-level learning outcomes.": "Aplikasi perencanaan akademik mobile untuk mengelola rencana perkuliahan semester, status persetujuan, dan capaian pembelajaran program.",
+    "A Flutter news application designed around clean typography, multi-category feed browsing, and a smooth reading experience.": "Aplikasi berita Flutter yang dirancang dengan tipografi bersih, penjelajahan feed multi-kategori, dan pengalaman membaca yang nyaman.",
+    "A mobile voting experience focused on candidate discovery, clear ballot choices, accessible voting flows, and election info.": "Pengalaman pemungutan suara mobile yang berfokus pada pengenalan kandidat, pilihan surat suara yang jelas, alur voting yang aksesibel, dan informasi pemilihan.",
+    "A restaurant ordering app concept with a welcoming entry screen, streamlined menu browsing, dish customization, and reservation flow.": "Konsep aplikasi pemesanan restoran dengan layar pembuka yang menarik, penjelajahan menu yang ringkas, kustomisasi hidangan, dan alur reservasi.",
+    "Campus Dev Lab — JokiSkripsiku is a full-featured academic and software consultation marketplace built with Next.js 14 App Router, TypeScript, and Supabase PostgreSQL. It provides a secure escrow settlement system (Rekber Direct Settlement), dynamic order status tracking, mentor service catalogs across engineering disciplines, and direct consultation channels to ensure academic project success.": "Campus Dev Lab — JokiSkripsiku adalah marketplace konsultasi akademik dan perangkat lunak lengkap yang dibangun dengan Next.js 14 App Router, TypeScript, dan Supabase PostgreSQL. Platform ini menyediakan sistem penyelesaian escrow aman (Rekber Direct Settlement), pelacakan status pesanan dinamis, katalog layanan mentor lintas disiplin teknik, dan saluran konsultasi langsung untuk menjamin keberhasilan proyek akademik.",
+    "Loopa is an expressive, modern consumer-to-consumer fashion marketplace platform developed using Next.js 14, React 18, TypeScript, Tailwind CSS, and Supabase SSR. It incorporates playful, tactile UI motion, instant search and categorization, multi-image product showcases, and a streamlined transaction flow designed for the next generation of online fashion buyers and sellers.": "Loopa adalah platform marketplace fashion antarkonsumen (C2C) yang ekspresif dan modern, dikembangkan menggunakan Next.js 14, React 18, TypeScript, Tailwind CSS, dan Supabase SSR. Platform ini memadukan animasi UI interaktif, pencarian dan kategorisasi instan, showcase produk multiberkas gambar, serta alur transaksi yang ringkas bagi generasi baru pembeli dan penjual fashion online.",
+    "Nikahku is a multi-tenant digital wedding invitation SaaS platform built with Next.js, React, TypeScript, Tailwind CSS, and Supabase. Couples can select from an elegant catalog of responsive wedding templates, customize bride & groom profiles, generate personalized guest attendance invitations, track RSVPs with real-time greetings, and manage digital gift registries effortlessly.": "Nikahku adalah platform SaaS undangan pernikahan digital multi-tenant yang dibangun menggunakan Next.js, React, TypeScript, Tailwind CSS, dan Supabase. Pasangan dapat memilih dari katalog template pernikahan responsif yang elegan, menyesuaikan profil kedua mempelai, membuat undangan kehadiran tamu yang dipersonalisasi, memantau RSVP beserta ucapan selamat secara langsung, dan mengelola amplop digital secara praktis.",
+    "Pockiva is a modern mobile finance and savings tracking application engineered with Flutter, Dart, Riverpod state management, Supabase cloud sync, and GoRouter. Users can allocate savings into separate purpose-driven 'pockets', track transaction history, monitor progress towards saving goals with dynamic visual charts, and manage daily cash flow seamlessly.": "Pockiva adalah aplikasi pelacak keuangan dan tabungan mobile modern yang dirancang dengan Flutter, Dart, manajemen state Riverpod, sinkronisasi cloud Supabase, dan GoRouter. Pengguna dapat mengalokasikan tabungan ke dalam kantong-kantong terpisah sesuai tujuan finansial, mencatat riwayat transaksi, memantau kemajuan target tabungan dengan diagram visual dinamis, serta mengelola arus kas harian secara rapi.",
+    "Qoro is a dual-tier mobile and product discovery platform built using Expo, React Native Web, TypeScript, and Node.js. It bridges idea conception with development execution by allowing creators to converse through a Telegram assistant bot, automatically compiling unstructured feature thoughts into industry-standard Product Requirement Documents (PRD .md) and synchronizing them directly to a live cross-platform web workspace.": "Qoro adalah platform penemuan produk dan mobile dual-tier yang dibangun menggunakan Expo, React Native Web, TypeScript, dan Node.js. Platform ini menjembatani gagasan ide dengan eksekusi pengembangan melalui bot asisten percakapan Telegram, secara otomatis menyusun pemikiran fitur yang tidak terstruktur menjadi Dokumen Kebutuhan Produk (PRD .md) berstandar industri dan menyinkronkannya langsung ke workspace web cross-platform yang aktif.",
+    "Archive": "Arsip",
+    "MAIN PORTFOLIO": "PORTOFOLIO UTAMA",
+    "Project Catalogue (16)": "Katalog Proyek (16)",
+    "Primary Navigation": "Navigasi Utama",
+    "Agung Rizki Saputra Home": "Beranda Agung Rizki Saputra",
+    "Available for opportunities": "Tersedia untuk peluang kerja",
+    "Desktop Navigation": "Navigasi Desktop",
+    "Language selection": "Pilihan bahasa",
+    "Open Navigation Menu": "Buka Menu Navigasi",
+    "Close menu": "Tutup menu",
+    "Previous Project": "Proyek Sebelumnya",
+    "Next Project": "Proyek Selanjutnya",
+    "Close Modal": "Tutup Modal",
+    "Top ↑": "Atas ↑",
+    "Top &uarr;": "Atas ↑",
+    "Main Portfolio ↑": "Portofolio Utama ↑",
+    "Main Portfolio &uarr;": "Portofolio Utama ↑",
+    "Velmora Niaga — Industrial Procurement Portal": "Velmora Niaga — Portal Pengadaan Industri",
+    "Web Development • B2B Procurement": "Pengembangan Web • Pengadaan B2B",
+    "Web Development • Event Platform": "Pengembangan Web • Platform Acara",
+    "UI/UX Design • Digital Voting": "Desain UI/UX • Pemungutan Suara Digital",
+    "UI/UX Design • Restaurant Ordering": "Desain UI/UX • Pemesanan Restoran",
+    "Software Engineering • Institut Teknologi dan Bisnis Bina Sarana Global": "Teknik Informatika • Institut Teknologi dan Bisnis Bina Sarana Global",
+    "Rekayasa Perangkat Lunak • SMKN 5 Kab. Tangerang": "Rekayasa Perangkat Lunak • SMKN 5 Kab. Tangerang",
+    "© 2026 AGUNG RIZKI SAPUTRA. ALL RIGHTS RESERVED.": "© 2026 AGUNG RIZKI SAPUTRA. HAK CIPTA DILINDUNGI.",
+    "agungriskisaputra64@gmail.com": "agungriskisaputra64@gmail.com",
+    "© 2026 Agung Rizki Saputra": "© 2026 Agung Rizki Saputra",
+    "AGUNG RIZKI": "AGUNG RIZKI",
+    "SAPUTRA": "SAPUTRA",
+    "NAV": "NAV",
+    "web": "web",
+    "mobile": "mobile",
+    "design": "desain",
+    "HTML5": "HTML5",
+    "CSS3": "CSS3",
+    "React": "React",
+    "Tailwind": "Tailwind",
+    "React Native": "React Native",
+    "Expo": "Expo",
+    "PostgreSQL": "PostgreSQL",
+    "Supabase": "Supabase",
+    "Git": "Git",
+    "GitHub": "GitHub",
+    "Docker": "Docker",
+    "Linux": "Linux",
+    "Burp Suite": "Burp Suite",
+    "OWASP Top 10": "OWASP Top 10",
+    "Python": "Python",
+    "Next.js 14": "Next.js 14",
+    "React 18": "React 18",
+    "Supabase SSR": "Supabase SSR",
+    "Lucide React": "Lucide React",
+    "Escrow Rekber": "Rekber Escrow",
+    "Mobile": "Mobile",
+    "Riverpod": "Riverpod",
+    "GoRouter": "GoRouter",
+    "Mobile & AI": "Mobile & AI",
+    "Telegram Bot": "Telegram Bot",
+    "Rekos": "Rekos",
+    "LMS Pintar administrator, teacher, and student dashboards": "Dasbor administrator, guru, dan siswa LMS Pintar",
+    "JokiSkripsiku academic marketplace screens": "Tampilan layar marketplace akademik JokiSkripsiku",
+    "Loopa C2C fashion marketplace screens": "Tampilan layar marketplace fashion C2C Loopa",
+    "Nikahku digital wedding invitation platform screens": "Tampilan layar platform undangan pernikahan digital Nikahku",
+    "EventKu ticketing and discovery website screens": "Tampilan layar website tiket dan penemuan EventKu",
+    "Rekos boarding house finder screens": "Tampilan layar pencari kamar kos Rekos",
+    "Pockiva savings and finance tracker screens": "Tampilan layar pelacak keuangan dan tabungan Pockiva",
+    "Qoro Quran recitation screens": "Tampilan layar aplikasi Qoro",
+    "QurbanQu livestock marketplace screens": "Tampilan layar marketplace hewan qurban QurbanQu",
+    "RPS academic course management screens": "Tampilan layar manajemen rencana perkuliahan RPS",
+    "Headline Hub news discovery screens": "Tampilan layar portal berita Headline Hub",
+    "The Global Vote digital voting screens": "Tampilan layar pemungutan suara digital The Global Vote",
+    "RzResto restaurant reservation screens": "Tampilan layar reservasi restoran RzResto",
+
+    "Software Engineer": "Software Engineer",
+    "Software Engineer & Creative Developer": "Software Engineer & Creative Developer",
+    "AVAILABLE FOR FULL-TIME & CONTRACTS": "TERSEDIA UNTUK FULL-TIME & KONTRAK",
+    "Primary Discipline •": "Disiplin Utama •",
+    "Informatics Engineering graduate focused on building performant web applications, rigorous design systems in": "Lulusan Teknik Informatika yang berfokus membangun aplikasi web berkinerja tinggi, sistem desain yang terstruktur di",
+    "Figma, and defensive secure coding architectures.": "Figma, serta arsitektur pengkodean aman yang defensif.",
+    "Explore Featured Works": "Jelajahi Karya Unggulan",
+    "Featured Works.": "Karya Unggulan.",
+    "Featured Projects.": "Proyek Unggulan.",
+    "Featured Works": "Karya Unggulan",
+    "Featured Projects": "Proyek Unggulan",
+    "Featured Works Showcase": "Karya Unggulan",
+    "ARS • 2026": "ARS • 2026",
+    "JAKARTA • GMT+7": "JAKARTA • GMT+7",
+    "Archive (16) →": "Arsip (16) →",
+    "Next.js • TypeScript • Supabase": "Next.js • TypeScript • Supabase",
+    "Multi-portal learning management system featuring segregated operational dashboards for administrators,": "Sistem manajemen pembelajaran multi-portal dengan dashboard operasional terpisah untuk administrator,",
+    "instructors, and students with robust progress auditing.": "pengajar, dan siswa dengan audit progres belajar yang komprehensif.",
+    "Live →": "Live Web →",
+    "Next.js 14 • Tailwind • PostgreSQL": "Next.js 14 • Tailwind • PostgreSQL",
+    "Academic consultation and software engineering marketplace connecting university students with verified": "Marketplace konsultasi akademik dan rekayasa perangkat lunak yang menghubungkan mahasiswa dengan mentor terverifikasi,",
+    "mentors, incorporating escrow rekber payment settlement.": "dilengkapi sistem penyelesaian pembayaran rekber escrow aman.",
+    "Next.js 14 • Supabase SSR • React 18": "Next.js 14 • Supabase SSR • React 18",
+    "Loopa — Fashion & Thrift Platform": "Loopa — Platform Fashion & Thrift",
+    "Contemporary fashion thrift marketplace engineered with rapid server-side filtering, verified seller": "Marketplace thrift fashion modern yang dibangun dengan pemfilteran server-side cepat, etalase profil",
+    "profile storefronts, and tactile interaction design.": "penjual terverifikasi, dan desain interaksi yang intuitif.",
+    "Digital Invitation Platform": "Platform Undangan Digital",
+    "Nikahku — Digital Invitation System": "Nikahku — Sistem Undangan Digital",
+    "Multi-tenant digital wedding invitation SaaS allowing couples to select responsive templates, generate": "SaaS undangan pernikahan digital multi-tenant yang memungkinkan pasangan memilih template responsif, menghasilkan",
+    "unique guest URLs, and track live RSVP submissions.": "tautan unik tamu, dan melacak konfirmasi kehadiran RSVP secara langsung.",
+    "Mobile Finance Application": "Aplikasi Keuangan Mobile",
+    "Flutter • Dart • Riverpod • Supabase": "Flutter • Dart • Riverpod • Supabase",
+    "Pockiva — Smart Savings Pocket": "Pockiva — Dompet Tabungan Cerdas",
+    "Cross-platform mobile personal finance application built with Flutter and Riverpod state architecture,": "Aplikasi keuangan pribadi mobile lintas platform yang dibangun dengan arsitektur state Flutter dan Riverpod,",
+    "enabling pocket-based savings segmentation and telemetry.": "memungkinkan segmentasi tabungan berbasis kantong dan pelacakan anggaran.",
+    "AI ASSISTANT & PWA": "ASISTEN AI & PWA",
+    "Expo • React Native • Telegram API": "Expo • React Native • Telegram API",
+    "Qoro — Product Architecture Assistant": "Qoro — Asisten Arsitektur Produk",
+    "Dual-tier product workspace integrating an Expo / React Native Web PWA with a conversational Telegram bot": "Ruang kerja produk dua tingkat yang mengintegrasikan PWA Expo / React Native Web dengan bot percakapan Telegram",
+    "for rapid Product Requirement Document (PRD) generation.": "untuk pembuatan Dokumen Persyaratan Produk (PRD) secara cepat.",
+    "B2B Procurement Portal": "Portal Pengadaan B2B",
+    "Tailwind CSS • JavaScript • RFQ Engine": "Tailwind CSS • JavaScript • RFQ Engine",
+    "Velmora Niaga — Industrial Procurement": "Velmora Niaga — Pengadaan Industri",
+    "Corporate industrial procurement web portal connecting enterprise clients with certified industrial": "Portal web pengadaan industri korporat yang menghubungkan klien enterprise dengan distributor industri",
+    "distributors via automated digital Request for Quotation (RFQ).": "tersertifikasi melalui sistem Permintaan Penawaran Harga (RFQ) digital otomatis.",
+    "Event & Ticketing System": "Sistem Event & Tiket",
+    "JavaScript • Tailwind CSS • REST APIs": "JavaScript • Tailwind CSS • REST APIs",
+    "EventKu — Discovery & Ticketing": "EventKu — Penjelajahan & Tiket Event",
+    "Event curation and instant digital ticketing portal engineered with responsive dynamic category filters,": "Portal kurasi acara dan tiket digital instan yang dirancang dengan filter kategori dinamis responsif,",
+    "real-time schedule grids, and QR-code issuance.": "jadwal waktu nyata, dan penerbitan tiket kode QR resmi.",
+    "Aesthetic Poise Meets": "Keseimbangan Estetika Berpadu",
+    "Defensive Engineering.": "Rekayasa Defensif.",
+    "Aesthetic Poise Meets Defensive Engineering.": "Keseimbangan Estetika Berpadu Rekayasa Defensif.",
+    "INFORMATICS ENG.": "TEKNIK INFORMATIKA",
+    "ALUMNI 2026": "ALUMNI 2026",
+    "ALUMNI INFORMATICS ENG.": "ALUMNI TEKNIK INFORMATIKA",
+    "CLASS OF 2026": "ANGKATAN 2026",
+    "I am a": "Saya adalah seorang",
+    "holding a": "dengan gelar",
+    "bachelor’s degree in": "sarjana di bidang",
+    "Informatics Engineering": "Teknik Informatika",
+    ". My focus spans": ". Fokus saya mencakup",
+    "modern web ecosystems, cross-platform mobile engineering, and design systems execution.": "ekosistem web modern, rekayasa mobile lintas platform, dan implementasi sistem desain.",
+    "Bridging conceptual interface design with production engineering, I build digital experiences in": "Menjembatani desain antarmuka konseptual dengan rekayasa produksi, saya membangun pengalaman digital dengan",
+    "Next.js, React, TypeScript, and Flutter": "Next.js, React, TypeScript, dan Flutter",
+    "that are performant,": "yang berkinerja tinggi,",
+    "accessible, and grounded in clean architectural principles.": "aksesibel, dan berlandaskan prinsip arsitektur yang bersih.",
+    "With hands-on security assessment experience from vulnerability auditing and penetration testing during": "Dengan pengalaman langsung dalam asesmen keamanan dari audit kerentanan dan penetration testing selama",
+    "professional internships, I engineer frontend architectures with an innate defense-in-depth mindset —": "magang profesional, saya merekayasa arsitektur frontend dengan pola pikir pertahanan mendalam —",
+    "ensuring robust input verification, resilient data flows, and uncompromised DOM integrity.": "memastikan verifikasi input yang kokoh, aliran data yang tangguh, dan integritas DOM yang terjaga.",
+    "UI/UX Systems": "Sistem UI/UX",
+    "Deliberate Wireframing": "Wireframing Terstruktur",
+    "Design systems, interactive user journeys, and component token structures built in Figma.": "Sistem desain, alur pengguna interaktif, dan struktur token komponen yang dibangun di Figma.",
+    "Frontend Architecture": "Arsitektur Frontend",
+    "Frontend Engineering": "Rekayasa Frontend",
+    "Lightweight, accessible DOM architectures using modern Next.js 14, React, and Flutter.": "Arsitektur DOM yang ringan dan aksesibel menggunakan Next.js 14 modern, React, dan Flutter.",
+    "Defensive Security": "Keamanan Defensif",
+    "Security Auditing": "Audit Keamanan",
+    "Penetration testing fundamentals, OWASP defensive practices, and input verification.": "Fundamental penetration testing, praktik defensif OWASP, dan verifikasi input data.",
+    "Technology": "Teknologi",
+    "Stack.": "Stack.",
+    "Technology Stack.": "Stack Teknologi.",
+    "INTERACTIVE DRAG CANVAS • FREELY MOVABLE TOKENS": "CANVAS DRAG INTERAKTIF • TOKEN DAPAT DIGESER BEBAS",
+    "Career": "Perjalanan",
+    "Trajectory.": "Karir.",
+    "Career Trajectory.": "Perjalanan Karir.",
+    "Track 01": "Jalur 01",
+    "Work Experience & Technical Roles.": "Pengalaman Kerja & Peran Teknis.",
+    "Track 02": "Jalur 02",
+    "Education History & Qualifications.": "Riwayat Pendidikan & Kualifikasi.",
+    "FEB 2026 — JUN 2026": "FEB 2026 — JUN 2026",
+    "PT Secunity Mitra Teknologi • Jakarta": "PT Secunity Mitra Teknologi • Jakarta",
+    "Conducted web application penetration testing, vulnerability discovery, and authored remediation audit": "Melakukan penetration testing aplikasi web, penemuan kerentanan, dan menyusun laporan audit remediasi",
+    "reports prioritizing OWASP threat mitigation.": "dengan memprioritaskan mitigasi ancaman OWASP.",
+    "SEP 2025 — NOV 2025": "SEP 2025 — NOV 2025",
+    "SMK Mitra Permata • Tangerang": "SMK Mitra Permata • Tangerang",
+    "Instructed 10th-grade vocational computing students in foundational UX research, wireframing workflows, and": "Mengajar siswa SMK kelas 10 dalam riset dasar UX, alur kerja wireframing, dan",
+    "interactive prototype delivery using Figma.": "pembuatan prototipe interaktif menggunakan Figma.",
+    "MAY 2022 — JUL 2022": "MEI 2022 — JUL 2022",
+    "PT Interkayu Nusantara • Tangerang": "PT Interkayu Nusantara • Tangerang",
+    "Collaborated on production lines covering material selection, quality control, and standard operational": "Berkolaborasi pada lini produksi meliputi seleksi material, kontrol kualitas, dan prosedur",
+    "procedures in industrial manufacturing.": "operasional standar dalam manufaktur industri.",
+    "2022 — 2026 • DEGREE": "2022 — 2026 • SARJANA",
+    "Software Engineering • Institut Teknologi dan Bisnis": "Teknik Informatika • Institut Teknologi dan Bisnis",
+    "Bina Sarana": "Bina Sarana",
+    "Global": "Global",
+    "Comprehensive curriculum focused on Software Engineering, Relational Database Systems, Network Architecture,": "Kurikulum komprehensif berfokus pada Rekayasa Perangkat Lunak, Sistem Database Relasional, Arsitektur Jaringan,",
+    "and Defensive Cyber Systems.": "dan Sistem Siber Defensif.",
+    "2019 — 2022 • VOCATIONAL": "2019 — 2022 • SMK",
+    "Rekayasa Perangkat Lunak • SMKN 5 Kab.": "Rekayasa Perangkat Lunak • SMKN 5 Kab.",
+    "Tangerang": "Tangerang",
+    "Computer and Network Engineering vocational diploma with technical competencies in Linux server": "Ijazah kejuruan Rekayasa Perangkat Lunak dengan kompetensi teknis dalam administrasi server Linux,",
+    "administration, TCP/IP networking, and hardware diagnostics.": "jaringan TCP/IP, dan diagnostik perangkat keras.",
+    "Let's Build Something": "Mari Bangun Sesuatu yang",
+    "Exceptional.": "Luar Biasa.",
+    "Let's Build Something Exceptional.": "Mari Bangun Sesuatu yang Luar Biasa.",
+    "Available for full-time frontend and full-stack software development positions, UI/UX systems design contracts,": "Tersedia untuk posisi pengembangan software frontend dan full-stack penuh waktu, kontrak desain sistem UI/UX,",
+    "and technical collaborations.": "dan kolaborasi teknis.",
+    "Direct Communication Channel": "Saluran Komunikasi Langsung",
+    "Send Mail →": "Kirim Email →",
+    "Inspect Specs": "Lihat Spesifikasi",
+    "Main Portfolio": "Portofolio Utama",
+    "Works Archive": "Arsip Karya",
+    "16 Projects": "16 Proyek",
+    "Curated Works Archive • 2026": "Arsip Karya Pilihan • 2026",
+    "All Projects (16)": "Semua Proyek (16)",
+    "Web Development (9)": "Pengembangan Web (9)",
+    "Mobile Apps (5)": "Aplikasi Mobile (5)",
+    "UI/UX Design (2)": "Desain UI/UX (2)",
+    "Filter By:": "Filter Berdasarkan:",
+    "Showing 16 of 16 Projects": "Menampilkan 16 dari 16 Proyek",
+    "[ Showing 16 of 16 Projects ]": "[ Menampilkan 16 dari 16 Proyek ]",
+    "[ Total: 16 Web, Mobile & UI/UX": "[ Total: 16 Proyek Web, Mobile & UI/UX",
+    "Projects ]": "]",
+    "[ Total: 16 Web, Mobile & UI/UX Projects ]": "[ Total: 16 Proyek Web, Mobile & UI/UX ]",
+    "Explore web development, cross-platform mobile apps, and UI/UX design work with the technology foundation": "Jelajahi proyek pengembangan web, aplikasi mobile lintas platform, dan desain UI/UX beserta fondasi teknologi",
+    "behind each project.": "di balik setiap proyek.",
+    "Featured Web": "Web Unggulan",
+    "Featured Mobile": "Mobile Unggulan",
+    "Prototyping": "Prototipe",
+    "News Reader": "Pembaca Berita",
+    "Code": "Kode",
+    "Figma →": "Figma →",
+    "Prototype →": "Prototipe →",
+    "Top ↑": "Ke Atas ↑",
+    "Main Portfolio ↑": "Portofolio Utama ↑",
+
     "Works": "Karya",
     "Profile": "Profil",
     "Capabilities": "Kemampuan",
@@ -711,12 +956,41 @@ document.addEventListener("DOMContentLoaded", () => {
 
   const handleNavbarScroll = () => {
     if (!navbar) return;
-    if (window.scrollY > 40) {
+    if (window.scrollY > 80) {
       navbar.classList.add("scrolled");
+      navbar.classList.add("is-collapsed");
     } else {
       navbar.classList.remove("scrolled");
+      navbar.classList.remove("is-collapsed");
+      navbar.classList.remove("is-hovered");
     }
   };
+
+  // Hover and interaction listeners for scroll-morph navbar
+  if (navbar) {
+    navbar.addEventListener("mouseenter", () => {
+      if (navbar.classList.contains("is-collapsed")) {
+        navbar.classList.add("is-hovered");
+      }
+    });
+
+    navbar.addEventListener("mouseleave", () => {
+      navbar.classList.remove("is-hovered");
+    });
+
+    navbar.addEventListener("click", (e) => {
+      if (navbar.classList.contains("is-collapsed") && !navbar.classList.contains("is-hovered")) {
+        e.preventDefault();
+        navbar.classList.add("is-hovered");
+      }
+    });
+  }
+
+  document.addEventListener("click", (e) => {
+    if (navbar && navbar.classList.contains("is-hovered") && !navbar.contains(e.target)) {
+      navbar.classList.remove("is-hovered");
+    }
+  });
 
   let scrollProgressFrame = 0;
   const updatePageScrollProgress = () => {
@@ -1307,7 +1581,7 @@ document.addEventListener("DOMContentLoaded", () => {
         this.twinkleSpeed = Math.random() * 0.025 + 0.012;
         this.twinklePhase = Math.random() * Math.PI * 2;
         const colors = [
-          "52, 87, 213",   // Signature cobalt blue
+          "159, 18, 57",   // Signature cobalt blue
           "124, 58, 237",  // Violet
           "56, 189, 248",  // Cyan
           "79, 70, 229"    // Indigo
@@ -1778,7 +2052,7 @@ document.addEventListener("DOMContentLoaded", () => {
       // Update indicators
       arcIndicators.forEach((ind, i) => {
         if (i === currentArcIndex) {
-          ind.className = "w-8 h-2 rounded-full bg-[#00f0ff] transition-all duration-300";
+          ind.className = "w-8 h-2 rounded-full bg-[#9f1239] transition-all duration-300";
         } else {
           ind.className = "w-2.5 h-2 rounded-full bg-white/20 hover:bg-white/50 transition-all duration-300";
         }
@@ -2045,8 +2319,60 @@ function initFocusCarousel() {
   if (nextBtn) {
     nextBtn.addEventListener("click", () => {
       goToSlide((currentIndex + 1) % total);
+      resetAutoplay();
     });
   }
+
+  // --------------------------------------------------------------------------
+  // Auto-play / Carousel Rotation
+  // Automatically rotates Featured Projects slides every 4.5 seconds
+  // --------------------------------------------------------------------------
+  let autoplayTimer = null;
+  const AUTOPLAY_INTERVAL = 4500;
+
+  function startAutoplay() {
+    stopAutoplay();
+    autoplayTimer = setInterval(() => {
+      goToSlide((currentIndex + 1) % total);
+    }, AUTOPLAY_INTERVAL);
+  }
+
+  function stopAutoplay() {
+    if (autoplayTimer) {
+      clearInterval(autoplayTimer);
+      autoplayTimer = null;
+    }
+  }
+
+  function resetAutoplay() {
+    stopAutoplay();
+    startAutoplay();
+  }
+
+  startAutoplay();
+
+  // Pause autoplay on mouse hover over viewport or navigation arrows
+  viewport.addEventListener("mouseenter", stopAutoplay);
+  viewport.addEventListener("mouseleave", startAutoplay);
+  if (prevBtn) {
+    prevBtn.addEventListener("mouseenter", stopAutoplay);
+    prevBtn.addEventListener("mouseleave", startAutoplay);
+    prevBtn.addEventListener("click", resetAutoplay);
+  }
+  if (dotsContainer) {
+    dotsContainer.addEventListener("mouseenter", stopAutoplay);
+    dotsContainer.addEventListener("mouseleave", startAutoplay);
+    dotsContainer.addEventListener("click", resetAutoplay);
+  }
+
+  // Pause when browser tab is inactive / hidden
+  document.addEventListener("visibilitychange", () => {
+    if (document.hidden) {
+      stopAutoplay();
+    } else {
+      startAutoplay();
+    }
+  });
 
   // Keyboard navigation
   window.addEventListener("keydown", (e) => {

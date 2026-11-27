@@ -19,25 +19,34 @@
   <link rel="stylesheet" href="css/style.css" />
 </head>
 
-<body class="bg-[#08080a] text-white antialiased selection:bg-[#2563eb] selection:text-white min-h-screen">
+<body class="bg-[#08080a] text-white antialiased selection:bg-[#9f1239] selection:text-white min-h-screen">
   <header id="navbar" class="studio-luxury-navbar" aria-label="Archive Navigation">
     <!-- Back to Main Portfolio -->
     <a href="main.html" class="brand-mark group" aria-label="Back to Main Portfolio">
-      <span class="brand-emblem group-hover:border-[#2563eb] transition-colors">
-        <i class="fas fa-arrow-left text-[11px] group-hover:text-[#60a5fa] transition-colors"></i>
+      <span class="brand-emblem group-hover:border-[#9f1239] transition-colors">
+        <i class="fas fa-arrow-left text-[11px] group-hover:text-[#fda4af] transition-colors"></i>
       </span>
       <div class="brand-title-wrap">
-        <span class="brand-name font-['Space_Grotesk'] group-hover:text-[#60a5fa] transition-colors">MAIN PORTFOLIO</span>
+        <span class="brand-name font-['Space_Grotesk'] group-hover:text-[#fda4af] transition-colors">MAIN PORTFOLIO</span>
         <span class="brand-subtitle font-mono">Agung Rizki Saputra</span>
       </div>
     </a>
 
+    <!-- Scrolled Dynamic Island Pill Cue -->
+    <div class="nav-collapsed-cue" aria-hidden="true">
+      <span class="nav-collapsed-divider"></span>
+      <div class="nav-collapsed-badge">
+        <span class="nav-collapsed-dot"></span>
+        <span class="nav-collapsed-text">NAV</span>
+        <i class="fas fa-chevron-down nav-collapsed-arrow"></i>
+      </div>
+    </div>
     <!-- Center Catalogue Status Badge -->
     <div class="archive-status-cluster hidden md:flex items-center gap-2">
       <span class="archive-live-dot"></span>
       <span class="font-mono text-xs uppercase tracking-wider text-white font-semibold">Works Archive</span>
-      <span class="text-[#404050]">&bull;</span>
-      <span class="font-mono text-xs text-[#93c5fd] font-bold">16 Projects</span>
+      <span class="text-[#4a1829]">&bull;</span>
+      <span class="font-mono text-xs text-[#fda4af] font-bold">16 Projects</span>
     </div>
 
     <!-- Controls & Action Cluster -->
@@ -59,14 +68,12 @@
   <!-- Main Archive Container with Generous Top Clearance (Prevents Header Overlapping) -->
   <main class="archive-page-main max-w-7xl mx-auto px-6 pt-28 sm:pt-36 pb-24">
     <div class="border-b border-[#22222a] pb-12 mb-12">
-      <div class="inline-flex items-center gap-2 px-3 py-1 bg-[#121216] border border-[#22222a] rounded-sm font-mono text-[10px] text-[#2563eb] font-bold uppercase tracking-widest mb-4">
-        <span>Curated Works Catalogue</span>
-      </div>
+
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
         <div>
           <h1
             class="font-['Space_Grotesk'] text-4xl sm:text-6xl font-extrabold text-white tracking-tight leading-tight uppercase">
-            All <span class="text-[#2563eb]">Projects.</span>
+            All <span class="text-[#9f1239]">Projects.</span>
           </h1>
           <p class="font-mono text-xs text-[#71717a] mt-2 uppercase tracking-widest">[ Total: 16 Web, Mobile &amp; UI/UX
             Projects ]</p>
@@ -84,7 +91,7 @@
           <button type="button" class="filter-btn" data-filter="mobile">Mobile Apps (5)</button>
           <button type="button" class="filter-btn" data-filter="design">UI/UX Design (2)</button>
         </div>
-        <div class="font-mono text-xs text-[#2563eb] font-bold tracking-wider uppercase">
+        <div class="font-mono text-xs text-[#9f1239] font-bold tracking-wider uppercase">
           <span id="filterCountDisplay">[ Showing 16 of 16 Projects ]</span>
         </div>
       </div>
@@ -115,12 +122,12 @@
           
           <!-- Top Badge Row -->
           <div class="flex items-center justify-between gap-3 mb-3 font-mono text-xs">
-            <span class="project-number text-[#2563eb] font-bold uppercase tracking-wider">Featured Web</span>
+            <span class="project-number text-[#9f1239] font-bold uppercase tracking-wider">Featured Web</span>
             <span class="project-type-badge">Learning Platform</span>
           </div>
 
           <!-- Project Title -->
-          <h2 class="text-2xl font-extrabold text-white group-hover:text-[#93c5fd] font-['Space_Grotesk'] tracking-tight transition-colors duration-200 mb-3">
+          <h2 class="text-2xl font-extrabold text-white group-hover:text-[#fda4af] font-['Space_Grotesk'] tracking-tight transition-colors duration-200 mb-3">
             LMS Pintar
           </h2>
 
@@ -139,9 +146,10 @@
             <span class="project-tech-tag">Supabase</span>
           </div>
 
-          <!-- Bottom Action Bar (Item 3: Details on left, Github + Live on right) -->
-          <div class="flex flex-wrap items-center justify-between gap-3 pt-5 mt-auto border-t border-[#1e1e28]">
-            <button type="button" class="project-detail-btn project-view-trigger flex items-center gap-2 px-4 py-2.5 bg-[#161622] hover:bg-[#2563eb] text-white border border-[#2a2a3e] hover:border-[#2563eb] rounded-sm font-mono text-xs font-bold uppercase tracking-wider transition-colors cursor-pointer"
+          <!-- Bottom Action Bar (Inspect Specs on left, Code + Live on right) -->
+          <div class="flex items-center justify-between pt-4 border-t border-[#22222a] mt-auto">
+            <button type="button"
+              class="project-detail-btn project-view-trigger text-xs font-mono font-bold uppercase text-white hover:text-[#9f1239] flex items-center gap-2"
               data-title="LMS Pintar — Academic Management Portal"
               data-category="Web Development &bull; Learning Management System"
               data-tech="Next.js App Router, React Server/Client Components, TypeScript, Tailwind CSS, Local Repository Persistence with Sync, Supabase, PostgreSQL"
@@ -149,27 +157,25 @@
               data-image="images/projects/muweb/lms/lms1.jpeg"
               data-mockup-left="images/projects/muweb/lms/lms2.jpeg"
               data-mockup-right="images/projects/muweb/lms/lms3.jpeg"
-              data-mockup-type=""
               data-github="https://github.com/AgungRizkiSaputra/lms-terpadu"
               data-github-label="GitHub Repository"
               data-live="https://lms-terpadu.netlify.app/"
               data-live-label="Live Deployed Web"
               aria-label="View LMS Pintar project details">
-              <i class="fas fa-sliders text-[11px] text-[#2563eb] group-hover:text-white transition-colors"></i>
-              <span>Project Details</span>
+              <span>Inspect Specs</span>
+              <i class="fas fa-arrow-up-right-from-square text-[10px]"></i>
             </button>
-
-            <div class="flex items-center gap-2">
-              <a href="https://github.com/AgungRizkiSaputra/lms-terpadu" target="_blank" rel="noopener noreferrer" class="flex items-center gap-1.5 px-3 py-2 bg-[#14141c] hover:bg-[#1f1f2c] text-[#a1a1aa] hover:text-white border border-[#222230] rounded-sm transition-colors text-xs font-mono font-bold" title="View Source Repository">
-      <i class="fab fa-github"></i>
-      <span>Code</span>
-    </a><a href="https://lms-terpadu.netlify.app/" target="_blank" rel="noopener noreferrer" class="flex items-center gap-1.5 px-3.5 py-2 bg-[#2563eb] hover:bg-[#1d4ed8] text-white rounded-sm transition-colors text-xs font-mono font-bold" title="Live Deployed Web">
-      <span>Live &rarr;</span>
-      <i class="fas fa-arrow-up-right-from-square text-[10px]"></i>
-    </a>
+            <div class="flex items-center gap-3 font-mono text-xs">
+              <a href="https://github.com/AgungRizkiSaputra/lms-terpadu" target="_blank" rel="noopener noreferrer"
+                class="text-[#71717a] hover:text-white">
+                <i class="fab fa-github"></i> Code
+              </a>
+              <a href="https://lms-terpadu.netlify.app/" target="_blank" rel="noopener noreferrer"
+                class="text-[#9f1239] hover:underline font-bold">
+                Live &rarr;
+              </a>
             </div>
           </div>
-
         </div>
       </article>
 
@@ -191,12 +197,12 @@
           
           <!-- Top Badge Row -->
           <div class="flex items-center justify-between gap-3 mb-3 font-mono text-xs">
-            <span class="project-number text-[#2563eb] font-bold uppercase tracking-wider">Featured Web</span>
+            <span class="project-number text-[#9f1239] font-bold uppercase tracking-wider">Featured Web</span>
             <span class="project-type-badge">Academic Marketplace</span>
           </div>
 
           <!-- Project Title -->
-          <h2 class="text-2xl font-extrabold text-white group-hover:text-[#93c5fd] font-['Space_Grotesk'] tracking-tight transition-colors duration-200 mb-3">
+          <h2 class="text-2xl font-extrabold text-white group-hover:text-[#fda4af] font-['Space_Grotesk'] tracking-tight transition-colors duration-200 mb-3">
             JokiSkripsiku
           </h2>
 
@@ -215,9 +221,10 @@
             <span class="project-tech-tag">Escrow Rekber</span>
           </div>
 
-          <!-- Bottom Action Bar (Item 3: Details on left, Github + Live on right) -->
-          <div class="flex flex-wrap items-center justify-between gap-3 pt-5 mt-auto border-t border-[#1e1e28]">
-            <button type="button" class="project-detail-btn project-view-trigger flex items-center gap-2 px-4 py-2.5 bg-[#161622] hover:bg-[#2563eb] text-white border border-[#2a2a3e] hover:border-[#2563eb] rounded-sm font-mono text-xs font-bold uppercase tracking-wider transition-colors cursor-pointer"
+          <!-- Bottom Action Bar (Inspect Specs on left, Code + Live on right) -->
+          <div class="flex items-center justify-between pt-4 border-t border-[#22222a] mt-auto">
+            <button type="button"
+              class="project-detail-btn project-view-trigger text-xs font-mono font-bold uppercase text-white hover:text-[#9f1239] flex items-center gap-2"
               data-title="JokiSkripsiku — Campus Dev Lab & Mentorship Platform"
               data-category="Web Development &bull; Academic Consultation & Marketplace"
               data-tech="Next.js 14 App Router, TypeScript, Tailwind CSS, Supabase PostgreSQL, Escrow Rekber Direct Settlement"
@@ -225,27 +232,25 @@
               data-image="images/projects/muweb/joki/joki1.jpeg"
               data-mockup-left="images/projects/muweb/joki/joki2.jpeg"
               data-mockup-right="images/projects/muweb/joki/joki3.jpeg"
-              data-mockup-type=""
               data-github="https://github.com/AgungRizkiSaputra/Campus-dev-lab"
               data-github-label="GitHub Repository"
               data-live="https://jokiskripsiku.vercel.app/"
               data-live-label="Live Deployed Web"
               aria-label="View JokiSkripsiku project details">
-              <i class="fas fa-sliders text-[11px] text-[#2563eb] group-hover:text-white transition-colors"></i>
-              <span>Project Details</span>
+              <span>Inspect Specs</span>
+              <i class="fas fa-arrow-up-right-from-square text-[10px]"></i>
             </button>
-
-            <div class="flex items-center gap-2">
-              <a href="https://github.com/AgungRizkiSaputra/Campus-dev-lab" target="_blank" rel="noopener noreferrer" class="flex items-center gap-1.5 px-3 py-2 bg-[#14141c] hover:bg-[#1f1f2c] text-[#a1a1aa] hover:text-white border border-[#222230] rounded-sm transition-colors text-xs font-mono font-bold" title="View Source Repository">
-      <i class="fab fa-github"></i>
-      <span>Code</span>
-    </a><a href="https://jokiskripsiku.vercel.app/" target="_blank" rel="noopener noreferrer" class="flex items-center gap-1.5 px-3.5 py-2 bg-[#2563eb] hover:bg-[#1d4ed8] text-white rounded-sm transition-colors text-xs font-mono font-bold" title="Live Deployed Web">
-      <span>Live &rarr;</span>
-      <i class="fas fa-arrow-up-right-from-square text-[10px]"></i>
-    </a>
+            <div class="flex items-center gap-3 font-mono text-xs">
+              <a href="https://github.com/AgungRizkiSaputra/Campus-dev-lab" target="_blank" rel="noopener noreferrer"
+                class="text-[#71717a] hover:text-white">
+                <i class="fab fa-github"></i> Code
+              </a>
+              <a href="https://jokiskripsiku.vercel.app/" target="_blank" rel="noopener noreferrer"
+                class="text-[#9f1239] hover:underline font-bold">
+                Live &rarr;
+              </a>
             </div>
           </div>
-
         </div>
       </article>
 
@@ -267,12 +272,12 @@
           
           <!-- Top Badge Row -->
           <div class="flex items-center justify-between gap-3 mb-3 font-mono text-xs">
-            <span class="project-number text-[#2563eb] font-bold uppercase tracking-wider">Featured Web</span>
+            <span class="project-number text-[#9f1239] font-bold uppercase tracking-wider">Featured Web</span>
             <span class="project-type-badge">Fashion E-Commerce</span>
           </div>
 
           <!-- Project Title -->
-          <h2 class="text-2xl font-extrabold text-white group-hover:text-[#93c5fd] font-['Space_Grotesk'] tracking-tight transition-colors duration-200 mb-3">
+          <h2 class="text-2xl font-extrabold text-white group-hover:text-[#fda4af] font-['Space_Grotesk'] tracking-tight transition-colors duration-200 mb-3">
             Loopa
           </h2>
 
@@ -291,9 +296,10 @@
             <span class="project-tech-tag">Supabase SSR</span>
           </div>
 
-          <!-- Bottom Action Bar (Item 3: Details on left, Github + Live on right) -->
-          <div class="flex flex-wrap items-center justify-between gap-3 pt-5 mt-auto border-t border-[#1e1e28]">
-            <button type="button" class="project-detail-btn project-view-trigger flex items-center gap-2 px-4 py-2.5 bg-[#161622] hover:bg-[#2563eb] text-white border border-[#2a2a3e] hover:border-[#2563eb] rounded-sm font-mono text-xs font-bold uppercase tracking-wider transition-colors cursor-pointer"
+          <!-- Bottom Action Bar (Inspect Specs on left, Code + Live on right) -->
+          <div class="flex items-center justify-between pt-4 border-t border-[#22222a] mt-auto">
+            <button type="button"
+              class="project-detail-btn project-view-trigger text-xs font-mono font-bold uppercase text-white hover:text-[#9f1239] flex items-center gap-2"
               data-title="Loopa — C2C Fashion & Thrift Marketplace"
               data-category="Web Development &bull; C2C Fashion Marketplace"
               data-tech="Next.js 14, React 18, TypeScript, Tailwind CSS, Supabase SSR, Framer Motion"
@@ -301,24 +307,19 @@
               data-image="images/projects/muweb/loopa/loopa1.jpeg"
               data-mockup-left="images/projects/muweb/loopa/loopa2.jpeg"
               data-mockup-right="images/projects/muweb/loopa/loopa3.jpeg"
-              data-mockup-type=""
               data-github="https://github.com/AgungRizkiSaputra/Loopa-Ecom"
               data-github-label="GitHub Repository"
-              data-live=""
-              data-live-label="Live Demo"
               aria-label="View Loopa project details">
-              <i class="fas fa-sliders text-[11px] text-[#2563eb] group-hover:text-white transition-colors"></i>
-              <span>Project Details</span>
+              <span>Inspect Specs</span>
+              <i class="fas fa-arrow-up-right-from-square text-[10px]"></i>
             </button>
-
-            <div class="flex items-center gap-2">
-              <a href="https://github.com/AgungRizkiSaputra/Loopa-Ecom" target="_blank" rel="noopener noreferrer" class="flex items-center gap-1.5 px-3 py-2 bg-[#14141c] hover:bg-[#1f1f2c] text-[#a1a1aa] hover:text-white border border-[#222230] rounded-sm transition-colors text-xs font-mono font-bold" title="View Source Repository">
-      <i class="fab fa-github"></i>
-      <span>Code</span>
-    </a>
+            <div class="flex items-center gap-3 font-mono text-xs">
+              <a href="https://github.com/AgungRizkiSaputra/Loopa-Ecom" target="_blank" rel="noopener noreferrer"
+                class="text-[#71717a] hover:text-white">
+                <i class="fab fa-github"></i> Code
+              </a>
             </div>
           </div>
-
         </div>
       </article>
 
@@ -340,12 +341,12 @@
           
           <!-- Top Badge Row -->
           <div class="flex items-center justify-between gap-3 mb-3 font-mono text-xs">
-            <span class="project-number text-[#2563eb] font-bold uppercase tracking-wider">Featured Web</span>
+            <span class="project-number text-[#9f1239] font-bold uppercase tracking-wider">Featured Web</span>
             <span class="project-type-badge">Invitation Platform</span>
           </div>
 
           <!-- Project Title -->
-          <h2 class="text-2xl font-extrabold text-white group-hover:text-[#93c5fd] font-['Space_Grotesk'] tracking-tight transition-colors duration-200 mb-3">
+          <h2 class="text-2xl font-extrabold text-white group-hover:text-[#fda4af] font-['Space_Grotesk'] tracking-tight transition-colors duration-200 mb-3">
             Nikahku
           </h2>
 
@@ -364,9 +365,10 @@
             <span class="project-tech-tag">Supabase</span>
           </div>
 
-          <!-- Bottom Action Bar (Item 3: Details on left, Github + Live on right) -->
-          <div class="flex flex-wrap items-center justify-between gap-3 pt-5 mt-auto border-t border-[#1e1e28]">
-            <button type="button" class="project-detail-btn project-view-trigger flex items-center gap-2 px-4 py-2.5 bg-[#161622] hover:bg-[#2563eb] text-white border border-[#2a2a3e] hover:border-[#2563eb] rounded-sm font-mono text-xs font-bold uppercase tracking-wider transition-colors cursor-pointer"
+          <!-- Bottom Action Bar (Inspect Specs on left, Code + Live on right) -->
+          <div class="flex items-center justify-between pt-4 border-t border-[#22222a] mt-auto">
+            <button type="button"
+              class="project-detail-btn project-view-trigger text-xs font-mono font-bold uppercase text-white hover:text-[#9f1239] flex items-center gap-2"
               data-title="Nikahku — Digital Wedding Invitation Platform"
               data-category="Web Development &bull; Digital Wedding Invitation Platform"
               data-tech="Next.js, React, TypeScript, Tailwind CSS, Supabase, PostgreSQL"
@@ -374,24 +376,19 @@
               data-image="images/projects/muweb/plawed/plawed1.jpeg"
               data-mockup-left="images/projects/muweb/plawed/plawed2.jpeg"
               data-mockup-right="images/projects/muweb/plawed/plawed3.jpeg"
-              data-mockup-type=""
               data-github="https://github.com/AgungRizkiSaputra/Nikahku"
               data-github-label="GitHub Repository"
-              data-live=""
-              data-live-label="Live Demo"
               aria-label="View Nikahku project details">
-              <i class="fas fa-sliders text-[11px] text-[#2563eb] group-hover:text-white transition-colors"></i>
-              <span>Project Details</span>
+              <span>Inspect Specs</span>
+              <i class="fas fa-arrow-up-right-from-square text-[10px]"></i>
             </button>
-
-            <div class="flex items-center gap-2">
-              <a href="https://github.com/AgungRizkiSaputra/Nikahku" target="_blank" rel="noopener noreferrer" class="flex items-center gap-1.5 px-3 py-2 bg-[#14141c] hover:bg-[#1f1f2c] text-[#a1a1aa] hover:text-white border border-[#222230] rounded-sm transition-colors text-xs font-mono font-bold" title="View Source Repository">
-      <i class="fab fa-github"></i>
-      <span>Code</span>
-    </a>
+            <div class="flex items-center gap-3 font-mono text-xs">
+              <a href="https://github.com/AgungRizkiSaputra/Nikahku" target="_blank" rel="noopener noreferrer"
+                class="text-[#71717a] hover:text-white">
+                <i class="fab fa-github"></i> Code
+              </a>
             </div>
           </div>
-
         </div>
       </article>
 
@@ -413,12 +410,12 @@
           
           <!-- Top Badge Row -->
           <div class="flex items-center justify-between gap-3 mb-3 font-mono text-xs">
-            <span class="project-number text-[#2563eb] font-bold uppercase tracking-wider">Featured Web</span>
+            <span class="project-number text-[#9f1239] font-bold uppercase tracking-wider">Featured Web</span>
             <span class="project-type-badge">B2B Procurement</span>
           </div>
 
           <!-- Project Title -->
-          <h2 class="text-2xl font-extrabold text-white group-hover:text-[#93c5fd] font-['Space_Grotesk'] tracking-tight transition-colors duration-200 mb-3">
+          <h2 class="text-2xl font-extrabold text-white group-hover:text-[#fda4af] font-['Space_Grotesk'] tracking-tight transition-colors duration-200 mb-3">
             Velmora Niaga
           </h2>
 
@@ -437,9 +434,10 @@
             <span class="project-tech-tag">PostgreSQL</span>
           </div>
 
-          <!-- Bottom Action Bar (Item 3: Details on left, Github + Live on right) -->
-          <div class="flex flex-wrap items-center justify-between gap-3 pt-5 mt-auto border-t border-[#1e1e28]">
-            <button type="button" class="project-detail-btn project-view-trigger flex items-center gap-2 px-4 py-2.5 bg-[#161622] hover:bg-[#2563eb] text-white border border-[#2a2a3e] hover:border-[#2563eb] rounded-sm font-mono text-xs font-bold uppercase tracking-wider transition-colors cursor-pointer"
+          <!-- Bottom Action Bar (Inspect Specs on left, Code + Live on right) -->
+          <div class="flex items-center justify-between pt-4 border-t border-[#22222a] mt-auto">
+            <button type="button"
+              class="project-detail-btn project-view-trigger text-xs font-mono font-bold uppercase text-white hover:text-[#9f1239] flex items-center gap-2"
               data-title="Velmora Niaga — B2B Procurement Portal"
               data-category="Web Development &bull; B2B Procurement &amp; Corporate Portal"
               data-tech="Web Development, Next.js, React, TypeScript, Tailwind CSS, PostgreSQL, Lucide React"
@@ -447,27 +445,25 @@
               data-image="images/projects/muweb/company/company1.jpeg"
               data-mockup-left="images/projects/muweb/company/company2.jpeg"
               data-mockup-right="images/projects/muweb/company/company3.jpeg"
-              data-mockup-type=""
               data-github="https://github.com/AgungRizkiSaputra/Company_Profile"
               data-github-label="GitHub Repository"
               data-live="https://comvel.netlify.app/en"
               data-live-label="Live Deployed Web"
               aria-label="View Velmora Niaga project details">
-              <i class="fas fa-sliders text-[11px] text-[#2563eb] group-hover:text-white transition-colors"></i>
-              <span>Project Details</span>
+              <span>Inspect Specs</span>
+              <i class="fas fa-arrow-up-right-from-square text-[10px]"></i>
             </button>
-
-            <div class="flex items-center gap-2">
-              <a href="https://github.com/AgungRizkiSaputra/Company_Profile" target="_blank" rel="noopener noreferrer" class="flex items-center gap-1.5 px-3 py-2 bg-[#14141c] hover:bg-[#1f1f2c] text-[#a1a1aa] hover:text-white border border-[#222230] rounded-sm transition-colors text-xs font-mono font-bold" title="View Source Repository">
-      <i class="fab fa-github"></i>
-      <span>Code</span>
-    </a><a href="https://comvel.netlify.app/en" target="_blank" rel="noopener noreferrer" class="flex items-center gap-1.5 px-3.5 py-2 bg-[#2563eb] hover:bg-[#1d4ed8] text-white rounded-sm transition-colors text-xs font-mono font-bold" title="Live Deployed Web">
-      <span>Live &rarr;</span>
-      <i class="fas fa-arrow-up-right-from-square text-[10px]"></i>
-    </a>
+            <div class="flex items-center gap-3 font-mono text-xs">
+              <a href="https://github.com/AgungRizkiSaputra/Company_Profile" target="_blank" rel="noopener noreferrer"
+                class="text-[#71717a] hover:text-white">
+                <i class="fab fa-github"></i> Code
+              </a>
+              <a href="https://comvel.netlify.app/en" target="_blank" rel="noopener noreferrer"
+                class="text-[#9f1239] hover:underline font-bold">
+                Live &rarr;
+              </a>
             </div>
           </div>
-
         </div>
       </article>
 
@@ -489,12 +485,12 @@
           
           <!-- Top Badge Row -->
           <div class="flex items-center justify-between gap-3 mb-3 font-mono text-xs">
-            <span class="project-number text-[#2563eb] font-bold uppercase tracking-wider">Featured Web</span>
+            <span class="project-number text-[#9f1239] font-bold uppercase tracking-wider">Featured Web</span>
             <span class="project-type-badge">Event Platform</span>
           </div>
 
           <!-- Project Title -->
-          <h2 class="text-2xl font-extrabold text-white group-hover:text-[#93c5fd] font-['Space_Grotesk'] tracking-tight transition-colors duration-200 mb-3">
+          <h2 class="text-2xl font-extrabold text-white group-hover:text-[#fda4af] font-['Space_Grotesk'] tracking-tight transition-colors duration-200 mb-3">
             EventKu
           </h2>
 
@@ -513,9 +509,10 @@
             <span class="project-tech-tag">Node.js</span>
           </div>
 
-          <!-- Bottom Action Bar (Item 3: Details on left, Github + Live on right) -->
-          <div class="flex flex-wrap items-center justify-between gap-3 pt-5 mt-auto border-t border-[#1e1e28]">
-            <button type="button" class="project-detail-btn project-view-trigger flex items-center gap-2 px-4 py-2.5 bg-[#161622] hover:bg-[#2563eb] text-white border border-[#2a2a3e] hover:border-[#2563eb] rounded-sm font-mono text-xs font-bold uppercase tracking-wider transition-colors cursor-pointer"
+          <!-- Bottom Action Bar (Inspect Specs on left, Code + Live on right) -->
+          <div class="flex items-center justify-between pt-4 border-t border-[#22222a] mt-auto">
+            <button type="button"
+              class="project-detail-btn project-view-trigger text-xs font-mono font-bold uppercase text-white hover:text-[#9f1239] flex items-center gap-2"
               data-title="EventKu — Event Discovery &amp; Ticketing Platform"
               data-category="Web Development &bull; Event Discovery &amp; Ticketing"
               data-tech="Web Development, Next.js, React, TypeScript, Tailwind CSS, Node.js, PostgreSQL"
@@ -523,24 +520,19 @@
               data-image="images/projects/muweb/event/event1.jpeg"
               data-mockup-left="images/projects/muweb/event/event2.jpeg"
               data-mockup-right="images/projects/muweb/event/event3.jpeg"
-              data-mockup-type=""
               data-github="https://github.com/AgungRizkiSaputra/Eventku"
               data-github-label="GitHub Repository"
-              data-live=""
-              data-live-label="Live Demo"
               aria-label="View EventKu project details">
-              <i class="fas fa-sliders text-[11px] text-[#2563eb] group-hover:text-white transition-colors"></i>
-              <span>Project Details</span>
+              <span>Inspect Specs</span>
+              <i class="fas fa-arrow-up-right-from-square text-[10px]"></i>
             </button>
-
-            <div class="flex items-center gap-2">
-              <a href="https://github.com/AgungRizkiSaputra/Eventku" target="_blank" rel="noopener noreferrer" class="flex items-center gap-1.5 px-3 py-2 bg-[#14141c] hover:bg-[#1f1f2c] text-[#a1a1aa] hover:text-white border border-[#222230] rounded-sm transition-colors text-xs font-mono font-bold" title="View Source Repository">
-      <i class="fab fa-github"></i>
-      <span>Code</span>
-    </a>
+            <div class="flex items-center gap-3 font-mono text-xs">
+              <a href="https://github.com/AgungRizkiSaputra/Eventku" target="_blank" rel="noopener noreferrer"
+                class="text-[#71717a] hover:text-white">
+                <i class="fab fa-github"></i> Code
+              </a>
             </div>
           </div>
-
         </div>
       </article>
 
@@ -562,12 +554,12 @@
           
           <!-- Top Badge Row -->
           <div class="flex items-center justify-between gap-3 mb-3 font-mono text-xs">
-            <span class="project-number text-[#2563eb] font-bold uppercase tracking-wider">Featured Web</span>
+            <span class="project-number text-[#9f1239] font-bold uppercase tracking-wider">Featured Web</span>
             <span class="project-type-badge">Accommodation Finder</span>
           </div>
 
           <!-- Project Title -->
-          <h2 class="text-2xl font-extrabold text-white group-hover:text-[#93c5fd] font-['Space_Grotesk'] tracking-tight transition-colors duration-200 mb-3">
+          <h2 class="text-2xl font-extrabold text-white group-hover:text-[#fda4af] font-['Space_Grotesk'] tracking-tight transition-colors duration-200 mb-3">
             Rekos
           </h2>
 
@@ -586,9 +578,10 @@
             <span class="project-tech-tag">MySQL</span>
           </div>
 
-          <!-- Bottom Action Bar (Item 3: Details on left, Github + Live on right) -->
-          <div class="flex flex-wrap items-center justify-between gap-3 pt-5 mt-auto border-t border-[#1e1e28]">
-            <button type="button" class="project-detail-btn project-view-trigger flex items-center gap-2 px-4 py-2.5 bg-[#161622] hover:bg-[#2563eb] text-white border border-[#2a2a3e] hover:border-[#2563eb] rounded-sm font-mono text-xs font-bold uppercase tracking-wider transition-colors cursor-pointer"
+          <!-- Bottom Action Bar (Inspect Specs on left, Code + Live on right) -->
+          <div class="flex items-center justify-between pt-4 border-t border-[#22222a] mt-auto">
+            <button type="button"
+              class="project-detail-btn project-view-trigger text-xs font-mono font-bold uppercase text-white hover:text-[#9f1239] flex items-center gap-2"
               data-title="Rekos — Boarding House Finder"
               data-category="Web Development &bull; Accommodation Recommendation"
               data-tech="PHP, HTML, CSS, JavaScript, MySQL"
@@ -596,24 +589,19 @@
               data-image="images/projects/muweb/rekos/rekos1.jpeg"
               data-mockup-left="images/projects/muweb/rekos/rekos2.jpeg"
               data-mockup-right="images/projects/muweb/rekos/rekos3.jpeg"
-              data-mockup-type=""
               data-github="https://github.com/AgungRizkiSaputra/rekos"
               data-github-label="GitHub Repository"
-              data-live=""
-              data-live-label="Live Demo"
               aria-label="View Rekos project details">
-              <i class="fas fa-sliders text-[11px] text-[#2563eb] group-hover:text-white transition-colors"></i>
-              <span>Project Details</span>
+              <span>Inspect Specs</span>
+              <i class="fas fa-arrow-up-right-from-square text-[10px]"></i>
             </button>
-
-            <div class="flex items-center gap-2">
-              <a href="https://github.com/AgungRizkiSaputra/rekos" target="_blank" rel="noopener noreferrer" class="flex items-center gap-1.5 px-3 py-2 bg-[#14141c] hover:bg-[#1f1f2c] text-[#a1a1aa] hover:text-white border border-[#222230] rounded-sm transition-colors text-xs font-mono font-bold" title="View Source Repository">
-      <i class="fab fa-github"></i>
-      <span>Code</span>
-    </a>
+            <div class="flex items-center gap-3 font-mono text-xs">
+              <a href="https://github.com/AgungRizkiSaputra/rekos" target="_blank" rel="noopener noreferrer"
+                class="text-[#71717a] hover:text-white">
+                <i class="fab fa-github"></i> Code
+              </a>
             </div>
           </div>
-
         </div>
       </article>
 
@@ -635,12 +623,12 @@
           
           <!-- Top Badge Row -->
           <div class="flex items-center justify-between gap-3 mb-3 font-mono text-xs">
-            <span class="project-number text-[#2563eb] font-bold uppercase tracking-wider">Featured Web</span>
+            <span class="project-number text-[#9f1239] font-bold uppercase tracking-wider">Featured Web</span>
             <span class="project-type-badge">Fragrance Storefront</span>
           </div>
 
           <!-- Project Title -->
-          <h2 class="text-2xl font-extrabold text-white group-hover:text-[#93c5fd] font-['Space_Grotesk'] tracking-tight transition-colors duration-200 mb-3">
+          <h2 class="text-2xl font-extrabold text-white group-hover:text-[#fda4af] font-['Space_Grotesk'] tracking-tight transition-colors duration-200 mb-3">
             Fragrance Point
           </h2>
 
@@ -659,9 +647,10 @@
             <span class="project-tech-tag">MySQL</span>
           </div>
 
-          <!-- Bottom Action Bar (Item 3: Details on left, Github + Live on right) -->
-          <div class="flex flex-wrap items-center justify-between gap-3 pt-5 mt-auto border-t border-[#1e1e28]">
-            <button type="button" class="project-detail-btn project-view-trigger flex items-center gap-2 px-4 py-2.5 bg-[#161622] hover:bg-[#2563eb] text-white border border-[#2a2a3e] hover:border-[#2563eb] rounded-sm font-mono text-xs font-bold uppercase tracking-wider transition-colors cursor-pointer"
+          <!-- Bottom Action Bar (Inspect Specs on left, Code + Live on right) -->
+          <div class="flex items-center justify-between pt-4 border-t border-[#22222a] mt-auto">
+            <button type="button"
+              class="project-detail-btn project-view-trigger text-xs font-mono font-bold uppercase text-white hover:text-[#9f1239] flex items-center gap-2"
               data-title="Fragrance Point"
               data-category="Web Development &bull; Fragrance Storefront"
               data-tech="Laravel, PHP, Bootstrap, Composer, MySQL"
@@ -669,24 +658,19 @@
               data-image="images/projects/muweb/fp/fp1.jpeg"
               data-mockup-left="images/projects/muweb/fp/fp2.jpeg"
               data-mockup-right="images/projects/muweb/fp/fp3.jpeg"
-              data-mockup-type=""
               data-github="https://github.com/Mifta24/Mistify"
               data-github-label="GitHub Repository"
-              data-live=""
-              data-live-label="Live Demo"
               aria-label="View Fragrance Point project details">
-              <i class="fas fa-sliders text-[11px] text-[#2563eb] group-hover:text-white transition-colors"></i>
-              <span>Project Details</span>
+              <span>Inspect Specs</span>
+              <i class="fas fa-arrow-up-right-from-square text-[10px]"></i>
             </button>
-
-            <div class="flex items-center gap-2">
-              <a href="https://github.com/Mifta24/Mistify" target="_blank" rel="noopener noreferrer" class="flex items-center gap-1.5 px-3 py-2 bg-[#14141c] hover:bg-[#1f1f2c] text-[#a1a1aa] hover:text-white border border-[#222230] rounded-sm transition-colors text-xs font-mono font-bold" title="View Source Repository">
-      <i class="fab fa-github"></i>
-      <span>Code</span>
-    </a>
+            <div class="flex items-center gap-3 font-mono text-xs">
+              <a href="https://github.com/Mifta24/Mistify" target="_blank" rel="noopener noreferrer"
+                class="text-[#71717a] hover:text-white">
+                <i class="fab fa-github"></i> Code
+              </a>
             </div>
           </div>
-
         </div>
       </article>
 
@@ -708,12 +692,12 @@
           
           <!-- Top Badge Row -->
           <div class="flex items-center justify-between gap-3 mb-3 font-mono text-xs">
-            <span class="project-number text-[#2563eb] font-bold uppercase tracking-wider">Featured Web</span>
+            <span class="project-number text-[#9f1239] font-bold uppercase tracking-wider">Featured Web</span>
             <span class="project-type-badge">Digital Invitation</span>
           </div>
 
           <!-- Project Title -->
-          <h2 class="text-2xl font-extrabold text-white group-hover:text-[#93c5fd] font-['Space_Grotesk'] tracking-tight transition-colors duration-200 mb-3">
+          <h2 class="text-2xl font-extrabold text-white group-hover:text-[#fda4af] font-['Space_Grotesk'] tracking-tight transition-colors duration-200 mb-3">
             Wedding Invitation Website
           </h2>
 
@@ -731,9 +715,10 @@
             <span class="project-tech-tag">Supabase</span>
           </div>
 
-          <!-- Bottom Action Bar (Item 3: Details on left, Github + Live on right) -->
-          <div class="flex flex-wrap items-center justify-between gap-3 pt-5 mt-auto border-t border-[#1e1e28]">
-            <button type="button" class="project-detail-btn project-view-trigger flex items-center gap-2 px-4 py-2.5 bg-[#161622] hover:bg-[#2563eb] text-white border border-[#2a2a3e] hover:border-[#2563eb] rounded-sm font-mono text-xs font-bold uppercase tracking-wider transition-colors cursor-pointer"
+          <!-- Bottom Action Bar (Inspect Specs on left, Code + Live on right) -->
+          <div class="flex items-center justify-between pt-4 border-t border-[#22222a] mt-auto">
+            <button type="button"
+              class="project-detail-btn project-view-trigger text-xs font-mono font-bold uppercase text-white hover:text-[#9f1239] flex items-center gap-2"
               data-title="Wedding Invitation Website"
               data-category="Web Development &bull; Digital Invitation"
               data-tech="HTML5, CSS3, JavaScript, Supabase, PostgreSQL"
@@ -741,24 +726,19 @@
               data-image="images/projects/muweb/ug/ug1.jpeg"
               data-mockup-left="images/projects/muweb/ug/ug2.jpeg"
               data-mockup-right="images/projects/muweb/ug/ug3.jpeg"
-              data-mockup-type=""
               data-github="https://github.com/AgungRizkiSaputra/undangan-nikah"
               data-github-label="GitHub Repository"
-              data-live=""
-              data-live-label="Live Demo"
               aria-label="View Wedding Invitation Website project details">
-              <i class="fas fa-sliders text-[11px] text-[#2563eb] group-hover:text-white transition-colors"></i>
-              <span>Project Details</span>
+              <span>Inspect Specs</span>
+              <i class="fas fa-arrow-up-right-from-square text-[10px]"></i>
             </button>
-
-            <div class="flex items-center gap-2">
-              <a href="https://github.com/AgungRizkiSaputra/undangan-nikah" target="_blank" rel="noopener noreferrer" class="flex items-center gap-1.5 px-3 py-2 bg-[#14141c] hover:bg-[#1f1f2c] text-[#a1a1aa] hover:text-white border border-[#222230] rounded-sm transition-colors text-xs font-mono font-bold" title="View Source Repository">
-      <i class="fab fa-github"></i>
-      <span>Code</span>
-    </a>
+            <div class="flex items-center gap-3 font-mono text-xs">
+              <a href="https://github.com/AgungRizkiSaputra/undangan-nikah" target="_blank" rel="noopener noreferrer"
+                class="text-[#71717a] hover:text-white">
+                <i class="fab fa-github"></i> Code
+              </a>
             </div>
           </div>
-
         </div>
       </article>
 
@@ -782,12 +762,12 @@
           
           <!-- Top Badge Row -->
           <div class="flex items-center justify-between gap-3 mb-3 font-mono text-xs">
-            <span class="project-number text-[#2563eb] font-bold uppercase tracking-wider">Mobile</span>
+            <span class="project-number text-[#9f1239] font-bold uppercase tracking-wider">Mobile</span>
             <span class="project-type-badge">Savings Tracker</span>
           </div>
 
           <!-- Project Title -->
-          <h2 class="text-2xl font-extrabold text-white group-hover:text-[#93c5fd] font-['Space_Grotesk'] tracking-tight transition-colors duration-200 mb-3">
+          <h2 class="text-2xl font-extrabold text-white group-hover:text-[#fda4af] font-['Space_Grotesk'] tracking-tight transition-colors duration-200 mb-3">
             Pockiva
           </h2>
 
@@ -806,9 +786,10 @@
             <span class="project-tech-tag">GoRouter</span>
           </div>
 
-          <!-- Bottom Action Bar (Item 3: Details on left, Github + Live on right) -->
-          <div class="flex flex-wrap items-center justify-between gap-3 pt-5 mt-auto border-t border-[#1e1e28]">
-            <button type="button" class="project-detail-btn project-view-trigger flex items-center gap-2 px-4 py-2.5 bg-[#161622] hover:bg-[#2563eb] text-white border border-[#2a2a3e] hover:border-[#2563eb] rounded-sm font-mono text-xs font-bold uppercase tracking-wider transition-colors cursor-pointer"
+          <!-- Bottom Action Bar (Inspect Specs on left, Code + Live on right) -->
+          <div class="flex items-center justify-between pt-4 border-t border-[#22222a] mt-auto">
+            <button type="button"
+              class="project-detail-btn project-view-trigger text-xs font-mono font-bold uppercase text-white hover:text-[#9f1239] flex items-center gap-2"
               data-title="Pockiva — Personal Savings &amp; Finance Tracker"
               data-category="Mobile Development &bull; Personal Savings &amp; Finance"
               data-tech="Flutter, Dart, Riverpod, Supabase, GoRouter, Mobile UI"
@@ -819,21 +800,17 @@
               data-mockup-type="mobile"
               data-github="https://github.com/AgungRizkiSaputra/Pockiva"
               data-github-label="GitHub Repository"
-              data-live=""
-              data-live-label="Live Demo"
               aria-label="View Pockiva project details">
-              <i class="fas fa-sliders text-[11px] text-[#2563eb] group-hover:text-white transition-colors"></i>
-              <span>Project Details</span>
+              <span>Inspect Specs</span>
+              <i class="fas fa-arrow-up-right-from-square text-[10px]"></i>
             </button>
-
-            <div class="flex items-center gap-2">
-              <a href="https://github.com/AgungRizkiSaputra/Pockiva" target="_blank" rel="noopener noreferrer" class="flex items-center gap-1.5 px-3 py-2 bg-[#14141c] hover:bg-[#1f1f2c] text-[#a1a1aa] hover:text-white border border-[#222230] rounded-sm transition-colors text-xs font-mono font-bold" title="View Source Repository">
-      <i class="fab fa-github"></i>
-      <span>Code</span>
-    </a>
+            <div class="flex items-center gap-3 font-mono text-xs">
+              <a href="https://github.com/AgungRizkiSaputra/Pockiva" target="_blank" rel="noopener noreferrer"
+                class="text-[#71717a] hover:text-white">
+                <i class="fab fa-github"></i> Code
+              </a>
             </div>
           </div>
-
         </div>
       </article>
 
@@ -857,12 +834,12 @@
           
           <!-- Top Badge Row -->
           <div class="flex items-center justify-between gap-3 mb-3 font-mono text-xs">
-            <span class="project-number text-[#2563eb] font-bold uppercase tracking-wider">Mobile &amp; AI</span>
+            <span class="project-number text-[#9f1239] font-bold uppercase tracking-wider">Mobile &amp; AI</span>
             <span class="project-type-badge">Product Assistant</span>
           </div>
 
           <!-- Project Title -->
-          <h2 class="text-2xl font-extrabold text-white group-hover:text-[#93c5fd] font-['Space_Grotesk'] tracking-tight transition-colors duration-200 mb-3">
+          <h2 class="text-2xl font-extrabold text-white group-hover:text-[#fda4af] font-['Space_Grotesk'] tracking-tight transition-colors duration-200 mb-3">
             Qoro
           </h2>
 
@@ -881,9 +858,10 @@
             <span class="project-tech-tag">Telegram Bot</span>
           </div>
 
-          <!-- Bottom Action Bar (Item 3: Details on left, Github + Live on right) -->
-          <div class="flex flex-wrap items-center justify-between gap-3 pt-5 mt-auto border-t border-[#1e1e28]">
-            <button type="button" class="project-detail-btn project-view-trigger flex items-center gap-2 px-4 py-2.5 bg-[#161622] hover:bg-[#2563eb] text-white border border-[#2a2a3e] hover:border-[#2563eb] rounded-sm font-mono text-xs font-bold uppercase tracking-wider transition-colors cursor-pointer"
+          <!-- Bottom Action Bar (Inspect Specs on left, Code + Live on right) -->
+          <div class="flex items-center justify-between pt-4 border-t border-[#22222a] mt-auto">
+            <button type="button"
+              class="project-detail-btn project-view-trigger text-xs font-mono font-bold uppercase text-white hover:text-[#9f1239] flex items-center gap-2"
               data-title="Qoro — AI Product Assistant &amp; Workspace"
               data-category="Mobile &amp; Product Architecture &bull; AI Assistant Ecosystem"
               data-tech="Expo, React Native Web, TypeScript, Tailwind CSS, Node.js, Telegram Bot API"
@@ -897,21 +875,20 @@
               data-live="https://qoro.vercel.app/"
               data-live-label="Live Web App / PWA"
               aria-label="View Qoro project details">
-              <i class="fas fa-sliders text-[11px] text-[#2563eb] group-hover:text-white transition-colors"></i>
-              <span>Project Details</span>
+              <span>Inspect Specs</span>
+              <i class="fas fa-arrow-up-right-from-square text-[10px]"></i>
             </button>
-
-            <div class="flex items-center gap-2">
-              <a href="https://github.com/AgungRizkiSaputra/Project-Assistant" target="_blank" rel="noopener noreferrer" class="flex items-center gap-1.5 px-3 py-2 bg-[#14141c] hover:bg-[#1f1f2c] text-[#a1a1aa] hover:text-white border border-[#222230] rounded-sm transition-colors text-xs font-mono font-bold" title="View Source Repository">
-      <i class="fab fa-github"></i>
-      <span>Code</span>
-    </a><a href="https://qoro.vercel.app/" target="_blank" rel="noopener noreferrer" class="flex items-center gap-1.5 px-3.5 py-2 bg-[#2563eb] hover:bg-[#1d4ed8] text-white rounded-sm transition-colors text-xs font-mono font-bold" title="Live Web App / PWA">
-      <span>Live &rarr;</span>
-      <i class="fas fa-arrow-up-right-from-square text-[10px]"></i>
-    </a>
+            <div class="flex items-center gap-3 font-mono text-xs">
+              <a href="https://github.com/AgungRizkiSaputra/Project-Assistant" target="_blank" rel="noopener noreferrer"
+                class="text-[#71717a] hover:text-white">
+                <i class="fab fa-github"></i> Code
+              </a>
+              <a href="https://qoro.vercel.app/" target="_blank" rel="noopener noreferrer"
+                class="text-[#9f1239] hover:underline font-bold">
+                Live &rarr;
+              </a>
             </div>
           </div>
-
         </div>
       </article>
 
@@ -935,12 +912,12 @@
           
           <!-- Top Badge Row -->
           <div class="flex items-center justify-between gap-3 mb-3 font-mono text-xs">
-            <span class="project-number text-[#2563eb] font-bold uppercase tracking-wider">Mobile</span>
+            <span class="project-number text-[#9f1239] font-bold uppercase tracking-wider">Mobile</span>
             <span class="project-type-badge">Marketplace</span>
           </div>
 
           <!-- Project Title -->
-          <h2 class="text-2xl font-extrabold text-white group-hover:text-[#93c5fd] font-['Space_Grotesk'] tracking-tight transition-colors duration-200 mb-3">
+          <h2 class="text-2xl font-extrabold text-white group-hover:text-[#fda4af] font-['Space_Grotesk'] tracking-tight transition-colors duration-200 mb-3">
             QurbanQu Livestock
           </h2>
 
@@ -958,9 +935,10 @@
             <span class="project-tech-tag">PostgreSQL</span>
           </div>
 
-          <!-- Bottom Action Bar (Item 3: Details on left, Github + Live on right) -->
-          <div class="flex flex-wrap items-center justify-between gap-3 pt-5 mt-auto border-t border-[#1e1e28]">
-            <button type="button" class="project-detail-btn project-view-trigger flex items-center gap-2 px-4 py-2.5 bg-[#161622] hover:bg-[#2563eb] text-white border border-[#2a2a3e] hover:border-[#2563eb] rounded-sm font-mono text-xs font-bold uppercase tracking-wider transition-colors cursor-pointer"
+          <!-- Bottom Action Bar (Inspect Specs on left, Code + Live on right) -->
+          <div class="flex items-center justify-between pt-4 border-t border-[#22222a] mt-auto">
+            <button type="button"
+              class="project-detail-btn project-view-trigger text-xs font-mono font-bold uppercase text-white hover:text-[#9f1239] flex items-center gap-2"
               data-title="QurbanQu Livestock"
               data-category="Mobile Development &bull; Livestock Marketplace"
               data-tech="Flutter, Dart, Supabase, PostgreSQL, Mobile UI"
@@ -974,21 +952,20 @@
               data-live="https://www.figma.com/proto/Pb6H6GwnJpii4D6Z6dSINw/UI-PROJECT-3?node-id=0-1&t=AmooNPbdVSciI6OO-1"
               data-live-label="Open Figma Prototype"
               aria-label="View QurbanQu Livestock project details">
-              <i class="fas fa-sliders text-[11px] text-[#2563eb] group-hover:text-white transition-colors"></i>
-              <span>Project Details</span>
+              <span>Inspect Specs</span>
+              <i class="fas fa-arrow-up-right-from-square text-[10px]"></i>
             </button>
-
-            <div class="flex items-center gap-2">
-              <a href="https://github.com/Gusnaldi99/qurbanku" target="_blank" rel="noopener noreferrer" class="flex items-center gap-1.5 px-3 py-2 bg-[#14141c] hover:bg-[#1f1f2c] text-[#a1a1aa] hover:text-white border border-[#222230] rounded-sm transition-colors text-xs font-mono font-bold" title="View Source Repository">
-      <i class="fab fa-github"></i>
-      <span>Code</span>
-    </a><a href="https://www.figma.com/proto/Pb6H6GwnJpii4D6Z6dSINw/UI-PROJECT-3?node-id=0-1&t=AmooNPbdVSciI6OO-1" target="_blank" rel="noopener noreferrer" class="flex items-center gap-1.5 px-3.5 py-2 bg-[#2563eb] hover:bg-[#1d4ed8] text-white rounded-sm transition-colors text-xs font-mono font-bold" title="Open Figma Prototype">
-      <span>Figma</span>
-      <i class="fab fa-figma text-xs"></i>
-    </a>
+            <div class="flex items-center gap-3 font-mono text-xs">
+              <a href="https://github.com/Gusnaldi99/qurbanku" target="_blank" rel="noopener noreferrer"
+                class="text-[#71717a] hover:text-white">
+                <i class="fab fa-github"></i> Code
+              </a>
+              <a href="https://www.figma.com/proto/Pb6H6GwnJpii4D6Z6dSINw/UI-PROJECT-3?node-id=0-1&t=AmooNPbdVSciI6OO-1" target="_blank" rel="noopener noreferrer"
+                class="text-[#9f1239] hover:underline font-bold">
+                <i class="fab fa-figma"></i> Figma &rarr;
+              </a>
             </div>
           </div>
-
         </div>
       </article>
 
@@ -1012,12 +989,12 @@
           
           <!-- Top Badge Row -->
           <div class="flex items-center justify-between gap-3 mb-3 font-mono text-xs">
-            <span class="project-number text-[#2563eb] font-bold uppercase tracking-wider">Featured Mobile</span>
+            <span class="project-number text-[#9f1239] font-bold uppercase tracking-wider">Featured Mobile</span>
             <span class="project-type-badge">Academic Management</span>
           </div>
 
           <!-- Project Title -->
-          <h2 class="text-2xl font-extrabold text-white group-hover:text-[#93c5fd] font-['Space_Grotesk'] tracking-tight transition-colors duration-200 mb-3">
+          <h2 class="text-2xl font-extrabold text-white group-hover:text-[#fda4af] font-['Space_Grotesk'] tracking-tight transition-colors duration-200 mb-3">
             RPS Academic Management
           </h2>
 
@@ -1035,9 +1012,10 @@
             <span class="project-tech-tag">PostgreSQL</span>
           </div>
 
-          <!-- Bottom Action Bar (Item 3: Details on left, Github + Live on right) -->
-          <div class="flex flex-wrap items-center justify-between gap-3 pt-5 mt-auto border-t border-[#1e1e28]">
-            <button type="button" class="project-detail-btn project-view-trigger flex items-center gap-2 px-4 py-2.5 bg-[#161622] hover:bg-[#2563eb] text-white border border-[#2a2a3e] hover:border-[#2563eb] rounded-sm font-mono text-xs font-bold uppercase tracking-wider transition-colors cursor-pointer"
+          <!-- Bottom Action Bar (Inspect Specs on left, Code + Live on right) -->
+          <div class="flex items-center justify-between pt-4 border-t border-[#22222a] mt-auto">
+            <button type="button"
+              class="project-detail-btn project-view-trigger text-xs font-mono font-bold uppercase text-white hover:text-[#9f1239] flex items-center gap-2"
               data-title="RPS Academic Management"
               data-category="Mobile Development &bull; Academic Planning"
               data-tech="Flutter, Dart, Supabase, PostgreSQL, Mobile UI"
@@ -1048,21 +1026,17 @@
               data-mockup-type="mobile"
               data-github="https://github.com/AgungRizkiSaputra/apps_obe"
               data-github-label="GitHub Repository"
-              data-live=""
-              data-live-label="Live Demo"
               aria-label="View RPS Academic Management project details">
-              <i class="fas fa-sliders text-[11px] text-[#2563eb] group-hover:text-white transition-colors"></i>
-              <span>Project Details</span>
+              <span>Inspect Specs</span>
+              <i class="fas fa-arrow-up-right-from-square text-[10px]"></i>
             </button>
-
-            <div class="flex items-center gap-2">
-              <a href="https://github.com/AgungRizkiSaputra/apps_obe" target="_blank" rel="noopener noreferrer" class="flex items-center gap-1.5 px-3 py-2 bg-[#14141c] hover:bg-[#1f1f2c] text-[#a1a1aa] hover:text-white border border-[#222230] rounded-sm transition-colors text-xs font-mono font-bold" title="View Source Repository">
-      <i class="fab fa-github"></i>
-      <span>Code</span>
-    </a>
+            <div class="flex items-center gap-3 font-mono text-xs">
+              <a href="https://github.com/AgungRizkiSaputra/apps_obe" target="_blank" rel="noopener noreferrer"
+                class="text-[#71717a] hover:text-white">
+                <i class="fab fa-github"></i> Code
+              </a>
             </div>
           </div>
-
         </div>
       </article>
 
@@ -1086,12 +1060,12 @@
           
           <!-- Top Badge Row -->
           <div class="flex items-center justify-between gap-3 mb-3 font-mono text-xs">
-            <span class="project-number text-[#2563eb] font-bold uppercase tracking-wider">Mobile</span>
+            <span class="project-number text-[#9f1239] font-bold uppercase tracking-wider">Mobile</span>
             <span class="project-type-badge">News Reader</span>
           </div>
 
           <!-- Project Title -->
-          <h2 class="text-2xl font-extrabold text-white group-hover:text-[#93c5fd] font-['Space_Grotesk'] tracking-tight transition-colors duration-200 mb-3">
+          <h2 class="text-2xl font-extrabold text-white group-hover:text-[#fda4af] font-['Space_Grotesk'] tracking-tight transition-colors duration-200 mb-3">
             Headline Hub
           </h2>
 
@@ -1109,9 +1083,10 @@
             <span class="project-tech-tag">Mobile UI</span>
           </div>
 
-          <!-- Bottom Action Bar (Item 3: Details on left, Github + Live on right) -->
-          <div class="flex flex-wrap items-center justify-between gap-3 pt-5 mt-auto border-t border-[#1e1e28]">
-            <button type="button" class="project-detail-btn project-view-trigger flex items-center gap-2 px-4 py-2.5 bg-[#161622] hover:bg-[#2563eb] text-white border border-[#2a2a3e] hover:border-[#2563eb] rounded-sm font-mono text-xs font-bold uppercase tracking-wider transition-colors cursor-pointer"
+          <!-- Bottom Action Bar (Inspect Specs on left, Code + Live on right) -->
+          <div class="flex items-center justify-between pt-4 border-t border-[#22222a] mt-auto">
+            <button type="button"
+              class="project-detail-btn project-view-trigger text-xs font-mono font-bold uppercase text-white hover:text-[#9f1239] flex items-center gap-2"
               data-title="Headline Hub"
               data-category="Mobile Development &bull; News App"
               data-tech="Flutter, Dart, News API, Mobile UI"
@@ -1122,21 +1097,17 @@
               data-mockup-type="mobile"
               data-github="https://github.com/AgungRizkiSaputra"
               data-github-label="GitHub Profile"
-              data-live=""
-              data-live-label="Live Demo"
               aria-label="View Headline Hub project details">
-              <i class="fas fa-sliders text-[11px] text-[#2563eb] group-hover:text-white transition-colors"></i>
-              <span>Project Details</span>
+              <span>Inspect Specs</span>
+              <i class="fas fa-arrow-up-right-from-square text-[10px]"></i>
             </button>
-
-            <div class="flex items-center gap-2">
-              <a href="https://github.com/AgungRizkiSaputra" target="_blank" rel="noopener noreferrer" class="flex items-center gap-1.5 px-3 py-2 bg-[#14141c] hover:bg-[#1f1f2c] text-[#a1a1aa] hover:text-white border border-[#222230] rounded-sm transition-colors text-xs font-mono font-bold" title="View Source Repository">
-      <i class="fab fa-github"></i>
-      <span>Code</span>
-    </a>
+            <div class="flex items-center gap-3 font-mono text-xs">
+              <a href="https://github.com/AgungRizkiSaputra" target="_blank" rel="noopener noreferrer"
+                class="text-[#71717a] hover:text-white">
+                <i class="fab fa-github"></i> Code
+              </a>
             </div>
           </div>
-
         </div>
       </article>
 
@@ -1160,12 +1131,12 @@
           
           <!-- Top Badge Row -->
           <div class="flex items-center justify-between gap-3 mb-3 font-mono text-xs">
-            <span class="project-number text-[#2563eb] font-bold uppercase tracking-wider">UI/UX Design</span>
+            <span class="project-number text-[#9f1239] font-bold uppercase tracking-wider">UI/UX Design</span>
             <span class="project-type-badge">Digital Voting</span>
           </div>
 
           <!-- Project Title -->
-          <h2 class="text-2xl font-extrabold text-white group-hover:text-[#93c5fd] font-['Space_Grotesk'] tracking-tight transition-colors duration-200 mb-3">
+          <h2 class="text-2xl font-extrabold text-white group-hover:text-[#fda4af] font-['Space_Grotesk'] tracking-tight transition-colors duration-200 mb-3">
             The Global Vote
           </h2>
 
@@ -1183,9 +1154,10 @@
             <span class="project-tech-tag">Prototyping</span>
           </div>
 
-          <!-- Bottom Action Bar (Item 3: Details on left, Github + Live on right) -->
-          <div class="flex flex-wrap items-center justify-between gap-3 pt-5 mt-auto border-t border-[#1e1e28]">
-            <button type="button" class="project-detail-btn project-view-trigger flex items-center gap-2 px-4 py-2.5 bg-[#161622] hover:bg-[#2563eb] text-white border border-[#2a2a3e] hover:border-[#2563eb] rounded-sm font-mono text-xs font-bold uppercase tracking-wider transition-colors cursor-pointer"
+          <!-- Bottom Action Bar (Inspect Specs on left, Code + Live on right) -->
+          <div class="flex items-center justify-between pt-4 border-t border-[#22222a] mt-auto">
+            <button type="button"
+              class="project-detail-btn project-view-trigger text-xs font-mono font-bold uppercase text-white hover:text-[#9f1239] flex items-center gap-2"
               data-title="The Global Vote"
               data-category="UI/UX Design &bull; Digital Voting"
               data-tech="Figma, Mobile UI, Design Systems, Prototyping"
@@ -1194,23 +1166,19 @@
               data-mockup-left="images/projects/mumobile/gv/gv2.jpg"
               data-mockup-right="images/projects/mumobile/gv/gv3.jpg"
               data-mockup-type="mobile"
-              data-github=""
-              data-github-label="GitHub Repository"
               data-live="https://www.figma.com/design/AWUDhniQbWTFXUgRx5j3l8/UAS-RPL?node-id=0-1&p=f&t=Wwsp8seo8RxokQrU-0"
               data-live-label="Open Figma Prototype"
               aria-label="View The Global Vote project details">
-              <i class="fas fa-sliders text-[11px] text-[#2563eb] group-hover:text-white transition-colors"></i>
-              <span>Project Details</span>
+              <span>Inspect Specs</span>
+              <i class="fas fa-arrow-up-right-from-square text-[10px]"></i>
             </button>
-
-            <div class="flex items-center gap-2">
-              <a href="https://www.figma.com/design/AWUDhniQbWTFXUgRx5j3l8/UAS-RPL?node-id=0-1&p=f&t=Wwsp8seo8RxokQrU-0" target="_blank" rel="noopener noreferrer" class="flex items-center gap-1.5 px-3.5 py-2 bg-[#2563eb] hover:bg-[#1d4ed8] text-white rounded-sm transition-colors text-xs font-mono font-bold" title="Open Figma Prototype">
-      <span>Figma</span>
-      <i class="fab fa-figma text-xs"></i>
-    </a>
+            <div class="flex items-center gap-3 font-mono text-xs">
+              <a href="https://www.figma.com/design/AWUDhniQbWTFXUgRx5j3l8/UAS-RPL?node-id=0-1&p=f&t=Wwsp8seo8RxokQrU-0" target="_blank" rel="noopener noreferrer"
+                class="text-[#9f1239] hover:underline font-bold">
+                <i class="fab fa-figma"></i> Figma &rarr;
+              </a>
             </div>
           </div>
-
         </div>
       </article>
 
@@ -1234,12 +1202,12 @@
           
           <!-- Top Badge Row -->
           <div class="flex items-center justify-between gap-3 mb-3 font-mono text-xs">
-            <span class="project-number text-[#2563eb] font-bold uppercase tracking-wider">UI/UX Design</span>
+            <span class="project-number text-[#9f1239] font-bold uppercase tracking-wider">UI/UX Design</span>
             <span class="project-type-badge">Restaurant Ordering</span>
           </div>
 
           <!-- Project Title -->
-          <h2 class="text-2xl font-extrabold text-white group-hover:text-[#93c5fd] font-['Space_Grotesk'] tracking-tight transition-colors duration-200 mb-3">
+          <h2 class="text-2xl font-extrabold text-white group-hover:text-[#fda4af] font-['Space_Grotesk'] tracking-tight transition-colors duration-200 mb-3">
             RzResto
           </h2>
 
@@ -1257,9 +1225,10 @@
             <span class="project-tech-tag">Wireframing</span>
           </div>
 
-          <!-- Bottom Action Bar (Item 3: Details on left, Github + Live on right) -->
-          <div class="flex flex-wrap items-center justify-between gap-3 pt-5 mt-auto border-t border-[#1e1e28]">
-            <button type="button" class="project-detail-btn project-view-trigger flex items-center gap-2 px-4 py-2.5 bg-[#161622] hover:bg-[#2563eb] text-white border border-[#2a2a3e] hover:border-[#2563eb] rounded-sm font-mono text-xs font-bold uppercase tracking-wider transition-colors cursor-pointer"
+          <!-- Bottom Action Bar (Inspect Specs on left, Code + Live on right) -->
+          <div class="flex items-center justify-between pt-4 border-t border-[#22222a] mt-auto">
+            <button type="button"
+              class="project-detail-btn project-view-trigger text-xs font-mono font-bold uppercase text-white hover:text-[#9f1239] flex items-center gap-2"
               data-title="RzResto"
               data-category="UI/UX Design &bull; Restaurant Ordering"
               data-tech="Figma, Mobile UI, Interface Design, Wireframing"
@@ -1268,23 +1237,19 @@
               data-mockup-left="images/projects/mumobile/rz/rz2.jpg"
               data-mockup-right="images/projects/mumobile/rz/rz3.jpg"
               data-mockup-type="mobile"
-              data-github=""
-              data-github-label="GitHub Repository"
               data-live="https://www.figma.com/design/dw44CiHGuIeTXGmCcM70Zw/UAS-UI-UX?t=Wwsp8seo8RxokQrU-0"
               data-live-label="Open Figma Prototype"
               aria-label="View RzResto project details">
-              <i class="fas fa-sliders text-[11px] text-[#2563eb] group-hover:text-white transition-colors"></i>
-              <span>Project Details</span>
+              <span>Inspect Specs</span>
+              <i class="fas fa-arrow-up-right-from-square text-[10px]"></i>
             </button>
-
-            <div class="flex items-center gap-2">
-              <a href="https://www.figma.com/design/dw44CiHGuIeTXGmCcM70Zw/UAS-UI-UX?t=Wwsp8seo8RxokQrU-0" target="_blank" rel="noopener noreferrer" class="flex items-center gap-1.5 px-3.5 py-2 bg-[#2563eb] hover:bg-[#1d4ed8] text-white rounded-sm transition-colors text-xs font-mono font-bold" title="Open Figma Prototype">
-      <span>Figma</span>
-      <i class="fab fa-figma text-xs"></i>
-    </a>
+            <div class="flex items-center gap-3 font-mono text-xs">
+              <a href="https://www.figma.com/design/dw44CiHGuIeTXGmCcM70Zw/UAS-UI-UX?t=Wwsp8seo8RxokQrU-0" target="_blank" rel="noopener noreferrer"
+                class="text-[#9f1239] hover:underline font-bold">
+                <i class="fab fa-figma"></i> Figma &rarr;
+              </a>
             </div>
           </div>
-
         </div>
       </article>
 
@@ -1310,7 +1275,7 @@
       <!-- Modal Preview Header -->
       <div id="modalPreview" class="relative w-full aspect-[16/9] bg-[#050507] border-b border-[#22222a] overflow-hidden">
         <img id="modalImage" src="" alt="Project Preview" class="w-full h-full object-cover" />
-        <button id="closeModal" class="absolute top-4 right-4 w-9 h-9 bg-[#121218]/90 hover:bg-[#2563eb] text-white border border-[#2a2a38] hover:border-[#2563eb] rounded-sm flex items-center justify-center transition-colors cursor-pointer z-50 shadow-lg" aria-label="Close Modal">
+        <button id="closeModal" class="absolute top-4 right-4 w-9 h-9 bg-[#121218]/90 hover:bg-[#9f1239] text-white border border-[#2a2a38] hover:border-[#9f1239] rounded-sm flex items-center justify-center transition-colors cursor-pointer z-50 shadow-lg" aria-label="Close Modal">
           <i class="fas fa-xmark text-sm"></i>
         </button>
       </div>
@@ -1318,7 +1283,7 @@
       <!-- Modal Body -->
       <div class="p-6 sm:p-10">
         <div class="flex flex-wrap items-center justify-between gap-3 font-mono text-xs mb-3">
-          <span id="modalCategory" class="text-[#2563eb] font-bold uppercase tracking-wider"></span>
+          <span id="modalCategory" class="text-[#9f1239] font-bold uppercase tracking-wider"></span>
           <span id="modalTech" class="text-[#71717a]"></span>
         </div>
         <h3 id="modalTitle" class="text-2xl sm:text-4xl font-extrabold font-['Space_Grotesk'] text-white uppercase mb-4"></h3>
@@ -1326,7 +1291,7 @@
 
         <!-- Action Links -->
         <div class="flex flex-wrap items-center gap-4 pt-6 border-t border-[#22222a] font-mono text-xs font-bold">
-          <a id="modalLiveBtn" href="#" target="_blank" rel="noopener noreferrer" class="bg-[#2563eb] hover:bg-[#1d4ed8] text-white uppercase px-6 py-3 rounded-sm flex items-center gap-2 transition-colors">
+          <a id="modalLiveBtn" href="#" target="_blank" rel="noopener noreferrer" class="bg-[#9f1239] hover:bg-[#be123c] text-white uppercase px-6 py-3 rounded-sm flex items-center gap-2 transition-colors">
             <span id="modalLiveText">Open Live Deployment</span>
             <i class="fas fa-arrow-up-right-from-square text-[10px]"></i>
           </a>
