@@ -9,6 +9,12 @@ document.addEventListener("DOMContentLoaded", () => {
   
   // Expanded Complete Bilingual Dictionary (Item 1)
   const masterIdDictionary = {
+    "PT Secunity Mitra Teknologi • Tangerang": "PT Secunity Mitra Teknologi • Tangerang",
+
+    "All Projects": "Semua Proyek",
+    "All Projects (16) →": "Semua Proyek (16) →",
+    "All Projects (16) &rarr;": "Semua Proyek (16) →",
+
     "Agung Rizki Saputra — Creative Developer & UI/UX Engineer": "Agung Rizki Saputra — Pengembang Kreatif & Insinyur UI/UX",
 
     "holding a bachelor’s degree in": "yang meraih gelar sarjana dalam",
