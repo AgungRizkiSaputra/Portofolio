@@ -144,34 +144,68 @@ body::before {
    High-impact architectural display type for primary identity presentation
    Pure architectural luxury typography
    ========================================================================== */
+.hero-headline-wrap {
+  position: relative;
+  overflow: visible;
+}
+
 .monument-headline {
   font-family: 'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-  font-size: clamp(3.75rem, 11vw, 9.8rem);
-  font-weight: 900;
-  line-height: 0.88;
-  letter-spacing: -0.05em;
+  font-size: clamp(3rem, 7.2vw, 5.8rem);
+  font-weight: 800;
+  line-height: 0.94;
+  letter-spacing: -0.045em;
   text-transform: uppercase;
   display: flex;
   flex-direction: column;
+  gap: 0.05em;
   margin: 0;
   color: #ffffff;
   user-select: none;
-  transition: letter-spacing 0.35s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .monument-headline .monument-line {
-  display: block;
-  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1),
-              color 0.35s ease;
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.28em;
+  white-space: nowrap;
+  color: #ffffff;
+  cursor: pointer;
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1),
+              color 0.35s ease,
+              opacity 0.35s ease,
+              text-shadow 0.35s ease;
 }
 
-.monument-headline:hover .monument-line:first-child {
-  transform: translateX(6px);
+.monument-headline .monument-line .split-word {
+  color: inherit !important;
+  transition: color 0.35s ease;
 }
 
-.monument-headline:hover .monument-line:last-child {
+/* Independent interactive per-line burgundy shift */
+.monument-headline .monument-line:hover {
+  color: #9f1239 !important;
   transform: translateX(12px);
+  text-shadow: 0 0 45px rgba(159, 18, 57, 0.45);
+}
+
+.monument-headline .monument-line:hover .monument-dot {
+  color: #fda4af;
+  transform: scale(1.15);
+}
+
+/* Luxury Focus Shift: Subtle dimming of the non-hovered line */
+.monument-headline:hover .monument-line:not(:hover) {
+  opacity: 0.4;
+  transform: translateX(0);
+}
+
+.monument-dot {
+  display: inline-block;
   color: #9f1239;
+  font-weight: 900;
+  transition: transform 0.35s ease, color 0.35s ease;
+  margin-left: 0.02em;
 }
 
 /* ==========================================================================
@@ -3583,3 +3617,22 @@ body::before {
 }
 
 /* Language switcher component unified in main navbar rules */
+
+/* --------------------------------------------------------------------------
+   Word-by-Word ScrollTrigger Typography Masks & Reveals
+   -------------------------------------------------------------------------- */
+.split-mask {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: bottom;
+  line-height: 1.15;
+  padding-bottom: 0.1em;
+  margin-bottom: -0.1em;
+}
+
+.split-word {
+  display: inline-block;
+  will-change: transform, opacity;
+  transform: translateY(115%);
+  opacity: 0;
+}

@@ -9,6 +9,9 @@ document.addEventListener("DOMContentLoaded", () => {
   
   // Expanded Complete Bilingual Dictionary (Item 1)
   const masterIdDictionary = {
+    "AGUNG": "AGUNG",
+    "RIZKI": "RIZKI",
+
     "PT Secunity Mitra Teknologi • Tangerang": "PT Secunity Mitra Teknologi • Tangerang",
 
     "All Projects": "Semua Proyek",
@@ -1952,66 +1955,31 @@ function showCopiedFeedback(btnElement) {
 // ----------------------------------------------------------------------------
 document.addEventListener("DOMContentLoaded", () => {
   const reducedMotionQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
-  if (reducedMotionQuery.matches) return;
 
-  // Initialize Lenis Smooth Scrolling with instant responsiveness (Zero Deadzone & Butter-Smooth Momentum)
-  if (typeof Lenis !== "undefined") {
-    const lenis = new Lenis({
-      lerp: 0.1, // Direct, silky response without deadzone lag
-      wheelMultiplier: 1.05,
-      touchMultiplier: 1.5,
+  // 1. Initialize Lenis Smooth Scrolling with Premium Momentum Damping
+  let lenisInstance = null;
+  if (typeof Lenis !== "undefined" && !reducedMotionQuery.matches) {
+    lenisInstance = new Lenis({
+      duration: 1.2,
+      easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+      orientation: "vertical",
+      gestureOrientation: "vertical",
       smoothWheel: true,
       smoothTouch: false,
+      touchMultiplier: 1.8,
     });
 
-    window.portfolioLenis = lenis;
+    window.portfolioLenis = lenisInstance;
 
-    // Single unified RAF loop synchronized with GSAP ScrollTrigger
+    // Direct synchronization between Lenis and GSAP ScrollTrigger
     if (typeof gsap !== "undefined" && typeof ScrollTrigger !== "undefined") {
       gsap.registerPlugin(ScrollTrigger);
-      lenis.on("scroll", ScrollTrigger.update);
+      lenisInstance.on("scroll", ScrollTrigger.update);
 
       gsap.ticker.add((time) => {
-        lenis.raf(time * 1000);
+        lenisInstance.raf(time * 1000);
       });
       gsap.ticker.lagSmoothing(0);
-
-      // Section Badges & Header Micro-Animations
-      gsap.utils.toArray(".editorial-badge").forEach((el) => {
-        gsap.from(el, {
-          scrollTrigger: {
-            trigger: el,
-            start: "top 88%",
-            toggleActions: "play none none none"
-          },
-          opacity: 0,
-          y: 16,
-          duration: 0.6,
-          ease: "power2.out"
-        });
-      });
-
-      // Guarantee archive cards are 100% visible
-      document.querySelectorAll(".archive-project-card").forEach((card) => {
-        card.style.opacity = "1";
-        card.style.display = "flex";
-        card.style.visibility = "visible";
-      });
-
-      // Experience Timeline Cards Stagger
-      gsap.utils.toArray(".exp-dramatic-card").forEach((card) => {
-        gsap.from(card, {
-          scrollTrigger: {
-            trigger: card,
-            start: "top 88%",
-            toggleActions: "play none none none"
-          },
-          opacity: 0,
-          x: -24,
-          duration: 0.7,
-          ease: "power2.out"
-        });
-      });
     }
 
     // Lenis Smooth Navigation Anchor Links
@@ -2022,11 +1990,341 @@ document.addEventListener("DOMContentLoaded", () => {
           const targetEl = document.querySelector(targetId);
           if (targetEl) {
             e.preventDefault();
-            lenis.scrollTo(targetEl, { offset: -70 });
+            lenisInstance.scrollTo(targetEl, { offset: -70, duration: 1.4 });
           }
         }
       });
     });
+  }
+
+  // 2. Word-by-Word ScrollTrigger Typography Reveal Engine
+  const initWordByWordHeadings = () => {
+    if (typeof gsap === "undefined" || typeof ScrollTrigger === "undefined" || reducedMotionQuery.matches) return;
+
+    // Animate hero monument headline words directly on page load
+    const heroWords = document.querySelectorAll(".monument-headline .split-word");
+    if (heroWords.length > 0) {
+      gsap.to(heroWords, {
+        y: "0%",
+        opacity: 1,
+        duration: 0.9,
+        stagger: 0.08,
+        ease: "power4.out",
+        delay: 0.15
+      });
+    }
+
+    // Process all other section headings safely with textContent (never innerHTML regex)
+    const headings = document.querySelectorAll("[data-scroll-heading]:not(.monument-headline)");
+    headings.forEach((heading) => {
+      if (!heading.dataset.cleanHtml) {
+        heading.dataset.cleanHtml = heading.innerHTML;
+      } else {
+        heading.innerHTML = heading.dataset.cleanHtml;
+      }
+
+      let splitHtml = "";
+      Array.from(heading.childNodes).forEach((node) => {
+        if (node.nodeType === Node.TEXT_NODE) {
+          const words = node.textContent.split(/\s+/).filter(Boolean);
+          words.forEach((word) => {
+            splitHtml += `<span class="split-mask"><span class="split-word">${word}</span></span> `;
+          });
+        } else if (node.nodeType === Node.ELEMENT_NODE) {
+          const classes = node.className || "";
+          const words = node.textContent.split(/\s+/).filter(Boolean);
+          words.forEach((word) => {
+            splitHtml += `<span class="split-mask"><span class="split-word ${classes}">${word}</span></span> `;
+          });
+        }
+      });
+
+      if (splitHtml.trim()) {
+        heading.innerHTML = splitHtml.trim();
+        const words = heading.querySelectorAll(".split-word");
+        if (words.length > 0) {
+          gsap.to(words, {
+            scrollTrigger: {
+              trigger: heading,
+              start: "top 88%",
+              toggleActions: "play none none none"
+            },
+            y: "0%",
+            opacity: 1,
+            duration: 0.85,
+            stagger: 0.06,
+            ease: "power4.out"
+          });
+        }
+      }
+    });
+  };
+
+  initWordByWordHeadings();
+
+  // Re-split and refresh animations whenever user toggles language
+  document.addEventListener("portfolio-language-change", () => {
+    document.querySelectorAll("[data-scroll-heading]:not(.monument-headline)").forEach((h) => {
+      delete h.dataset.cleanHtml;
+    });
+    setTimeout(() => {
+      initWordByWordHeadings();
+      if (typeof ScrollTrigger !== "undefined") {
+        ScrollTrigger.refresh();
+      }
+    }, 20);
+  });
+
+  // 3. Elements Entering One-by-One Staggered Motion Engine
+  if (typeof gsap !== "undefined" && typeof ScrollTrigger !== "undefined" && !reducedMotionQuery.matches) {
+    // A. Section Editorial Badges Micro-Entrance
+    gsap.utils.toArray(".editorial-badge").forEach((el) => {
+      gsap.from(el, {
+        scrollTrigger: {
+          trigger: el,
+          start: "top 88%",
+          toggleActions: "play none none none"
+        },
+        opacity: 0,
+        y: 18,
+        duration: 0.6,
+        ease: "power2.out"
+      });
+    });
+
+    // B. Hero Section Elements Sequenced Entrance on Load
+    const homeSection = document.getElementById("home");
+    if (homeSection) {
+      const heroTl = gsap.timeline({ defaults: { ease: "power3.out" } });
+      const telemetryBar = homeSection.querySelector(".border-b.border-\\[\\#22222a\\]");
+      const heroBio = homeSection.querySelector(".max-w-2xl");
+      const heroActions = homeSection.querySelectorAll(".flex.flex-wrap.items-center.gap-4 a");
+      const metricsBoxes = homeSection.querySelectorAll(".grid.grid-cols-3 > div");
+      const heroPhoto = homeSection.querySelector(".sculpted-portrait-stage, .sculpted-portrait-wrapper");
+
+      if (telemetryBar) heroTl.from(telemetryBar, { y: -16, opacity: 0, duration: 0.7 }, 0.05);
+      if (heroPhoto) heroTl.from(heroPhoto, { scale: 0.94, opacity: 0, duration: 0.9 }, 0.15);
+      if (heroBio) heroTl.from(heroBio, { y: 22, opacity: 0, duration: 0.75 }, 0.3);
+      if (heroActions.length > 0) heroTl.from(heroActions, { y: 20, opacity: 0, duration: 0.6, stagger: 0.1 }, 0.45);
+      if (metricsBoxes.length > 0) heroTl.from(metricsBoxes, { y: 24, opacity: 0, duration: 0.7, stagger: 0.12 }, 0.55);
+    }
+
+    // C. Featured Works Carousel Stage & Controls Stagger
+    const arcStageEl = document.getElementById("arcCarouselStage");
+    if (arcStageEl) {
+      gsap.from(arcStageEl, {
+        scrollTrigger: {
+          trigger: arcStageEl,
+          start: "top 85%",
+          toggleActions: "play none none none"
+        },
+        scale: 0.97,
+        y: 35,
+        opacity: 0,
+        duration: 0.85,
+        ease: "power3.out"
+      });
+
+      const workControls = document.querySelectorAll("#arcPrevBtn, #arcNextBtn, #arcIndicators, #work .pl-3.sm\\:pl-4");
+      if (workControls.length > 0) {
+        gsap.from(workControls, {
+          scrollTrigger: {
+            trigger: arcStageEl,
+            start: "top 78%",
+            toggleActions: "play none none none"
+          },
+          y: 20,
+          opacity: 0,
+          duration: 0.6,
+          stagger: 0.1,
+          ease: "power2.out"
+        });
+      }
+    }
+
+    // D. About Section: Sculpted Portrait & Architectural Pillars Stagger
+    const aboutPhotoStage = document.getElementById("aboutPhotoStage");
+    if (aboutPhotoStage) {
+      gsap.from(aboutPhotoStage, {
+        scrollTrigger: {
+          trigger: aboutPhotoStage,
+          start: "top 85%",
+          toggleActions: "play none none none"
+        },
+        x: -35,
+        opacity: 0,
+        duration: 0.85,
+        ease: "power3.out"
+      });
+    }
+
+    const aboutParagraphs = document.querySelectorAll("#about .space-y-6 p");
+    if (aboutParagraphs.length > 0) {
+      gsap.from(aboutParagraphs, {
+        scrollTrigger: {
+          trigger: "#about .space-y-6",
+          start: "top 85%",
+          toggleActions: "play none none none"
+        },
+        y: 24,
+        opacity: 0,
+        duration: 0.7,
+        stagger: 0.12,
+        ease: "power3.out"
+      });
+    }
+
+    const pillarCards = document.querySelectorAll("#about .grid.grid-cols-1.sm\\:grid-cols-3 > div");
+    if (pillarCards.length > 0) {
+      gsap.from(pillarCards, {
+        scrollTrigger: {
+          trigger: pillarCards[0],
+          start: "top 88%",
+          toggleActions: "play none none none"
+        },
+        y: 36,
+        opacity: 0,
+        duration: 0.75,
+        stagger: 0.15,
+        ease: "power3.out"
+      });
+    }
+
+    // E. Technology Stack: 26 Interactive Tokens Cascading Entrance
+    const stackArena = document.getElementById("stackArena");
+    const stackTokens = document.querySelectorAll("#stackArena .draggable-stack-token");
+    if (stackArena && stackTokens.length > 0) {
+      gsap.from(stackTokens, {
+        scrollTrigger: {
+          trigger: stackArena,
+          start: "top 82%",
+          toggleActions: "play none none none"
+        },
+        scale: 0.85,
+        y: 28,
+        opacity: 0,
+        duration: 0.6,
+        stagger: 0.035,
+        ease: "back.out(1.4)"
+      });
+    }
+
+    // F. Career Trajectory: Split Roles & Education Rows Stagger
+    const workRoles = document.querySelectorAll("#experience .mb-20 .divide-y > div");
+    if (workRoles.length > 0) {
+      gsap.from(workRoles, {
+        scrollTrigger: {
+          trigger: workRoles[0],
+          start: "top 85%",
+          toggleActions: "play none none none"
+        },
+        x: -30,
+        opacity: 0,
+        duration: 0.7,
+        stagger: 0.14,
+        ease: "power3.out"
+      });
+    }
+
+    const eduRoles = document.querySelectorAll("#experience .divide-y > div.border-l-2");
+    if (eduRoles.length > 0) {
+      gsap.from(eduRoles, {
+        scrollTrigger: {
+          trigger: eduRoles[0],
+          start: "top 85%",
+          toggleActions: "play none none none"
+        },
+        x: 30,
+        opacity: 0,
+        duration: 0.7,
+        stagger: 0.14,
+        ease: "power3.out"
+      });
+    }
+
+    // G. Contact Section: Card & Action Channels Stagger
+    const contactSection = document.getElementById("contact");
+    if (contactSection) {
+      const contactCard = contactSection.querySelector(".p-8.bg-\\[\\#121216\\]");
+      const contactSubtitle = contactSection.querySelector("p.text-lg");
+      const contactChannels = contactSection.querySelectorAll(".grid.grid-cols-1.sm\\:grid-cols-3 a");
+
+      if (contactSubtitle) {
+        gsap.from(contactSubtitle, {
+          scrollTrigger: {
+            trigger: contactSubtitle,
+            start: "top 85%",
+            toggleActions: "play none none none"
+          },
+          y: 20,
+          opacity: 0,
+          duration: 0.65,
+          ease: "power3.out"
+        });
+      }
+
+      if (contactCard) {
+        gsap.from(contactCard, {
+          scrollTrigger: {
+            trigger: contactCard,
+            start: "top 85%",
+            toggleActions: "play none none none"
+          },
+          y: 35,
+          opacity: 0,
+          duration: 0.75,
+          ease: "power3.out"
+        });
+      }
+
+      if (contactChannels.length > 0) {
+        gsap.from(contactChannels, {
+          scrollTrigger: {
+            trigger: contactChannels[0],
+            start: "top 88%",
+            toggleActions: "play none none none"
+          },
+          y: 22,
+          opacity: 0,
+          duration: 0.65,
+          stagger: 0.1,
+          ease: "power2.out"
+        });
+      }
+    }
+
+    // H. All Projects Archive: Filter Buttons & 16 Project Cards Cascading Grid Reveal
+    const filterButtons = document.querySelectorAll(".filter-btn");
+    if (filterButtons.length > 0) {
+      gsap.from(filterButtons, {
+        scrollTrigger: {
+          trigger: filterButtons[0],
+          start: "top 90%",
+          toggleActions: "play none none none"
+        },
+        y: 16,
+        opacity: 0,
+        duration: 0.5,
+        stagger: 0.06,
+        ease: "power2.out"
+      });
+    }
+
+    const archiveCards = document.querySelectorAll(".archive-project-card");
+    if (archiveCards.length > 0) {
+      gsap.from(archiveCards, {
+        scrollTrigger: {
+          trigger: "#archiveProjectsContainer",
+          start: "top 85%",
+          toggleActions: "play none none none"
+        },
+        y: 45,
+        opacity: 0,
+        duration: 0.75,
+        stagger: 0.07,
+        ease: "power3.out"
+      });
+    }
   }
 
   // --------------------------------------------------------------------------
